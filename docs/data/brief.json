@@ -1,220 +1,82 @@
 {
-  "updated_at": "2026-11-28T16:12:07.979151+00:00",
+  "updated_at": "2026-11-29T16:17:33.873779+00:00",
   "sections": {
     "France": [],
     "Local": [],
     "RH McDo": [],
-    "Concurrence": [
-      {
-        "title": "Quick va ouvrir un nouveau restaurant dans ce centre commercial du Nord et recrute - Actu.fr",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTm5Fa3QyQ0VsRndkNV9sT1Vkbm5kOGwxeHJzcFAxX2UwZ0I3T29HaHdiV1dpVllkd0h5ZDVsNG15NGlQVmUzQ1RkWXE4VG5GU2N1b1pwdzVrZmhBbkRCSmtfb1poSUFZMzRkR2IzOEE5LUMwU2xVYUkySEVvTG1lRGo1N2dPcWlxUEZQSzl3VXIyLVExZjZSVkY5TDY1N3lfN1dUSTVyNWV4MzlEMFNzSkRtZjl6SjZEZ0ZKQWNhSUFKR3l2SWp3ekNnNEhNeldSYnJ0XzNlV1JDUQ",
-        "source": "Actu.fr",
-        "date": "2026-11-27T11:44:01+00:00",
-        "section": "Concurrence",
-        "sections": [
-          "Concurrence"
-        ],
-        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 63,
-          "tags": [
-            "impact",
-            "newsletter"
-          ],
-          "source_tier": 1,
-          "reason": "Signal concurrentiel à comparer à McDo",
-          "angle": "À creuser : que fait différemment cette enseigne ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      }
-    ],
+    "Concurrence": [],
     "Inspiration RH": [
       {
-        "title": "LE SPLENDIDE RECRUTE UN CHEF DE PARTIE 63 rue de Courcelles — Paris - L'Hôtellerie Restauration",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2N3cUVBaTVWajI0cUF4aUpPazd3MnBldDYwN3hHVG9jbE5rNnZWd2ttNnYybm5lTk1XLV81UHY4blR5ejN6Ry00V0NCTUtrSzJRd05Zdk5TcW1ocWFjZGxuN1JTOFJKQ3NsdEpLaXFjcHR6WUZYQkNvQTQ5bXZVcHpncVp6c3JPREZ3VzR1N2wyT1JwdlpNQWQxSl8zbTRHbTNpVC1tcXA",
-        "source": "L'Hôtellerie Restauration",
-        "date": "2026-11-27T17:58:45+00:00",
+        "title": "Décider, mesurer, manager : et si nos outils nous empêchaient de voir le réel ?",
+        "url": "https://myrhline.com/type-article/vous-croyez-decider-ludovic-marchand/",
+        "source": "myRHline",
+        "date": "2026-11-29T07:00:40+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
+        "query": "Flux myRHline",
+        "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 55,
+          "score": 44,
           "tags": [
             "impact"
           ],
-          "source_tier": 1,
+          "source_tier": 2,
           "reason": "Pratique RH ou marque employeur potentiellement transposable",
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "L’instant Talent - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01UDIxZXZ0Nl9yUG9WNHU2clRndGJfQld1QjFiNVlFRGFGV2xIWDBhZ1FkRHpsNWU0VVdZNEtPRlhDS3laNTNVbVVneVVON00",
-        "source": "Culture RH",
-        "date": "2026-11-27T14:17:07+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "L’instant IA, votre webinaire trimestriel sur les IA & les RH - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxUDc2M29FcHhtUmYzWm1pMXRtYjdNZ1R1NmkwQlBXeTBrUFVkMlZTdGRpSVBVWEtDRjVNcnRua1FFN2tHU2pvNVpKYUtlUVkwcl9EcHJIVWVGRUE",
-        "source": "Culture RH",
-        "date": "2026-11-27T13:02:52+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "L’instant IA, votre décryptage trimestriel de l’IA pour mieux transformer vos pratiques RH – T4",
-        "url": "https://culture-rh.com/webinaire-instant-ia-t4/",
-        "source": "Culture RH",
-        "date": "2026-11-27T13:00:00+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Culture RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "REPLAY WEBINAR | L’apprentissage invisible : formez vos équipes sans les envoyer en formation",
-        "url": "https://www.parlonsrh.com/replay-webinar-lapprentissage-invisible-formez-vos-equipes-sans-les-envoyer-en-formation/",
-        "source": "Parlons RH",
-        "date": "2026-11-27T11:10:17+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Parlons RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Période d’essai rompue : le salarié a-t-il droit au chômage ?",
-        "url": "https://culture-rh.com/question-rh-periode-essai-rompue-chomage/",
-        "source": "Culture RH",
-        "date": "2026-11-27T09:48:16+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Culture RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Campagne PayFit : l’agence Steve transforme la gestion RH en blockbuster - E-marketing.fr",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWNPYzFnNEhJUXA5SFFoTWVlOXBlS0ZZMGJnbFdNN0dqYWpIbnJJWjFGc3Y5SUpvUDFlTFllaG1ucEdFWi13d2FsX0ZtY2IwNkNuVlJwZDNvUWJDNXRzbkxOb05iS3JNclh4WVM4bURDczNWX2Q4eGxDQ3BRcFd1R2E2b1JRUkJjY1pmRWxhTk1tSDUtaFNHV0syNUtCc3k3U1NacE9HVWJKbU5sUGloVVpuUlBLUGtTNEtCWndFQWtTZWx4blp6bVJpSUd6ekI1TDBTTGlYaDHSAd4BQVVfeXFMTnZNMUZ0TG9xOUhuX3gwd1NjNnAzYnZDQk5zSkJMUVVUOGUxMnlleldKMjhOMHhyTFRDWllibDhrX0Y3Sml5aWIxS1JINnRNY3NXTmN2a1FOYWlaNHdhbG1KemNaREw1YlJKM242ckwzMnR4enhDdzRlMjkzYWQtRS1jWEpabVBnUm9tQkFQVTVYc2R5bmVNS0ZHSGNjd1VpRjAxV0hNNDJudFJTSVd4dm9LSEtSeXZnN01DaVVHaEhHV3pDRW9iVnZacXRCNFNwRk9IVFZnRGZIOUV4Z3pB",
-        "source": "E-marketing.fr",
-        "date": "2026-11-27T09:30:35+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Inspiration RH",
-          "Campagnes créatives"
-        ],
-        "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 51,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 3,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Le badge « Open to Work » de LinkedIn détourné en demande d’égalité salariale",
-        "url": "https://creapills.com/opentoequalpay-badge-linkedin-egalite-salariale-20261127",
-        "source": "Creapills",
-        "date": "2026-11-27T09:01:48+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Inspiration RH",
-          "Campagnes créatives"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 64,
-          "tags": [
-            "campaign",
-            "impact",
-            "newsletter"
-          ],
-          "source_tier": 1,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       }
     ],
     "Campagnes créatives": [
+      {
+        "title": "BETC lance son Brand Studio pour rapprocher design et publicité - CB News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEx2RHpaTk1OclNjWW1SY3kwVk15a1Z6MVcxeGdzNF9YcE9Rem5Hc3BLVDU2VzVVQUs3UXVvX0FWNEN0YjFkWExXaXJFanpLNmlwWHdZMzZXRzBQekdIUEY5a25lT2FRVEMwRnA4eV84Q1NsV2VLQjRtbm12emYwR1pWektVaUZyeXJDaC1n",
+        "source": "CB News",
+        "date": "2026-11-29T11:46:56+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:cbnews.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Avec YouTube, FranceTV Publicité renforce son ciblage local - Stratégies",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU2w4SW5CcFFsUWw0MUpodzJ5R0FxeXpPdW9hei1vYmJJVi1jcS1xNjE5UF90VGthMWlCdHptWkRuMmNHRVBDa2ZpR0VtRDkzdFNKcHVDLUE2MzRac2lTWDFiOVJwcmxKXzRFOG5KdHM1Wi1MVHlheGJDeXNqVnI5Nk1ERERQWVZZUmtkdkhrSjAzYVdqcnFyZ0FUanJ4NmtnR3RRTzlmSndqcTZHWkgyQUdfY3pGS3c0aVE",
+        "source": "Stratégies",
+        "date": "2026-11-28T11:00:00+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:strategies.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "KAYAK et Astérix transforment l’envie d’évasion en projet de voyage - J'ai un pote dans la com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc3ZhbV9QUDlmNTFuRzBnbEpUcnNZMm9VZGNONy1kSFRMLUU2ZGxPSGkzZFNCVFdwRlROajVvSm02aWJBUUJGS2ZpdFdrWGxHZDVvVjVaeElDNXJOdXhfdVJzaVRBWUs1Y2ppbjFOX0RMUzdTdEtpSnV1c1dzcEhQcS1NZnJPUWxQTjc3djZnUHNjVEIyX0oyaQ",
@@ -258,145 +120,6 @@
           "source_tier": 1,
           "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Campagnes : Les articles associés à ce mot clé - Page 1 - E-marketing.fr",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USTZUdXdnZVFVY2NOQmlkQl96R3ZaTmRlcWNreVYyY05yemxvNkZTZjM0enFJVlJGMl9tdGNTZlJXREtWN0ZleW5heUdCcGhMNmc",
-        "source": "E-marketing.fr",
-        "date": "2026-11-28T00:58:59+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 43,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 3,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Havas intègre 11,5 millions de profils de Prisma Media à sa plateforme de ciblage publicitaire - J'ai un pote dans la com",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUt4UlJGV2IzNEN1dTRIcmNQWExzVUJ2WW9KQXZGRnJkZndyNlNiM2J5NjZTTjNjNnRFSXVpcHZHbFVHbU02RlI2ci1WTzFEUFk1UkIwMzRWN1UxU2pBZ2RoeGx4TXMtQVZQcTFSaTBYNVhuYldOZkxlcllBWVZWYVZOcHAzaDRNaW5CSHNidHE4Znc1ZlE",
-        "source": "J'ai un pote dans la com",
-        "date": "2026-11-27T16:01:21+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:jai-un-pote-dans-la.com (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Netflix transforme les watch parties en rendez-vous physiques avec L’Appart - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rNWN5MTZ1Z1JkUWU4Zlk5YUpBaUVmNmkyem4xekRfNnBaeWU5YTBJM2NCNFItVi1yRW5NVVRab2d0NUlkNmZUUXoxVXdiR3EtOXBMUHZlX0p4MkJjU1U1VTAtWVEzTEU",
-        "source": "La Réclame",
-        "date": "2026-11-27T15:50:22+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Les punaises de lit influenceuses - ARS Auvergne-Rhône-Alpes - Just Happiness - agence Publicité / communication / 360 - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGJTNEVWcnpOTEFPbTNLaFBiNWJJbi1WVHJiYUtNb2p0Z18xdU45TE44U0ZxQmNnRnFaZXRqVFl2elZ0Z3d0X2RkbG5FRjFtOFI3dkhxdDZPNDlNMkdxSjdCRmxqVDRCOWJtSGd4LVNLSXRib1ZRSFItX0JwYWstdzFKdUJIaG01",
-        "source": "La Réclame",
-        "date": "2026-11-27T15:37:18+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Les campagnes de la semaine qui détournent le Black Friday ! - E-marketing.fr",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNnRLUkJKYnBsaWxSVF9OSXY2UW9IRXVkLUxOV05RREFWT2dkYndFZTh3M1ljbEF0ZVZNQ2dRNzBsdzVfbGxaQlFwbUQ2M3RBdnpaS1BaaHBLTmJncHJqQUdrZzBzZ3RlM0pFeUJYUFhGU195UWNZZE9DNFdta1hqUWg1a1QwSVRHWEJTZ3F5OE1CMHJSMmdhWUNTMFZjZ21wT2lWaGw3ZTJMdzFVOUREbzZ3VThLMUNEZGVkemZpQjd1ZWxWQUljV2NFdEtDYUk",
-        "source": "E-marketing.fr",
-        "date": "2026-11-27T11:22:13+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 43,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 3,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Campagne PayFit : l’agence Steve transforme la gestion RH en blockbuster - E-marketing.fr",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWNPYzFnNEhJUXA5SFFoTWVlOXBlS0ZZMGJnbFdNN0dqYWpIbnJJWjFGc3Y5SUpvUDFlTFllaG1ucEdFWi13d2FsX0ZtY2IwNkNuVlJwZDNvUWJDNXRzbkxOb05iS3JNclh4WVM4bURDczNWX2Q4eGxDQ3BRcFd1R2E2b1JRUkJjY1pmRWxhTk1tSDUtaFNHV0syNUtCc3k3U1NacE9HVWJKbU5sUGloVVpuUlBLUGtTNEtCWndFQWtTZWx4blp6bVJpSUd6ekI1TDBTTGlYaDHSAd4BQVVfeXFMTnZNMUZ0TG9xOUhuX3gwd1NjNnAzYnZDQk5zSkJMUVVUOGUxMnlleldKMjhOMHhyTFRDWllibDhrX0Y3Sml5aWIxS1JINnRNY3NXTmN2a1FOYWlaNHdhbG1KemNaREw1YlJKM242ckwzMnR4enhDdzRlMjkzYWQtRS1jWEpabVBnUm9tQkFQVTVYc2R5bmVNS0ZHSGNjd1VpRjAxV0hNNDJudFJTSVd4dm9LSEtSeXZnN01DaVVHaEhHV3pDRW9iVnZacXRCNFNwRk9IVFZnRGZIOUV4Z3pB",
-        "source": "E-marketing.fr",
-        "date": "2026-11-27T09:30:35+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Inspiration RH",
-          "Campagnes créatives"
-        ],
-        "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 51,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 3,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       }
