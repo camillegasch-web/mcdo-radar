@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:17:33.873779+00:00",
+  "updated_at": "2026-11-30T20:16:31.019163+00:00",
   "period_days": 7,
   "count": 10,
   "method": "Top 10 de suggestions automatiques, fondées sur les titres, rubriques, sources et dates. À valider.",
@@ -13,16 +13,6 @@
       "score": 80,
       "reason": "Signal concurrentiel à comparer à McDo",
       "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?"
-    },
-    {
-      "title": "« Nous avons tous commencé par cuire des frites », entré équipier à 18 ans, Julien Canal ouvre le mardi 24 novembre son premier McDonald's près du Mans - L’Express Franchise",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczVOZTU3b2ZaY05wd1N6cDAySHlBR2syUHU5c05WYWJDUmZNX1h5SjA2MmFTZW1HSThUQ3EzRVpFbV9FWDhNRmFwYUdoRUZ0Mk1CeEtIUFZoTUlabUFMVEFXUXl3ZnVQWHpkNXJRbGlhcHE2TTFLbkw4bUctc3FTdUx6cFpRQWZFYld5Yl9udmQ4Q25KRUFQUDZQcw",
-      "source": "L’Express Franchise",
-      "date": "2026-11-23T14:11:04+00:00",
-      "section": "France",
-      "score": 80,
-      "reason": "Actualité McDo directement exploitable pour la veille",
-      "angle": "À creuser : quelle preuve d'expérience collaborateur en tirer ?"
     },
     {
       "title": "McDonald’s France et CCI France renforcent leur partenariat en faveur de la formation, de l’emploi et des compétences dans les territoires - Chambre de commerce et d'industrie",
@@ -65,14 +55,24 @@
       "angle": "À creuser : quel impact sur l'image de McDo ?"
     },
     {
-      "title": "DIDIER DESCHAMPS A SIGNÉ DANS UNE NOUVELLE ÉQUIPE - BURGER KING® - BUZZMAN - agence Publicité / communication / 360 - La Réclame",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2oyQjlfNHpZT2czZHB0Mk5vdDdPYVlILVBzNE9sQXJKSk11V3lTUnk1NUpOZ3lqZ2h0aVdaUzVWZXRKTDRBNXhUWW4zdlN0S0F2TzlPbzJSRXZDVzB1bXMySkllU0VyN1czd3llMVlDMjF5OGtvbUJoZWtZUXo1X3lTN3NNcFJET3FMSlhhUFF5UkNzUmc",
-      "source": "La Réclame",
-      "date": "2026-11-23T10:02:24+00:00",
-      "section": "Campagnes créatives",
-      "score": 62,
-      "reason": "Signal concurrentiel à comparer à McDo",
-      "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?"
+      "title": "5 formations pour piloter la conformité RGPD et la gouvernance des données",
+      "url": "https://www.blogdumoderateur.com/selection-formation-rgpd-328/",
+      "source": "Blog du Modérateur",
+      "date": "2026-11-30T07:00:16+00:00",
+      "section": "Inspiration RH",
+      "score": 60,
+      "reason": "Chiffres ou étude RH à vérifier avant publication",
+      "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?"
+    },
+    {
+      "title": "Rémy Cointreau : à l’aube d’un plan de croissance et de transformation offensif, le groupe voit son chiffre d’affaires progresser de 4,4 % au premier semestre, tiré par le cognac - LSA conso",
+      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPWHpudlRacXg0bm93eDBraGJETUYyUGE1MjdnTG5USUlLc2R0OHo2cE14eWF1eE5QalpnSlZyUkd6V1o3UG1xTUp1U3NHSzRrRlZwMk5NNWM0UHlUTTBpQ3NkcmlBVmVEdFpyemlfd3A5WTJmS3BLdko3SWhHU09fX051RzhfWmJDZVN5c3dVUFp3X21BTDh3UlNXejd5NTlXYmtMdkJsRDdxMWpCQWlndWd6dGdQbWNmQlIyVXZrRnJfU19pM1FJamtweGI0YUdab2tRYjhSbmpOeTgzbHVnc3JIcTkxOFNQWDlMM0ltVG10bWZ1Sl81UE56Y1oyazRUeHpDdlpIWVVPQldmUVdIUk50RlF2N1RjYTVraUVRWXNjSjNXMzRJakpLRWNuUmRxOEVWdUFaejRXVkZMdlMwNVNHZi1TZW1nWnFfdU5TOGhZLVBlQl8tVDlRQi1NaTZIbVVnUVU5c09DR21XRTNlVWtYajZPQWxnenc",
+      "source": "LSA conso",
+      "date": "2026-11-25T09:47:11+00:00",
+      "section": "Inspiration RH",
+      "score": 60,
+      "reason": "Chiffres ou étude RH à vérifier avant publication",
+      "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?"
     },
     {
       "title": "Comment réussir sa campagne d’alternance en 2026 : les clés pour recruter efficacement - LinkedIn",
