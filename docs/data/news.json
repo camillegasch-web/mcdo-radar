@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:59:04.828076+00:00",
+  "updated_at": "2026-12-05T16:24:08.175432+00:00",
   "sources_ok": 115,
   "sources_total": 116,
   "source_names": [
@@ -30,7 +30,6 @@
     "Culture RH",
     "DL GAMING",
     "Dans Ta Pub",
-    "Deloitte",
     "Dexerto.fr",
     "Disneyphile",
     "Dreamjob.ma",
@@ -138,6 +137,7 @@
     "Réussir",
     "Shopify",
     "Siècle Digital",
+    "Snacking.fr",
     "SoualigaPost.com",
     "Sport Business Club",
     "StrasInfo.fr",
@@ -176,7 +176,7 @@
   ],
   "source_count": 170,
   "source_priority_policy": "Sélection éditoriale indicative : score déterminé par titre, source, rubrique et date. Aucun contenu intégral analysé.",
-  "new_count": 66,
+  "new_count": 14,
   "source_errors": [
     {
       "source": "La Réclame",
@@ -184,6 +184,94 @@
     }
   ],
   "articles": [
+    {
+      "title": "travail indépendant : Les articles associés à ce mot clé - Page 1 - E-marketing.fr",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tSGkzcEx6MWpURGZkblNwUkQtTDBiMzFpbjRkU0hUUlhsanR0dUYtRDhwYmpoYVZDTmxSemJNaTM0amV0NlNhNm1Ebk5RSzdBVVN0R19BNVZwSXdNTUln",
+      "source": "E-marketing.fr",
+      "date": "2026-12-05T02:15:34+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 34,
+        "tags": [],
+        "source_tier": 3,
+        "reason": "Actualité sectorielle ou RH à qualifier",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Matter signe la campagne de Noël 2026 de Jeff de Bruges - L'ADN Data",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmxsUHVzMGViU25WYndkQUY4WjU0NnhKVmNfNFl6Y2t0R3BGMktiQXNDenJMVW1NZlpMSF9RM1JUMGhudXk4RS1DaXN3TWt1TXd0cV9salNEMUFLZ2ZjRkpTdHRqUlNzNjJ2V19SM2cxVEVzUnNyUjJlSlJPMmhvRnd1eWsxYl81amNTTFl0VUdJZw",
+      "source": "L'ADN Data",
+      "date": "2026-12-04T17:19:16+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "site:ladn.eu (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 49,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 1,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Le directeur régional de France Travail Centre-Val de Loire invite les DRH à venir le voir ! - ANDRH",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdllnRjFnZmFnSkhmYUtsOGpQTXpkcjlJU0dVM1gtSjFMLWRIT0o3RW1KU0hXQzhuemJuY3dGNWNaWDFBMU85R2RVOTYwdzZzYXJfTU8xQ3plai03MXJnblRaVVVaaUQySTRYaE1jSndWeWxySTU1Q0ZubTRSYWxKU2gzT1dHTm9PZVRuQ1dCdDVJOVBPZlpjZldHOHZ6SUlwd2xObXpxM1prZFFfZUo2b3lRZFNhYk1zZXdF",
+      "source": "ANDRH",
+      "date": "2026-12-04T16:58:07+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:andrh.fr (recrutement OR marque employeur OR RH OR carrière)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 37,
+        "tags": [],
+        "source_tier": 2,
+        "reason": "Actualité sectorielle ou RH à qualifier",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Le DOOH, média publicitaire le plus apprécié des Français selon Kantar - CB News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTdvXy1CR000T181cjNibUFWV2JlSU03WFFKRWljV1M3QnFyaGZPMGMtNERMdUpxOGtjNmdXRVpNNzZDb0xoNDU4Rk9CZjlIY2NNdnloN3lJS1pSWUZoVkNRVkE2UTJ6aTNRaU9qX2RGeVVfM0laUUVVVklWT2xpbGVTMmlBUWVOMXc",
+      "source": "CB News",
+      "date": "2026-12-04T16:01:54+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "site:cbnews.fr (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 49,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 1,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
     {
       "title": "WordPress mise sur l’intelligence artificielle pour transformer la création de sites web - Siècle Digital",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJla1pnT28tUllDdVI4ckhhN25mVmxoVng2bkpxWF9Jd21EbWNoOVE2MkFJYXRVejVyUXNnbGxaX19yVnptaEp0WHdqM2N4TzYzY2NwZk8yZTQ4MHBITTFSWVBEejh1Z3kzTDRNc1ViLTVMTkNiMUtqZXh5RUtoMVVzSDNlckVTbW5oRDAtLU16Wldvb3NQVXBoUVdGSGsydTdTOFdGSEk5TjQxT3NBLVZoMm8zMjE0SDU3cVo2eVBTUQ",
@@ -248,6 +336,50 @@
           "campaign"
         ],
         "source_tier": 1,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Revue du web #617 : la revanche de la Gen Z, un jour sans fin et nom d’un petit bonhomme ! - Parlons RH",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOG9kVVM1M0J1VXc1dUN1UGczTlRCOXpKQmljazRLUGxaZnVienREeFpqa28zOWJiMGtBbGtoUmRGSmRYQ3ktWXV5cnZMUEVMX3FRZmQ1WWl2eXktMExUZk1EMVJBWFRpMWs0ZFRVX01XNjhCZ1Y3aE40dDNnM3EydW1scHpJQklzUVpZX2Rjck9vNTdISlBrRWxGR0ZNbllQSVhCcUNodFFrY0hxZlBz",
+      "source": "Parlons RH",
+      "date": "2026-12-04T13:36:14+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:parlonsrh.com (recrutement OR marque employeur OR RH OR carrière)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 40,
+        "tags": [],
+        "source_tier": 1,
+        "reason": "Actualité sectorielle ou RH à qualifier",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Spotify Wrapped : les gens deviennent fous avec leurs twins - La Réclame",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNTZoU3VRYmo4RnUzV3lnR3V1Qk0xR2JsUE9uLVo5ekFldXo0WE5UWkRydUZRaVlEN0g1SDVrY2pjcjRaNG1rS0NTN2FsLWlIOWtHVVg2NEtueVFHdTFBVTgxZw",
+      "source": "La Réclame",
+      "date": "2026-12-04T13:10:20+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 46,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 2,
         "reason": "Idée de campagne ou dispositif créatif à explorer",
         "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
@@ -455,6 +587,29 @@
         "source_tier": 1,
         "reason": "Actualité sectorielle ou RH à qualifier",
         "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Santé mentale des aidants : le Gouvernement et Babel lancent une campagne - E-marketing.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOenFXNndwRWxtc196OTkzeTg3d3FYVmhDVlVBZmc2NVlLNF84YVowTkhDLXFCQ1ZLUEVrTVVoSWotaXRVN3dHSVFzWW8yeTlneWN4QzhBdUtzQlBhV1h3TFN5MVo2YWZQSzhCTW9aZ0ZnNmgwTFc3MEJ3ZXh2eU5hYWdHMHJZOXRtMWdYT2d1V01pVkFXZUZNdkJvYlFvSDhxZkZaZ2Zib1JzR2RBaVNpN2Z4VkRNWktxYlJEbGFnUkJBbDU2Y0FHaDEwcVFzZ3dW0gHWAUFVX3lxTE0zdEp1N2pDRW5scWRJbmZUZS1KLWNSbGJsdXEydXd6cldBeW1POHBsTE9RcllBdWtQZFQyclJnSGZvNjBrWER6MDBMa0w4VG85MkpYbUJaaDdfUFJtdGpnWjVXSG0zbWpHZk9CQXRFOFVvT0xfSkZmaFJjeWpKaGFDMFRwdENCNmFJZTFJUnpTY1V3S2JreWJaRFBWNFRVS0J3UDlqNVBtZzdXUWpKcW9oaXJ3TEEtNXVBSHhuU21iODFlVHVyRzhEMk80RG9qUnBCQkJvMkE",
+      "source": "E-marketing.fr",
+      "date": "2026-12-04T08:15:52+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 43,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 3,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }
     },
@@ -730,6 +885,29 @@
         "source_tier": 1,
         "reason": "Idée de campagne ou dispositif créatif à explorer",
         "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Celio et McDonald’s lancent une collection capsule pour les fêtes - E-marketing.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1NydHA4Zk52N1BmbGpiSHNNLTB5RDdxdm1PN0hIVklRRzMxbktpWkpIeWdOd201dVNPMkFfUHRYUEhXaC1XR0RDcFNhZ1piMFBISExaaFRuYU51RHpMLW02Unl0LXdMU2hwN2RJNnZJcVl6V3VQNG5OOGNMSlRuY2hGX2FweGo3bVpRNG4xWEpfUDVSNUR4cUVQWWdTSDdBeVQzQkFnd29fNXZtUWQxbGxmZEJ6Z3JpOU04UmVjZS1mSWoyNExGekdtcTk5ZHZWWXfSAbwCQVVfeXFMT2h6RmtMQWNQclJ1TjVfa2JCd1RIWURyY0d2Zm1wWDZTRXVDRUxtR3lNeEpuYVM3OFI2blhvN2huMVNxMkF2QjBPYWNQajFCREFDSWdjZ1NSdXV6Z1FTdy1zYng5ZE5yR2JPTDRFaWttbGFrZkxHTlVoTW9kdUVyaHVKZXREZVlnOTktY0N3TkpVazN3emYzVnF4aDhRMnluUVZfRlhCV1JhVl9faVdfNHNERHdiT3paVVBUc3hBUGpIbjA2cUJFQ0hVU3p2Wnhya21yWmpraUVibjUwbGZTdEZRVHVPWVFKRHh1Y0JLZVY3YmUxVmVoamJjUDFfSm96Qm5FZ2ZJdnQ2ZXBiUjBOUGZWaGdhc0NTcG15dmhRUGVYZ3N6NEpTQTdac3F2LUlDRnA4UkZvSi1jLUdHYg",
+      "source": "E-marketing.fr",
+      "date": "2026-12-03T16:12:46+00:00",
+      "section": "France",
+      "sections": [
+        "France"
+      ],
+      "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 50,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 3,
+        "reason": "Actualité McDo directement exploitable pour la veille",
+        "angle": "À creuser : quel impact sur l'image de McDo ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }
     },
@@ -1685,6 +1863,29 @@
       "type": "article",
       "editorial": {
         "score": 47,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 1,
+        "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Le Beausite Hôtel & Restaurant (3***) recrute son Chef de cuisine - L'Hôtellerie Restauration",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDVzUnlVMEdwb2VkR0pFWTVEcTR2WHZRRXVILWRYWms3NERabFJsTktDT3h2WS1FWnA5RFpOcnNadUs0OUp0SUtKUG9XMDQwQkxVQjFxLVk0MHJQcFB1MS12S04wcWNsQ0dybWZsNkpmX3RLaGczSmtSQVNWNFV3TkE0RWp0TFNTQmlLX1pxbXRGcUh0azJPRnE4OFVXSkFQVHp0M3hiOTE",
+      "source": "L'Hôtellerie Restauration",
+      "date": "2026-12-02T12:42:38+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 55,
         "tags": [
           "impact"
         ],
@@ -3058,6 +3259,29 @@
       }
     },
     {
+      "title": "Avec Deliverect, McDonald’s revoit les coulisses de McDelivery - Snacking.fr",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVmNzQjFCcGRwYnR1LXgtWTVfWkZMVTBHbVJ2MEVJemdTWXZiNWMySk5nZFhDVUN6UUs1NnZUMXNWUU5uTDVKYUtUbU9KU2VNT0pIYzkwa2FMdGJOZV9SMi1aVUY3QVhWMWR4NkNNVE5GQnY4NXJidzZyaU1OcnVjNWRWWEh5TjU1NnlhREZlem5FQnBQVWRLNm4xdmZGYnNLcFBMUA",
+      "source": "Snacking.fr",
+      "date": "2026-11-30T18:43:00+00:00",
+      "section": "France",
+      "sections": [
+        "France"
+      ],
+      "query": "site:snacking.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 56,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 1,
+        "reason": "Actualité McDo directement exploitable pour la veille",
+        "angle": "À creuser : quel impact sur l'image de McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "Quelles compétences les RH devront-ils maîtriser en 2027 ? Les réponses de six experts - Focus RH",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3RldWF6WktlNE5FZ195UGVsaE90bjVlek9ZUnhkcl8ybmI1MDJhN242TXA5OXBBcmxtODYzV01qZHZjcXZrc3o5YWdKR0RCOHREQmhlS1JfYnQ2TjVabE5OSkExWElRNU1ndDlTSGpZcnBvUkN2bWZPZEVqN3pHYjFfWk5CTDVHUUpyeTZQazRMYkxvUjZwWkpVelFVWEdIT1dFSnRZZFQwXzE2emlIMkhQRGl2RERQZUo3RjFPTEVCRDlESkxXa0hRWQ",
       "source": "Focus RH",
@@ -3766,7 +3990,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 49,
+        "score": 45,
         "tags": [
           "campaign"
         ],
@@ -3789,7 +4013,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 46,
+        "score": 42,
         "tags": [
           "campaign"
         ],
@@ -3812,7 +4036,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 57,
+        "score": 53,
         "tags": [
           "campaign"
         ],
@@ -3835,7 +4059,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 50,
+        "score": 46,
         "tags": [
           "impact"
         ],
@@ -3858,7 +4082,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 43,
+        "score": 39,
         "tags": [
           "campaign"
         ],
@@ -3881,7 +4105,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "impact"
         ],
@@ -3904,7 +4128,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 55,
+        "score": 51,
         "tags": [
           "impact"
         ],
@@ -3927,7 +4151,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 46,
+        "score": 42,
         "tags": [
           "campaign"
         ],
@@ -5493,6 +5717,27 @@
         "source_tier": 2,
         "reason": "Idée de campagne ou dispositif créatif à explorer",
         "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Qu’est-ce que… le blurring ? - Parlons RH",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aQW5RVjlsUlFvUWIzYkw0XzNRZ1FjTGNyQTliODJlQkhkdERMbkpGUEFaWjBxdnNvbU1laWNHN29VOEFVNkhRc0lhYS1pa0xhODd4d0VQRlo5WFdjbXR6bA",
+      "source": "Parlons RH",
+      "date": "2026-11-25T08:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:parlonsrh.com (recrutement OR marque employeur OR RH OR carrière)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 36,
+        "tags": [],
+        "source_tier": 1,
+        "reason": "Actualité sectorielle ou RH à qualifier",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }
     },
@@ -9218,6 +9463,29 @@
       }
     },
     {
+      "title": "Rockstar Games - agence - HEROIKS - agence Publicité / communication / 360 - La Réclame",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKbW9TczBZeEhYV3ZxQm04d2pzUFlhelpuaGRtbFo2Vkpsc2pxU2YwUzdWbWpwZkZ2WmxOTE9kZFFOVDREVlhEVmZKRm5YdDZXaUxzVWVKdGZndmZIUVZKV2NmV2JEWlBhdUZ5R1ZvNlI",
+      "source": "La Réclame",
+      "date": "2026-11-18T15:36:22+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 42,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 2,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "Campagne média nationale pour le retour de GTA VI - Rockstar Games - HEROIKS - agence Publicité / communication / 360 - La Réclame",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVhGdF9ZNktxVUFFcWZqc0xxRV84aU13TDFFRjdaeVpIQ3VXNmVlMGhzRmsxVFo5QkdXYjhnbEFTVVFqd2t0Ul9VMEFsQUpuS3lzUDN4dmVVbnFYVDRwQmFHVXhQX1JEbklqRlBXZFBMYU1fVkRjdUY4TV9XZEx2LUtoM2I2WlIxVGVxU0FHWlRjVnd0aUE",
       "source": "La Réclame",
@@ -11803,7 +12071,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 44,
+        "score": 40,
         "tags": [
           "impact"
         ],
@@ -11826,7 +12094,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 45,
+        "score": 41,
         "tags": [
           "campaign"
         ],
@@ -11849,7 +12117,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 47,
+        "score": 43,
         "tags": [
           "campaign"
         ],
@@ -11872,7 +12140,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 33,
+        "score": 29,
         "tags": [],
         "source_tier": 2,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -24866,7 +25134,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 47,
+        "score": 43,
         "tags": [
           "impact"
         ],
@@ -24889,7 +25157,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -24912,7 +25180,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -24935,7 +25203,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -24958,7 +25226,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 34,
+        "score": 30,
         "tags": [
           "impact"
         ],
@@ -24981,7 +25249,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25004,7 +25272,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25027,7 +25295,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 39,
+        "score": 35,
         "tags": [
           "impact"
         ],
@@ -25050,7 +25318,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 32,
+        "score": 28,
         "tags": [],
         "source_tier": 1,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -25071,7 +25339,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 33,
+        "score": 29,
         "tags": [
           "impact"
         ],
@@ -25094,7 +25362,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25117,7 +25385,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 40,
+        "score": 36,
         "tags": [
           "campaign"
         ],
@@ -25141,7 +25409,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 54,
+        "score": 50,
         "tags": [
           "campaign",
           "impact"
@@ -25165,7 +25433,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25188,7 +25456,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 43,
+        "score": 39,
         "tags": [
           "campaign"
         ],
@@ -25211,7 +25479,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25234,7 +25502,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -25257,7 +25525,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25280,7 +25548,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 29,
+        "score": 25,
         "tags": [],
         "source_tier": 2,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -25301,7 +25569,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25324,7 +25592,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 47,
+        "score": 43,
         "tags": [
           "impact"
         ],
@@ -25347,7 +25615,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 39,
+        "score": 35,
         "tags": [
           "impact"
         ],
@@ -25370,7 +25638,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -25393,7 +25661,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 29,
+        "score": 25,
         "tags": [],
         "source_tier": 2,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -25414,7 +25682,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 42,
+        "score": 38,
         "tags": [
           "impact"
         ],
@@ -25437,7 +25705,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 45,
+        "score": 41,
         "tags": [
           "studies"
         ],
@@ -25460,7 +25728,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -25483,7 +25751,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 33,
+        "score": 29,
         "tags": [
           "impact"
         ],
@@ -25506,7 +25774,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 39,
+        "score": 35,
         "tags": [
           "impact"
         ],
@@ -25529,7 +25797,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 39,
+        "score": 35,
         "tags": [
           "impact"
         ],
@@ -25552,7 +25820,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 43,
+        "score": 39,
         "tags": [
           "campaign"
         ],
@@ -25575,7 +25843,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 32,
+        "score": 28,
         "tags": [],
         "source_tier": 1,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -25596,7 +25864,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 32,
+        "score": 28,
         "tags": [],
         "source_tier": 1,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -25617,7 +25885,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 26,
+        "score": 22,
         "tags": [],
         "source_tier": 3,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -25638,7 +25906,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 47,
+        "score": 43,
         "tags": [
           "impact"
         ],
@@ -25661,7 +25929,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -25685,7 +25953,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 56,
+        "score": 52,
         "tags": [
           "impact"
         ],
@@ -41403,13 +41671,12 @@
       "section": "RH McDo",
       "sections": [
         "France",
-        "Local",
         "RH McDo"
       ],
       "query": "McDonald's France recrutement emploi",
       "channel": "Google Actualités",
       "editorial": {
-        "score": 74,
+        "score": 66,
         "tags": [
           "impact",
           "newsletter"
@@ -42414,6 +42681,29 @@
         "source_tier": 3,
         "reason": "Pratique RH ou marque employeur potentiellement transposable",
         "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Contre-Feu et Buzzman détournent les carottes de tabac pour dénoncer la vape - Dans Ta Pub",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56dEJNdnhrdDYwdWpWdGMwaWVhZS1TcVdsWHhkblZpbDc5YTZKZTFPR0tvc1Y0NlNHQW5zYzRDRW82VFVkSzJidGpWdEZKOTRZekM2Vm1LZzczSjVkODMzYWFadm1xRFZFY2ZEZXpn",
+      "source": "Dans Ta Pub",
+      "date": "2026-07-02T07:00:00+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "campagne activation guerrilla marketing affichage",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 37,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 1,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }
     },
@@ -43926,6 +44216,29 @@
       }
     },
     {
+      "title": "🎙️1000 Talents RH Réseaux : le podcast pensé pour celles et ceux qui recrutent sur le terrain. Recruter dans le réseau automobile demande aujourd’hui bien plus que publier une offre et attendre les candidatures. Les attentes des candidats évoluent. La tran - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdV9RMkZRZUdnZGU4UXhVUHJRR0hMeHl3MzFDQlFMWlZpUmFoaEQ3enRFX0t2aEdJeXFkOVMzRmlmSG0ySjF3dzRvTmFMbUhWN21DbDZfQmxOM2FKa3RPUjFUTVR4SDFnVnpjMHhVQ1NnbnBxajB0XzNGNzd0UVczaXpNUVlzYWhDRU5yc0NrdG93ajJIWlYxYnhxNUlnZFBLNE5JaDBLeF9WdTJVcmZOX0xLMVlLNC1MR05uUVZjaGxTU19JY3BlMkt4QTNXYXNlOEVkZGl5OA",
+      "source": "LinkedIn",
+      "date": "2026-06-11T07:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:linkedin.com/posts communication RH expérience candidat",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 29,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 3,
+        "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "Burger King, EDF, Twingo… les idées marketing de la semaine (8 au 12 juin) - E-marketing.fr",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWU1aFJYODQ3Q3ZiOEVoRzEzOWJSVkFhTFBHWUJfYzVKN1daNFpCakJvOWx5R09hWnEycmZwaTl5V3JJbmt0UHJ6MzBJV0F5VHV4WlZMaVhEektKc25Kc1RSTFRlNTFnN0liNmZXckNvUEx4YmNIMmg4dHN0QVlOQW9DYmdyMUJqNEU0VW1EQlZMT1VqMWJzbG0xQWwyNXBFWjZsYWd5dEVUSEE",
       "source": "E-marketing.fr",
@@ -44308,100 +44621,6 @@
         "Campagnes créatives"
       ],
       "query": "site:cbnews.fr (campagne OR publicité OR marketing OR créativité)",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 37,
-        "tags": [
-          "campaign"
-        ],
-        "source_tier": 1,
-        "reason": "Idée de campagne ou dispositif créatif à explorer",
-        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Gen Z et millennials : la fin de la carrière traditionnelle ? - Deloitte",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTNTUW9HYXUzT2ZmM1oyaVg3Znl3LURyMTJTbUJGaG1DSER0cExTSGluZlFUbm1IT2ZjMW4xbi1fQkFveE9Edy1fRFpGVHFQZS1XLTBUX3BOaTRCS0sySXJUNmtvQ3FvZXFvUVRCNC00VWd1Si1zT0FJb3Bad2ROMnk4NVIyY1BKZG5aTVNrTEQzd2U1MnZhdXl0NzQ",
-      "source": "Deloitte",
-      "date": "2026-06-08T07:00:00+00:00",
-      "section": "Inspiration RH",
-      "sections": [
-        "Inspiration RH"
-      ],
-      "query": "étude baromètre employeur RH jeunes travail",
-      "channel": "Google Actualités",
-      "editorial": {
-        "score": 29,
-        "tags": [
-          "impact"
-        ],
-        "source_tier": 3,
-        "reason": "Pratique RH ou marque employeur potentiellement transposable",
-        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      },
-      "type": "article"
-    },
-    {
-      "title": "Le FBI alerte sur une campagne chinoise de recrutement déguisée sur LinkedIn et Indeed - Siècle Digital",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRGF4SGU0bTFVNURaenJsc3NHVGJpRXRpanEycGJjSXgyV2J0ajRKVDUzVmpyQlNYQnlTMTBDdXUzMGN0TG82cHlpY3hPRFktcUtqUjJvcVRiWmYtNG9Ga2ZTb0E0djk3aTNoczJCNk0waUwtS0JaaHpieC1BVndkUVhoaDcyMVRLOS1Nd1Jlc3BuM0lWU21BcFA2Z2hxRG5fcVZ3cFFBTC1udkwzZ1I2MTRsZU5iclhoZHNpWkdzdWM",
-      "source": "Siècle Digital",
-      "date": "2026-06-08T07:00:00+00:00",
-      "section": "Campagnes créatives",
-      "sections": [
-        "Inspiration RH",
-        "Campagnes créatives"
-      ],
-      "query": "site:siecledigital.fr (campagne OR publicité OR marketing OR créativité)",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 49,
-        "tags": [
-          "campaign",
-          "impact"
-        ],
-        "source_tier": 2,
-        "reason": "Idée de campagne ou dispositif créatif à explorer",
-        "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Coupe du monde de football 2026 : 10 publicités qui dominent déjà le terrain - Stratégies",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV193cnJfYlNzXzBUbjRUbU5UeC12S2MxN1pCdmo1S0RZYllES2NtWDdRRHBOV2hsRjJ3VExhZ2ZaRG50RFZxS09sSzUtNEkwMm1yRExBRkR3N2xlMW9XOFZGUEtFN3B1WVNRa0VWakMxS0IyMzA5aGRELUN6V3R6RWtLOTBtM3V3NERuMVZkYzRvNkticTEtRkVlZmNGTDNuQU04LVliQlpBNWtIU3h1OW9CQjdDcFBjczlUa1VpWVBybUQ5S1Q4RTRDSTQ0WUo2",
-      "source": "Stratégies",
-      "date": "2026-06-08T07:00:00+00:00",
-      "section": "Campagnes créatives",
-      "sections": [
-        "Campagnes créatives"
-      ],
-      "query": "meilleures campagnes de publicité 2026 France",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 37,
-        "tags": [
-          "campaign"
-        ],
-        "source_tier": 1,
-        "reason": "Idée de campagne ou dispositif créatif à explorer",
-        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Publicité vidéo : le grand benchmark qui décrypte plus de 100 campagnes - Dans Ta Pub",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1obEljZk5TNEluZWxINzFQQmNEcXRJVnBGVWxTTS0zcFp3TmpyaDBsbm9nQm5kRFU5bDR6Z0xpUmhFc1BrblZRdHBIWVdaUGdSdVUydHhFWWtmZVNibUVTVlhucUJldmNhWWc",
-      "source": "Dans Ta Pub",
-      "date": "2026-06-08T07:00:00+00:00",
-      "section": "Campagnes créatives",
-      "sections": [
-        "Campagnes créatives"
-      ],
-      "query": "site:danstapub.com (campagne OR publicité OR marketing OR créativité)",
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
