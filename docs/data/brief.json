@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:48:09.701984+00:00",
+  "updated_at": "2026-12-08T19:33:25.544529+00:00",
   "sections": {
     "France": [
       {
@@ -182,32 +182,120 @@
           "angle": "À creuser : que fait différemment cette enseigne ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
+      }
+    ],
+    "Inspiration RH": [
       {
-        "title": "Un deuxième restaurant Quick dans le Morbihan : on connaît sa date d'ouverture - Actu.fr",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNng5MTdWUHZBYThYb1lFWmlDTi1hUmZYbmdKUFJTY1RrRmZMTnB0NXpvSVpKbE5vT25PUF9OTk40NFIyeXktR2JNNmFBWE5nWEN1ai1DMVRIVWd4V1dXQzM1cUdtaDVHN0k4UGhzdkJoN0hMYTllbUVQVHkyODFOYVNPX3VCSXdKaDhneWJYTlBQU3FJOXQzQ0RvRk85UFNQdXVnRHdtbzBjUTVSZVJfa2tvang5cy1OcDdiRzA2WldlMlhjZWc",
-        "source": "Actu.fr",
-        "date": "2026-12-06T16:00:02+00:00",
-        "section": "Concurrence",
+        "title": "Recrutement 2040 : Rassam Yaghmaei imagine un recruteur davantage coach qu’évaluateur",
+        "url": "https://myrhline.com/type-article/avenir-metier-recruteur-rassam-yaghmaei/",
+        "source": "myRHline",
+        "date": "2026-12-08T13:00:50+00:00",
+        "section": "Inspiration RH",
         "sections": [
-          "Concurrence"
+          "Inspiration RH"
         ],
-        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
+        "query": "Flux myRHline",
+        "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 48,
+          "score": 44,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "IA en RH : peut-on tout déléguer sauf la responsabilité ?",
+        "url": "https://www.parlonsrh.com/ia-en-rh-peut-on-tout-deleguer-sauf-la-responsabilite/",
+        "source": "Parlons RH",
+        "date": "2026-12-08T13:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Parlons RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Formation : comment passer de la satisfaction à la preuve d’impact ?",
+        "url": "https://myrhline.com/type-article/mesurer-impact-formation/",
+        "source": "myRHline",
+        "date": "2026-12-08T06:31:43+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux myRHline",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 44,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Quel jour de l’année compte le plus de salariés en congé ?",
+        "url": "https://www.helloworkplace.fr/jour-conges-france/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-08T06:20:11+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
           "tags": [
             "impact"
           ],
           "source_tier": 1,
-          "reason": "Signal concurrentiel à comparer à McDo",
-          "angle": "À creuser : que fait différemment cette enseigne ?",
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      }
-    ],
-    "Inspiration RH": [
+      },
+      {
+        "title": "« Il n’y aura pas de détente sur les métiers en tension en 2027 »",
+        "url": "https://www.helloworkplace.fr/interview-carrefour-sebastien-melenchon/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-08T06:07:49+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "Comment les tests psychométriques aident à identifier les leaders ? - Culture RH",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUV6OVRvSzU4UUxzQWdveHFvdjlXSWp2d1pwcXdNVHV2WDkyWGdFSjRUMzJIZTNSWF9EMzc5bTR0UjRtSlRKaHhKem9sSklPaFZEb3JvenZTUFJfZVNQcWlHd2FpY1BKbkE5azFXb1pidHNoU01OU2dhX1lIV01ZZXlB",
@@ -274,118 +362,32 @@
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
+      }
+    ],
+    "Campagnes créatives": [
       {
-        "title": "Exploiter ses entretiens annuels avec l’IA : de la donnée brute à la décision RH",
-        "url": "https://myrhline.com/type-article/ia-entretiens-annuels-analyse-donnees-rh/",
-        "source": "myRHline",
-        "date": "2026-12-07T07:11:52+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux myRHline",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 37,
-          "tags": [],
-          "source_tier": 2,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "5 formations pour créer son site Internet avec WordPress",
-        "url": "https://www.blogdumoderateur.com/selection-formation-creation-site-329/",
+        "title": "GTA VI, Grand Frais, Ciao Energy : les leçons à tirer des dernières campagnes social media de 2026",
+        "url": "https://www.blogdumoderateur.com/gta-vi-grand-frais-ciao-energy-dernieres-campagnes-social-media-2026/",
         "source": "Blog du Modérateur",
-        "date": "2026-12-07T07:00:23+00:00",
-        "section": "Inspiration RH",
+        "date": "2026-12-08T06:00:20+00:00",
+        "section": "Campagnes créatives",
         "sections": [
-          "Inspiration RH"
+          "Campagnes créatives"
         ],
         "query": "Flux Blog du Modérateur",
         "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 44,
+          "score": 46,
           "tags": [
-            "impact"
+            "campaign"
           ],
           "source_tier": 2,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       },
-      {
-        "title": "Ce que l’IA va changer pour vos recrutements d’ici 2032 (et comment l’anticiper)",
-        "url": "https://www.helloworkplace.fr/ia-changements-recrutements/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-07T06:22:35+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Souffrance au travail : 65 % des français la cachent - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04X1RSTnprMVJjaC1qaHFES3Z3N2pmdm1qVVh3WTVZcEdOcFRnMzJsR3QzS1pwamhBaUVtbWhiMnV5ZUNERW11ODltcjZhRDZPNzlnWWptdklQT296RGZhZUhPenQ",
-        "source": "Culture RH",
-        "date": "2026-12-07T05:06:37+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Esprit de synthèse : définition, méthode et exercices pratiques - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYW42X1ppSjhpSlk5OEUtUGQxXzJCUWJuVG5RQjNZWmJrMVczLVZ3UzdfQnp1V3h6NmV3OWd5N1pFdnl2aWJ2QzBOelU1c1d5SHZQck1rVmZtLTl1Yjd1OFNuNDRnOVFNYkZHVlRlZWV0dkFOXzBmRTF5VUxYaDRzS3lMOGs",
-        "source": "Culture RH",
-        "date": "2026-12-07T04:00:36+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      }
-    ],
-    "Campagnes créatives": [
       {
         "title": "McDonald’s et TBWA\\Paris font du Secret Santa le fil rouge de leur campagne de Noël - J'ai un pote dans la com",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vRWdyZG9yVXVFWTQtSmxlenJpMjRFNnk5dVpfUzZQSWp1Q0ZvYU82ZmFSMnA4bHh1bVoxOWk5NHFwRE9peXo2MkliZ1hPTUpBbnVaRXc3ZF9YOVZHT1Y5UXJ2Q3AxNzVpWGc1eFRsTFdWY0I0UlB4bWh3dmx5UEk",
