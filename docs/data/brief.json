@@ -1,31 +1,7 @@
 {
-  "updated_at": "2026-12-09T22:28:58.294460+00:00",
+  "updated_at": "2026-12-10T08:40:43.185343+00:00",
   "sections": {
-    "France": [
-      {
-        "title": "Sorti de terre en un temps record, un nouveau restaurant du géant McDonald’s a ouvert ses portes en Nord Finistère - Ouest-France",
-        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTEVmdnFTOWdfWVRPanVvalZSa1QwOU5rYUs5RDdzRGNoM3cyWG1WbXBsbzhDR3VENGdfU3RfQmdOTnh1S2laaGJkMUE1ckFXVWRwS0JMVTl0bVk1VFJVdzVCOHQxbXNxYzNMVUZrUXNvVmpGNTM5Z3htYkNVd2xZZ25tYnlqcGVxUDE1SjNqTzlqdF9GWEFTOEl0RXI1dWk1b2lqSDA4VTl3cWMwdGRwNXJqNjBCWW5RMDZFYWIxeU5wR2dZdFdmMHFlR2M2aHRrVV9yREl5OW54Q2Y0U2dPdXk0dVdmZHBCVWxuQWg2Q0ZlS19MRzVENnVKSEhKM2tQWUd2UERxd0RLckR4cGNjMnNHdWFrVjMxdVY4ZzFxdjQtN3I3anhYOQ",
-        "source": "Ouest-France",
-        "date": "2026-12-08T13:45:06+00:00",
-        "section": "France",
-        "sections": [
-          "France"
-        ],
-        "query": "McDonald's France polémique conditions de travail",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 50,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 3,
-          "reason": "Actualité McDo directement exploitable pour la veille",
-          "angle": "À creuser : quel impact sur l'image de McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      }
-    ],
+    "France": [],
     "Local": [],
     "RH McDo": [],
     "Concurrence": [
@@ -51,9 +27,101 @@
           "angle": "À creuser : que fait différemment cette enseigne ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
+      },
+      {
+        "title": "Burger King ouvre un restaurant à Strombeek-Bever, près du Heysel, avec une quarantaine d'emplois - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHlOLS1MY0hDMlJNMHNQQXlZZnpwLVJfN1VFU19jV2RMbW1hb1ZGNWZqWmx6M0pPY1NHNnVWNEtLdGQxVHFmTl9XNDVKd0c0QzVKNmotbnh6X3ZuR3owYVZvekc5QjY2WmplZVZSbDVUNEEzUVJBQk5mdTBXMURJODVCOTNpUW9vYmhj",
+        "source": "L’Express Franchise",
+        "date": "2026-12-09T10:59:06+00:00",
+        "section": "Concurrence",
+        "sections": [
+          "Concurrence"
+        ],
+        "query": "site:lexpress-franchise.com (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 50,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 3,
+          "reason": "Signal concurrentiel à comparer à McDo",
+          "angle": "À creuser : que fait différemment cette enseigne ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
       }
     ],
     "Inspiration RH": [
+      {
+        "title": "Messages d’approche : comment obtenir une réponse de vos candidats",
+        "url": "https://www.helloworkplace.fr/messages-approche-candidats-aucune-reponse/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-10T08:18:27+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Ces 6 moments où se creusent les inégalités femmes-hommes au travail",
+        "url": "https://www.helloworkplace.fr/inegalites-femmes-hommes-insee-2026/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-10T06:25:24+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Présidentielle 2027, quel bilan carbone pour les campagnes des candidats ? - INfluencia",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXd5R0JaRzVITDI3NnZZQzFnelo4Y05EeUtpbVRsRThjRnpQV2pxNlRfeWwzOHowTlNXV3hpZHRKSGFISkpjSlNlWWRkZVlVNXF0d2pHeWZIelV0Q2s4OVZyZTBtT1N2TzVSWjhiQVpNRmhXWWVqWE5tNERlZm45NDI4eWF4a01UQXp0ell6MUpQWnVZR1U0SVJjZWpqX0FQU2lqUmMxM2FPa28",
+        "source": "INfluencia",
+        "date": "2026-12-10T04:53:08+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Inspiration RH",
+          "Campagnes créatives"
+        ],
+        "query": "site:influencia.net (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 61,
+          "tags": [
+            "campaign",
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "Recruter en startup : le livre blanc RH gratuit - Apec",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDhXUEVaeEZURVEtZEtnWXVkcThpRS1KX3ZYOVhiYlRXYjB1elVSZGRObzFPZm95WW1vejZnQUtFNEZINjZfMEhCdy13bGNNSXFNSTEyQV9Dc25ZU2gwRThRdFM1X2dtTDdsdXFaN3daVmtETUJmR1VId2pmbWp5ZXc3NTRPbGJuUlE",
@@ -164,78 +232,80 @@
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
-      {
-        "title": "Cols bleus et cols blancs : des carrières encore cloisonnées ? - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZW5nWWxYNG9RNHI1Q2tidUVLckN3R0ptb2FQaUstOTByT09yZkNCS1l6ZF93ekMyYkdMZFU1NHBTLS1lVXNRSDdhWHVPSExvWGg5ZjJGdGFGUQ",
-        "source": "Culture RH",
-        "date": "2026-12-09T11:05:56+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Valentin Konrad : « Le recruteur ne disparaît pas, il change de rôle »",
-        "url": "https://www.parlonsrh.com/valentin-konrad-le-recruteur-ne-disparait-pas-il-change-de-role/",
-        "source": "Parlons RH",
-        "date": "2026-12-09T09:00:00+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Parlons RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Pourquoi les recrutements ne repartent pas à l’approche de 2027",
-        "url": "https://www.helloworkplace.fr/dares-t3-2026-recrutement/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-09T06:09:27+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
       }
     ],
     "Campagnes créatives": [
+      {
+        "title": "Présidentielle 2027, quel bilan carbone pour les campagnes des candidats ? - INfluencia",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXd5R0JaRzVITDI3NnZZQzFnelo4Y05EeUtpbVRsRThjRnpQV2pxNlRfeWwzOHowTlNXV3hpZHRKSGFISkpjSlNlWWRkZVlVNXF0d2pHeWZIelV0Q2s4OVZyZTBtT1N2TzVSWjhiQVpNRmhXWWVqWE5tNERlZm45NDI4eWF4a01UQXp0ell6MUpQWnVZR1U0SVJjZWpqX0FQU2lqUmMxM2FPa28",
+        "source": "INfluencia",
+        "date": "2026-12-10T04:53:08+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Inspiration RH",
+          "Campagnes créatives"
+        ],
+        "query": "site:influencia.net (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 61,
+          "tags": [
+            "campaign",
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "IA et médiaplanning : FranceTV Publicité parmi les 13 fondateurs de TAK, lancé par l'egta - INfluencia",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPai1qb2xmMjBJcmI2ZDJOd2tMS2xZcXdBTnpfdDFtUldsaDVQNVFsQUUya3B6RU5IeXZubVpHMVpQZ2VBdERub2w3bHQtelVyQzdRaXRBZlZuZk91TEVwdXBrX0Y0dlRHU0FBeXpYRnJZajgzSWktU1RRelZsSDYyaE90bEQ3Y2dZM3VmdlpaVW52dEc2cEkzb1M3LWk0ajhZR2w0",
+        "source": "INfluencia",
+        "date": "2026-12-10T04:47:59+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:influencia.net (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "FranceTV Publicité veut se faire connaître des IA - Stratégies",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUlCMWNpRE15MWhaTEJ4dTRTQTR2ZWhaY2UwRUtiLTRkYnlBNy1rVENtVXNOWWhlY2E0a0pLLVBfSVZfUEl4U2MwSGNWaDg3eVYyMHVoZlFBTnpHOU14bDlkeEdvQU9uQTdhTzZNZ0RCUVVpWmx1WjZpTGZRTzZDa2hWOWJCdWltR01nQzhKUDFLQzRGS0swcDUtZzNHamUwNXd4ZnZkV0RkYVNxM1E",
+        "source": "Stratégies",
+        "date": "2026-12-10T04:30:01+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:strategies.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "Radio France renoue avec la publicité institutionnelle pour défendre son utilité - CB News",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjhRZ1BIdmJHTm5KaDU4NUdtSEZla0s0cVZkZU1LUVdORHBZZklHRVByM1Z1TXJfeWNjWWJYclljV3h6MnZNeFllSDJGbGUxUnJlVXNNRUtud1RJTTIxcFh5empLMjNQM05zTXkwVTg2YVpRU3NEdG1GcE5aWHdiSFc0eU1XdURZdkRoRC1Ma1N1YmNsbWx1V01jT25BYWotWHVVaA",
@@ -338,75 +408,6 @@
           "Campagnes créatives"
         ],
         "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Intermarché dévoile la peluche du louveteau - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BV08waW5fNnBrT0daVE5yenVyeXptUF9JVURsamh5WWM1S3dzTXJBd0NoYUhtTXhJMmFxZUJmZmNfeWwwVXhsTkZLRHpfYVpkdS1BSXA5UG5PdFdxdEhQSF93TlF6bl9Q",
-        "source": "La Réclame",
-        "date": "2026-12-09T17:08:37+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Et si le web audio dépassait l'écoute pour faire ressentir le monde ? - Louie Média - Sweetpunk - agence Publicité / communication / 360 - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNGWWNQMWQwMFZVb1BUMk55WUZxaHdVOWFKTE5UN0c3NlVDSzBOa3Joc2lJRWp2QjRVTzZBbmVlRTUxMFF3bnlOS0NLbjd2cXdnbVBCUnE3cUF5eWZRTWk1VTdIOGNiMlhkSU1mRGV6LXQ1aXZsM0xkTmlDWHFIdXRKOVViZmFfZjBvZVk5bUpzRjZoeTBITFZfTkdQUnk1dlFIYm9PR1RXdGxUdGZN",
-        "source": "La Réclame",
-        "date": "2026-12-09T16:35:31+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Avec Nano Banana 3, Google transforme Gemini en véritable studio de création graphique - Siècle Digital",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYVh3Y2lSVGh4aVBKUm00MWlfYzh1d2VUTHV1VGFUd1BFSWRralhhaHVzenNHc0JieGxneVFYRkhITXgwcWRzaFBwdDN3eXFNLVRta1haSnZSVjRCMXJXVGtuX3FWV2FGbjlpMUdOYkRSMldqWGhFeFBOX2dZR00zRlZHRDhnU2JYbDhmS0tDNGliY21pNjBSM214QU5HR2RoM0xxb0JPWkptSGUzZ2dTOEdwNmNnYlNqTEE1cXFnWQ",
-        "source": "Siècle Digital",
-        "date": "2026-12-09T15:53:42+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:siecledigital.fr (campagne OR publicité OR marketing OR créativité)",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
