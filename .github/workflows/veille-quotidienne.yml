@@ -8,9 +8,6 @@ on:
     paths:
       - 'docs/index.html'
       - 'docs/editorial.js'
-      - 'docs/presidentielles/index.html'
-      - 'docs/presidentielles/data/guide.js'
-      - 'docs/presidentielles/data/mesures.js'
       - 'scripts/**'
       - '.github/workflows/veille-quotidienne.yml'
 permissions:
@@ -35,17 +32,11 @@ jobs:
         run: python scripts/test_editorial.py
       - name: Récupérer les actualités françaises et RH
         run: python scripts/update_news.py
-      - name: Vérifier les règles du Radar Présidentielle 2027
-        run: python scripts/test_presidentielles.py
-      - name: Récupérer les actualités de la présidentielle 2027
-        # Un échec ici ne doit pas bloquer la publication de McDo Radar.
-        continue-on-error: true
-        run: python scripts/update_presidentielles.py
       - name: Sauvegarder les données actualisées
         run: |
           git config user.name "McDo Radar"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/presidentielles/data
+          git add docs/data
           if ! git diff --cached --quiet; then
             git commit -m "Actualisation automatique des articles"
             git fetch origin main
