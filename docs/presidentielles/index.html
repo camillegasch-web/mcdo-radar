@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#14213d">
 <meta name="description" content="Radar Présidentielle 2027 : comprendre les bords politiques, comparer les mesures, suivre l'actualité, écouter podcasts et vidéos pour se faire son propre avis.">
 <title>Radar Présidentielle 2027 · Comprendre, comparer, se faire son avis</title>
+<meta name="claude:search" content="Guide non partisan de l'élection présidentielle française 2027 : bords politiques de la gauche à la droite, comparatif des mesures des candidats par thème avec sources, actualités, podcasts et vidéos. On y compare les propositions, consulte un lexique et un calendrier, et note son avis dans un carnet. Interface sobre bleu nuit, à onglets, façon tableau de bord de veille.">
 <style>
 :root{--ink:#14213d;--ink2:#24335a;--paper:#f7f6f2;--white:#fff;--text:#1b2438;--muted:#5f6779;--line:#e2e0d8;--soft:#efede6;--accent:#b7791f;--accent-soft:#fbf1dc;--bar:#3d5a99;--shadow:0 10px 30px rgba(20,33,61,.06)}
 *{box-sizing:border-box}
@@ -528,9 +529,10 @@ function renderNotebook(){
   $("#nb-copy").onclick = async () => {
     const txt = G.THEMES.filter(t=>notes[t.id]).map(t=>`## ${t.label}\n${notes[t.id]}`).join("\n\n") +
       (saved.length?`\n\n## À lire / écouter\n`+saved.map(a=>`• ${a.title} — ${a.source||a.show||""}, ${fmtDate(a.date)}\n  ${a.url}`).join("\n"):"");
-    try{ await navigator.clipboard.writeText(txt||"(carnet vide)"); $("#nb-copy").textContent="Copié ✓"; }catch(e){ prompt("Copiez votre carnet :", txt); }
+    try{ await navigator.clipboard.writeText(txt||"(carnet vide)"); $("#nb-copy").textContent="Copié ✓"; }catch(e){ $("#nb-copy").textContent="Copie impossible dans ce navigateur"; }
   };
-  $("#nb-clear").onclick = () => { if(confirm("Effacer toutes vos notes et articles gardés ?")){ favs={}; notes={}; store.set("favoris",favs); store.set("notes",notes); renderTabs(); renderNotebook(); } };
+  $("#nb-clear").onclick = e => { const b=e.currentTarget; if(!b.dataset.armed){ b.dataset.armed="1"; b.textContent="Confirmer l'effacement ?"; setTimeout(()=>{ if(b.isConnected){ delete b.dataset.armed; b.textContent="Tout effacer"; } },4000); return; }
+    favs={}; notes={}; store.set("favoris",favs); store.set("notes",notes); renderTabs(); renderNotebook(); };
 }
 
 // ---------- Méthode ----------
