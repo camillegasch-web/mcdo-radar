@@ -12,6 +12,28 @@
 - La collecte publie `docs/data/weekly.json` et `docs/data/weekly.js`, ainsi que `docs/data/news.json` et `docs/data/news.js`.
 - Les scores et angles éditoriaux sont indicatifs. L'outil travaille sur les titres et métadonnées, **pas sur la lecture du texte intégral**.
 
+## Radar Présidentielle 2027
+
+**Site :** https://camillegasch-web.github.io/mcdo-radar/presidentielles/
+
+Un outil non partisan pour comprendre la présidentielle 2027 (1er tour le 18 avril, 2nd tour le 2 mai 2027, d'après la presse) et se faire son propre avis.
+
+- **Commencer ici** : état de la course (daté, sourcé), méthode en 6 étapes pour se faire un avis, prochaines échéances.
+- **Bords politiques** : 9 familles de l'extrême gauche aux souverainistes. Pour chacune : idées clés, arguments des partisans et des critiques, candidats, mesures **sourcées** par thème, actualités et vidéos du bord.
+- **Qui propose quoi ?** : comparatif par thème (retraites, salaires, finances, immigration, sécurité, école, écologie, institutions, santé/logement) avec l'enjeu, ce qui fait débat et des questions à se poser.
+- **Actualités** : « À la une » équilibrée (2 sujets max. par média et par bord) et fil filtrable par bord, rubrique, personnalité, média, période.
+- **Podcasts & vidéos** : sélection d'émissions + derniers épisodes/vidéos collectés automatiquement (Apple Podcasts, flux YouTube publics).
+- **Baromètre médiatique** : titres citant chaque personnalité sur 7/30 jours (**pas un sondage**).
+- **Comprendre** : calendrier, lexique (49.3, CSG, capitalisation…), guide des médias par sensibilité et organismes de chiffrage/fact-checking.
+- **Mon carnet** : notes par thème et articles gardés, stockés uniquement dans le navigateur, copiables.
+
+**Fichiers :**
+- `docs/presidentielles/data/guide.js` : fiches et mesures **rédigées à la main** à partir de la presse nationale (France 24, franceinfo, LCP, Public Sénat, Ouest-France…) et des sites officiels, chaque mesure avec sa source. À mettre à jour quand les programmes évoluent (date en tête de fichier).
+- `docs/presidentielles/data/mesures.js` : les grandes mesures expliquées une par une (comment elles seraient mises en place, effets au quotidien, arguments pour et contre), rédigées à la main avec leurs sources.
+- `scripts/update_presidentielles.py` : collecte quotidienne (actualités, podcasts, vidéos), classement par rubrique et par bord politique d'après le titre. Personnalités suivies : `PEOPLE`.
+- `scripts/test_presidentielles.py` : tests hors-ligne, lancés avant chaque collecte.
+- Un échec de cette collecte ne bloque pas McDo Radar.
+
 ## Contenu
 
 - **France** — actualités de McDonald's France et de sa communication.

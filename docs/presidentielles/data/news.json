@@ -1,0 +1,129 @@
+{
+ "updated_at": null,
+ "sources_ok": 0,
+ "sources_total": 86,
+ "new_count": 0,
+ "source_errors": [],
+ "source_count": 0,
+ "sections": [
+  "Candidatures",
+  "Sondages",
+  "Programmes",
+  "Partis & alliances",
+  "Règles & calendrier",
+  "Fact-checking",
+  "Analyses & débats"
+ ],
+ "people": [
+  {
+   "id": "arthaud",
+   "name": "Nathalie Arthaud",
+   "family": "Lutte ouvrière",
+   "bord": "revolutionnaire"
+  },
+  {
+   "id": "kazib",
+   "name": "Anasse Kazib",
+   "family": "Révolution permanente",
+   "bord": "revolutionnaire"
+  },
+  {
+   "id": "melenchon",
+   "name": "Jean-Luc Mélenchon",
+   "family": "La France insoumise",
+   "bord": "gauche-radicale"
+  },
+  {
+   "id": "roussel",
+   "name": "Fabien Roussel",
+   "family": "Parti communiste",
+   "bord": "communiste"
+  },
+  {
+   "id": "tondelier",
+   "name": "Marine Tondelier",
+   "family": "Les Écologistes",
+   "bord": "ecologistes"
+  },
+  {
+   "id": "glucksmann",
+   "name": "Raphaël Glucksmann",
+   "family": "Place publique / PS",
+   "bord": "sociale-democratie"
+  },
+  {
+   "id": "hollande",
+   "name": "François Hollande",
+   "family": "Parti socialiste",
+   "bord": "sociale-democratie"
+  },
+  {
+   "id": "attal",
+   "name": "Gabriel Attal",
+   "family": "Renaissance",
+   "bord": "centre"
+  },
+  {
+   "id": "philippe",
+   "name": "Édouard Philippe",
+   "family": "Horizons",
+   "bord": "centre"
+  },
+  {
+   "id": "retailleau",
+   "name": "Bruno Retailleau",
+   "family": "Les Républicains",
+   "bord": "droite"
+  },
+  {
+   "id": "lisnard",
+   "name": "David Lisnard",
+   "family": "Nouvelle Énergie",
+   "bord": "droite"
+  },
+  {
+   "id": "villepin",
+   "name": "Dominique de Villepin",
+   "family": "Divers",
+   "bord": "divers"
+  },
+  {
+   "id": "le-pen",
+   "name": "Marine Le Pen",
+   "family": "Rassemblement national",
+   "bord": "extreme-droite"
+  },
+  {
+   "id": "bardella",
+   "name": "Jordan Bardella",
+   "family": "Rassemblement national",
+   "bord": "extreme-droite"
+  },
+  {
+   "id": "zemmour",
+   "name": "Éric Zemmour",
+   "family": "Reconquête",
+   "bord": "extreme-droite"
+  },
+  {
+   "id": "dupont-aignan",
+   "name": "Nicolas Dupont-Aignan",
+   "family": "Debout la France",
+   "bord": "souverainistes"
+  },
+  {
+   "id": "philippot",
+   "name": "Florian Philippot",
+   "family": "Les Patriotes",
+   "bord": "souverainistes"
+  },
+  {
+   "id": "asselineau",
+   "name": "François Asselineau",
+   "family": "UPR",
+   "bord": "souverainistes"
+  }
+ ],
+ "method": "",
+ "articles": []
+}
