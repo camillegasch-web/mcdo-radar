@@ -4,15 +4,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#14213d">
-<meta name="description" content="Radar Présidentielle 2027 : veille quotidienne des candidatures, sondages, programmes, règles et fact-checking.">
-<title>Radar Présidentielle 2027 · Veille quotidienne</title>
+<meta name="description" content="Radar Présidentielle 2027 : comprendre les bords politiques, comparer les mesures, suivre l'actualité, écouter podcasts et vidéos pour se faire son propre avis.">
+<title>Radar Présidentielle 2027 · Comprendre, comparer, se faire son avis</title>
 <style>
 :root{--ink:#14213d;--ink2:#24335a;--paper:#f7f6f2;--white:#fff;--text:#1b2438;--muted:#5f6779;--line:#e2e0d8;--soft:#efede6;--accent:#b7791f;--accent-soft:#fbf1dc;--bar:#3d5a99;--shadow:0 10px 30px rgba(20,33,61,.06)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--text);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body{margin:0;background:var(--paper);color:var(--text);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.5}
 a{color:var(--ink2)}
-button,input,select{font:inherit;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
@@ -22,61 +22,106 @@ header.top{background:var(--ink);color:#fff}
 .logo-mark{width:42px;height:42px;border-radius:11px;background:#fff;color:var(--ink);display:grid;place-items:center;font-weight:900;font-size:15px;letter-spacing:-.04em}
 .logo small{display:block;font-size:11px;font-weight:600;color:#bfc7da;letter-spacing:.08em;margin-top:2px}
 .backlink{color:#d6dcea;font-size:12px;text-decoration:none;border:1px solid rgba(255,255,255,.2);border-radius:40px;padding:8px 12px}
-.hero{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;padding:26px 0 30px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;padding:22px 0 26px}
 .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#f2c879}
-h1{font-size:clamp(36px,5.6vw,66px);line-height:1.03;letter-spacing:-.05em;margin:12px 0 14px}
+h1{font-size:clamp(34px,5.2vw,60px);line-height:1.04;letter-spacing:-.05em;margin:12px 0 14px}
 .hero p{color:#cfd6e6;line-height:1.6;max-width:640px;margin:0;font-size:15px}
 .countdown{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:18px 22px;min-width:240px}
 .countdown strong{font-size:44px;letter-spacing:-.04em;display:block;line-height:1}
 .countdown span{font-size:12px;color:#cfd6e6;display:block;margin-top:6px}
-.stats{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid rgba(255,255,255,.14);padding:16px 0 18px}
-.stat{padding:4px 24px 4px 0;margin-right:24px;border-right:1px solid rgba(255,255,255,.16)}
+.stats{display:flex;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding:14px 0 16px}
+.stat{padding:4px 22px 4px 0;margin-right:22px;border-right:1px solid rgba(255,255,255,.16)}
 .stat:last-child{border:0}
-.stat b{display:block;font-size:20px}
+.stat b{display:block;font-size:19px}
 .stat span{font-size:11px;color:#bfc7da}
-nav.tabs{position:sticky;top:0;z-index:5;background:var(--paper);padding:14px 0 8px}
-.tabs-in{display:flex;gap:4px;overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:var(--shadow)}
-.tabs-in button{border:0;background:transparent;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;color:var(--muted);white-space:nowrap}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--paper);padding:12px 0 8px}
+.tabs-in{display:flex;gap:4px;overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:var(--shadow);scrollbar-width:thin}
+.tabs-in button{border:0;background:transparent;border-radius:10px;padding:10px 13px;font-weight:700;font-size:13px;color:var(--muted);white-space:nowrap}
 .tabs-in button.active{background:var(--ink);color:#fff}
 .tabs-in button:hover:not(.active){background:var(--soft)}
 main{padding-bottom:70px}
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:26px 0 16px;flex-wrap:wrap}
 .kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--accent)}
-h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.04em;margin:6px 0}
-.head p{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.55;max-width:680px}
+h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.04em;margin:6px 0;line-height:1.15}
+h3{letter-spacing:-.015em}
+.head p{margin:6px 0 0;color:var(--muted);font-size:13.5px;line-height:1.55;max-width:720px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:14px}
 .card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
-.card h3{font-size:16px;line-height:1.35;margin:0;letter-spacing:-.01em}
+.card h3{font-size:16px;line-height:1.35;margin:0}
 .card h3 a{text-decoration:none;color:var(--text)}
 .card h3 a:hover{text-decoration:underline}
 .meta{font-size:11.5px;color:var(--muted);font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:5px}
-.chip{font-size:11px;font-weight:700;border-radius:20px;padding:3px 9px;background:var(--soft);color:var(--ink2);border:0}
+.chip{font-size:11px;font-weight:700;border-radius:20px;padding:3px 9px;background:var(--soft);color:var(--ink2);border:0;text-decoration:none}
 .chip.sec{background:var(--accent-soft);color:#7a4f0e}
-button.chip:hover{background:#e3e0d5}
+.chip.bord{background:#e6eaf3;color:#26375f}
+.chip.big{font-size:12.5px;padding:7px 12px}
+.chip.on{background:var(--ink);color:#fff}
+button.chip:hover:not(.on){background:#e3e0d5}
 .card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:8px}
-.star{border:1px solid var(--line);background:#fff;border-radius:9px;padding:5px 9px;font-size:12px;font-weight:700;color:var(--muted)}
-.star.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 11px;font-size:12px;font-weight:700;color:var(--ink2);text-decoration:none;display:inline-block}
+.btn:hover{background:var(--soft)}
+.btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:14px}
 .filters input,.filters select{border:1px solid var(--line);border-radius:9px;padding:8px 10px;background:#fff;font-size:13px}
 .filters input{flex:1 1 220px}
 .count{font-size:12px;color:var(--muted);margin:0 0 12px}
-.more{display:block;margin:18px auto 0;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 18px;font-weight:700}
-.empty{background:var(--white);border:1px dashed #cfcabd;border-radius:16px;padding:28px;text-align:center;color:var(--muted);line-height:1.6}
-/* Baromètre */
+.more{display:block;margin:18px auto 0}
+.empty{background:var(--white);border:1px dashed #cfcabd;border-radius:16px;padding:24px;text-align:center;color:var(--muted);line-height:1.6}
 .panel{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.55;color:#5c3d0c}
+.note.blue{background:#eaf0fb;color:#1f3260}
+.src{font-size:11px;color:var(--muted);margin-left:3px;white-space:nowrap}
+.src a{color:var(--muted)}
+.src a:hover{color:var(--ink2)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cols>div{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:13px}
+.cols h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cols ul{margin:0;padding-left:16px}
+ul.tight{margin:4px 0;padding-left:18px;font-size:13.5px}
+ul.tight li{margin-bottom:5px}
+/* Commencer */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.step{counter-increment:s;position:relative;padding-left:56px}
+.step:before{content:counter(s);position:absolute;left:18px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.step p{margin:0;font-size:13.5px;color:var(--muted)}
+.race li{margin-bottom:8px;font-size:14px}
+.shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+/* Axe des bords */
+.axis{display:flex;gap:4px;overflow-x:auto;padding:4px 0 10px}
+.axis button{flex:1 0 auto;min-width:110px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 10px;font-size:12px;font-weight:700;color:var(--ink2);line-height:1.25}
+.axis button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.axis-legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.family h3{font-size:22px;margin:0}
+.family .values{font-size:14.5px;margin:4px 0 6px}
+.cand{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff}
+.cand h4{margin:0;font-size:17px}
+.cand .party{font-size:12.5px;color:var(--muted);font-weight:600}
+.cand .status{font-size:12.5px;margin:6px 0}
+.pos-theme{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-top:8px}
+/* Comparateur */
+.cmp-row{display:grid;grid-template-columns:220px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.cmp-row:last-child{border:0}
+.cmp-who b{display:block;font-size:14.5px}
+.cmp-who span{font-size:12px;color:var(--muted)}
+.cmp-what ul{margin:0;padding-left:16px;font-size:13.5px}
+.cmp-what li{margin-bottom:4px}
+.cmp-none{font-size:12.5px;color:#8a8f9c;font-style:italic}
+/* Baromètre */
 .panel-head{display:flex;justify-content:space-between;gap:14px;align-items:start;flex-wrap:wrap;margin-bottom:14px}
 .panel-head h3{margin:0;font-size:16px}
 .panel-head p{margin:4px 0 0;font-size:12px;color:var(--muted)}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:#fff;padding:7px 12px;font-size:12px;font-weight:700;color:var(--muted)}
 .seg button.on{background:var(--ink);color:#fff}
-.bars{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:2px 12px;align-items:center}
+.bars{display:grid;grid-template-columns:minmax(130px,210px) 1fr;gap:2px 12px;align-items:center}
 .bars .lab{font-size:13px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:5px 0}
 .bars .lab small{color:var(--muted);font-weight:500;margin-left:4px}
-.track{position:relative;height:28px;display:flex;align-items:center;cursor:default}
+.track{position:relative;height:28px;display:flex;align-items:center}
 .fill{height:14px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
-.val{font-size:12px;font-weight:700;margin-left:8px;color:var(--text)}
+.val{font-size:12px;font-weight:700;margin-left:8px}
 .track:hover .fill{filter:brightness(1.15)}
 .caveat{font-size:11.5px;color:var(--muted);margin:14px 0 0;line-height:1.5;border-top:1px solid var(--line);padding-top:10px}
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:12px;line-height:1.45;border-radius:9px;padding:8px 11px;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;transition:opacity .1s;z-index:20;max-width:260px}
@@ -86,43 +131,50 @@ details.table th,details.table td{text-align:left;padding:6px 8px;border-bottom:
 details.table td.n,details.table th.n{text-align:right;font-variant-numeric:tabular-nums}
 /* Calendrier */
 .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:8px}
-.timeline li{position:relative;padding:0 0 22px 24px}
+.timeline li{position:relative;padding:0 0 20px 24px}
 .timeline li:before{content:"";position:absolute;left:-8px;top:3px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--bar)}
 .timeline li.past:before{background:var(--bar)}
 .timeline li.key:before{border-color:var(--accent);background:var(--accent)}
+.timeline li.soft:before{border-style:dashed}
 .timeline .d{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
-.timeline h4{margin:4px 0;font-size:16px}
-.timeline p{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
-.note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:12.5px;line-height:1.55;color:#5c3d0c;margin-bottom:18px}
-.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.person h3{font-size:17px}
-.person .fam{font-size:12px;color:var(--muted);font-weight:600}
-.person .nums{display:flex;gap:16px;font-size:12px;color:var(--muted)}
-.person .nums b{font-size:18px;color:var(--text);display:block}
-.person ul{margin:4px 0 0;padding-left:16px;font-size:12.5px;line-height:1.45}
-.person li{margin-bottom:5px}
+.timeline h4{margin:3px 0;font-size:15.5px}
+.timeline p{margin:0;font-size:13px;color:var(--muted)}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px}
+.gloss div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px}
+.gloss b{display:block;margin-bottom:3px}
+.mediag{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.mediag ul{list-style:none;padding:0;margin:6px 0 0;font-size:13px}
+.mediag li{margin-bottom:7px}
+.mediag li span{display:block;color:var(--muted);font-size:12px}
+/* Écouter */
+.listen-type{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+/* Carnet */
+.notebook{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
+.notebook textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13.5px;resize:vertical;background:#fffefb}
+.notebook .q{font-size:12.5px;color:var(--muted);margin:0 0 6px}
 .prose{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 24px;line-height:1.65;font-size:14px}
 .prose h3{margin:18px 0 6px;font-size:16px}
 .prose h3:first-child{margin-top:0}
 .prose ul{padding-left:18px}
 .sources{columns:3 220px;font-size:13px}
+section+section{margin-top:28px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:30px 0 40px}
-@media (max-width:720px){.hero{grid-template-columns:1fr}.bars{grid-template-columns:110px 1fr}.wrap{padding:0 16px}}
-@media print{nav.tabs,.filters,.star,.more{display:none}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:14px;padding:10px 0 16px}.hero p{display:none}h1{font-size:30px}.countdown{min-width:0;padding:10px 14px;display:flex;align-items:baseline;gap:10px}.countdown strong{font-size:28px}.countdown span{margin:0}.countdown br{display:none}.stats{padding:8px 0 10px}.stat{padding:2px 12px 2px 0;margin-right:12px}.stat b{font-size:15px}.stat:nth-child(n+4){display:none}.logo small{display:none}.bars{grid-template-columns:110px 1fr}.wrap{padding:0 16px}.cmp-row{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.notebook{grid-template-columns:1fr}}
+@media print{nav.tabs,.filters,.btn,.more,header.top{display:none}}
 </style>
 </head>
 <body>
 <header class="top">
  <div class="wrap">
   <div class="bar">
-   <div class="logo"><div class="logo-mark">2027</div><div>Radar Présidentielle<small>VEILLE QUOTIDIENNE</small></div></div>
+   <div class="logo"><div class="logo-mark">2027</div><div>Radar Présidentielle<small>COMPRENDRE · COMPARER · DÉCIDER</small></div></div>
    <a class="backlink" href="../">← McDo Radar</a>
   </div>
   <div class="hero">
    <div>
     <div class="eyebrow">Élection présidentielle française · 2027</div>
-    <h1>Suivre la campagne,<br>sans perdre le fil.</h1>
-    <p>Candidatures, sondages, programmes, alliances, règles du scrutin et fact-checking : une sélection automatique d'articles de presse publics, actualisée chaque jour, avec la source et la date de chaque information.</p>
+    <h1>Tout pour voter<br>en connaissance de cause.</h1>
+    <p>Les bords politiques expliqués simplement, les mesures des candidats comparées thème par thème avec leurs sources, l'actualité du jour, des podcasts et vidéos — pour vous faire votre propre avis, et en débattre.</p>
    </div>
    <div class="countdown" id="countdown"></div>
   </div>
@@ -131,67 +183,59 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:30px 0 40px}
 </header>
 
 <nav class="tabs"><div class="wrap"><div class="tabs-in" role="tablist" id="tabs"></div></div></nav>
-
 <main class="wrap" id="main"></main>
 <div id="tip" role="tooltip"></div>
+<footer class="wrap">Radar Présidentielle 2027 · outil indépendant et non partisan. Contenus sourcés et datés ; la collecte automatique ne lit que les titres. Vérifiez chaque information à sa source.</footer>
 
-<footer class="wrap">Radar Présidentielle 2027 · sélection automatique de titres publics, non exhaustive et sans parti pris éditorial. Vérifiez chaque information à sa source.</footer>
-
+<script src="data/guide.js"></script>
 <script src="data/news.js"></script>
 <script src="data/mentions.js"></script>
+<script src="data/media.js"></script>
 <script>
 "use strict";
+const G = window.PRESI_GUIDE || {SOURCES:{},THEMES:[],FAMILIES:[],RACE:{points:[]},CALENDAR:[],STEPS:[],GLOSSARY:[],MEDIA_GUIDE:[],LISTEN:[]};
 const DATA = window.PRESI_DATA || {articles:[],sections:[],people:[]};
 const MENTIONS = window.PRESI_MENTIONS || {people:[]};
+const MEDIA = window.PRESI_MEDIA || {items:[],shows:[]};
 const ARTS = DATA.articles || [];
 const PEOPLE = DATA.people || [];
 const PEOPLE_BY_ID = Object.fromEntries(PEOPLE.map(p=>[p.id,p]));
+const FAM = Object.fromEntries(G.FAMILIES.map(f=>[f.id,f]));
 const SECTIONS = DATA.sections && DATA.sections.length ? DATA.sections :
   ["Candidatures","Sondages","Programmes","Partis & alliances","Règles & calendrier","Fact-checking","Analyses & débats"];
-const FAV_KEY = "presi2027:favoris";
-let favs = {};
-try { favs = JSON.parse(localStorage.getItem(FAV_KEY) || "{}"); } catch(e) {}
+const store = {
+  get(k,d){ try{ return JSON.parse(localStorage.getItem("presi2027:"+k)) ?? d; }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem("presi2027:"+k, JSON.stringify(v)); }catch(e){} }
+};
+let favs = store.get("favoris", {});
+let notes = store.get("notes", {});
 
-// Dates à confirmer sur les sources officielles (liens dans l'onglet Calendrier).
 const TOUR1 = new Date("2027-04-18T08:00:00+02:00");
-const CALENDAR = [
-  {d:"2026-07-01", t:"Dates du scrutin arrêtées", p:"Selon plusieurs sources de presse, le Conseil des ministres a fixé le premier tour au 18 avril et le second tour au 2 mai 2027."},
-  {d:"2027-03-10", t:"Inscription sur les listes électorales en ligne", p:"Dernier jour pour s'inscrire en ligne (6ᵉ mercredi avant le scrutin). En mairie ou par courrier : jusqu'au vendredi 12 mars. À confirmer sur service-public.fr."},
-  {d:"2027-03-12", t:"Fin du dépôt des parrainages", p:"500 présentations d'élus issues d'au moins 30 départements ou collectivités d'outre-mer, à transmettre au Conseil constitutionnel avant 18 h."},
-  {d:"2027-03-26", t:"Liste officielle des candidats", p:"Publication par le Conseil constitutionnel, au plus tard à cette date."},
-  {d:"2027-04-05", t:"Ouverture de la campagne officielle", p:"Le deuxième lundi précédant le premier tour : clips officiels et égalité stricte du temps de parole dans les médias audiovisuels."},
-  {d:"2027-04-18", t:"Premier tour", p:"Scrutin dans toute la France (la veille pour une partie de l'outre-mer et des Français de l'étranger).", key:true},
-  {d:"2027-05-02", t:"Second tour", p:"Entre les deux candidats arrivés en tête, sauf majorité absolue dès le premier tour.", key:true},
-];
-const OFFICIAL = [
-  ["Conseil constitutionnel","https://www.conseil-constitutionnel.fr/"],
-  ["Ministère de l'Intérieur – élections","https://www.interieur.gouv.fr/Elections"],
-  ["Service-public.fr – élections","https://www.service-public.fr/particuliers/vosdroits/N47"],
-  ["Arcom – pluralisme","https://www.arcom.fr/"],
-  ["CNCCFP – comptes de campagne","https://www.cnccfp.fr/"],
-  ["Commission des sondages","https://www.commission-des-sondages.fr/"],
-];
-
 const $ = (s, el=document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtDate = iso => new Date(iso).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"});
 const fmtDay = iso => new Date(iso+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 const ago = iso => (Date.now()-new Date(iso))/864e5;
-const safeUrl = u => /^https?:\/\//.test(u) ? u : "#";
+const safeUrl = u => /^https?:\/\//.test(u||"") ? u : "#";
+const fold = s => String(s||"").toLocaleLowerCase("fr").normalize("NFD").replace(/[̀-ͯ]/g,"");
+
+function srcLinks(ids){
+  if(!ids || !ids.length) return `<span class="src">(source à confirmer)</span>`;
+  return `<span class="src">— ${ids.map(id=>{const s=G.SOURCES[id]; return s?`<a href="${esc(s.u)}" target="_blank" rel="noopener" title="${esc(s.t)} (${esc(s.d)})">${esc(s.m)}</a>`:""}).join(", ")}</span>`;
+}
+function bordChip(id){ const f=FAM[id]; return f?`<button class="chip bord" data-bord="${esc(id)}">${esc(f.short)}</button>`:""; }
 
 function header(){
   const days = Math.ceil((TOUR1 - Date.now())/864e5);
   $("#countdown").innerHTML = days > 0
     ? `<strong>J-${days}</strong><span>avant le premier tour<br>dimanche 18 avril 2027</span>`
-    : `<strong>2027</strong><span>Premier tour : 18 avril · second tour : 2 mai</span>`;
-  const week = ARTS.filter(a=>ago(a.date)<=7).length;
+    : `<strong>2027</strong><span>1er tour : 18 avril · 2nd tour : 2 mai</span>`;
+  const nCand = G.FAMILIES.reduce((n,f)=>n+f.candidates.length,0);
+  const nMeasures = G.FAMILIES.reduce((n,f)=>n+f.candidates.reduce((m,c)=>m+Object.values(c.positions||{}).reduce((a,b)=>a+b.length,0),0),0);
   const upd = DATA.updated_at ? new Date(DATA.updated_at).toLocaleString("fr-FR",{dateStyle:"medium",timeStyle:"short"}) : "en attente";
   $("#stats").innerHTML = [
-    [ARTS.length.toLocaleString("fr-FR"),"articles suivis"],
-    [week.toLocaleString("fr-FR"),"sur 7 jours"],
-    [(DATA.source_count||0).toLocaleString("fr-FR"),"médias représentés"],
-    [PEOPLE.length,"personnalités suivies"],
-    [upd,"dernière collecte"],
+    [G.FAMILIES.length,"bords politiques"],[nCand,"personnalités"],[nMeasures,"mesures sourcées"],
+    [ARTS.filter(a=>ago(a.date)<=7).length,"articles sur 7 jours"],[(MEDIA.items||[]).length,"podcasts & vidéos"],[upd,"dernière collecte"],
   ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
 }
 
@@ -199,78 +243,180 @@ function card(a){
   const id = a.url;
   const people = (a.people||[]).map(p=>PEOPLE_BY_ID[p]).filter(Boolean);
   return `<article class="card">
-    <div class="meta">${esc(a.source)} · ${fmtDate(a.date)}</div>
+    <div class="meta">${esc(a.source||a.show)} · ${fmtDate(a.date)}${a.type==="video"?" · 🎬 vidéo":a.type==="podcast"?" · 🎧 podcast":""}</div>
     <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
     <div class="chips">${(a.sections||[]).map(s=>`<button class="chip sec" data-sec="${esc(s)}">${esc(s)}</button>`).join("")}
+      ${(a.bords||[]).map(bordChip).join("")}
       ${people.map(p=>`<button class="chip" data-person="${esc(p.id)}">${esc(p.name)}</button>`).join("")}</div>
     <div class="card-foot"><span class="meta">${esc(a.channel||"")}</span>
-      <button class="star ${favs[id]?"on":""}" data-fav="${esc(id)}" aria-pressed="${!!favs[id]}">${favs[id]?"★ Sélectionné":"☆ Sélection"}</button></div>
+      <button class="btn ${favs[id]?"on":""}" data-fav="${esc(id)}" aria-pressed="${!!favs[id]}">${favs[id]?"★ Dans mon carnet":"☆ Garder"}</button></div>
   </article>`;
 }
+const empty = msg => `<div class="empty">${msg}</div>`;
+const NO_DATA = "Pas encore de données collectées.<br>La collecte automatique tourne chaque jour vers 8 h 15 (heure de Paris) via GitHub Actions.";
 
-function empty(msg){
-  return `<div class="empty">${msg}</div>`;
-}
-const NO_DATA = "Aucune donnée pour l'instant.<br>La première collecte automatique s'exécute via GitHub Actions (tous les jours vers 08 h 15, heure de Paris) ; elle peut aussi être lancée manuellement depuis l'onglet <em>Actions</em> du dépôt.";
-
-// ---- Onglets ----
-const state = {q:"", sec:"", person:"", source:"", period:"30", limit:40, window:"d7"};
+// ---------- Onglets ----------
+const state = {q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:30, window:"d7", fam:G.FAMILIES[1]?.id||"", theme:"retraites", cmpFam:"", mtype:"", mbord:"", mlimit:24, gq:""};
 const TABS = [
-  ["une","À la une",renderUne],
-  ["fil","Fil d'actualité",renderFil],
-  ["barometre","Baromètre médiatique",renderBarometre],
-  ["personnalites","Personnalités",renderPeople],
-  ["calendrier","Calendrier",renderCalendar],
-  ["selection","Ma sélection",renderSelection],
-  ["methode","Méthode & sources",renderMethod],
+  ["start","Commencer ici",renderStart],
+  ["bords","Bords politiques",renderBords],
+  ["comparer","Qui propose quoi ?",renderCompare],
+  ["actus","Actualités",renderActus],
+  ["ecouter","Podcasts & vidéos",renderListen],
+  ["barometre","Baromètre",renderBarometre],
+  ["comprendre","Comprendre",renderLearn],
+  ["carnet","Mon carnet",renderNotebook],
+  ["methode","Méthode",renderMethod],
 ];
 let current = (location.hash||"").slice(1);
-if(!TABS.some(t=>t[0]===current)) current="une";
-
+if(!TABS.some(t=>t[0]===current)) current="start";
 function renderTabs(){
-  $("#tabs").innerHTML = TABS.map(([id,label])=>`<button role="tab" aria-selected="${id===current}" class="${id===current?"active":""}" data-tab="${id}">${label}${id==="selection"&&Object.keys(favs).length?` (${Object.keys(favs).length})`:""}</button>`).join("");
+  const nf = Object.keys(favs).length;
+  $("#tabs").innerHTML = TABS.map(([id,label])=>`<button role="tab" aria-selected="${id===current}" class="${id===current?"active":""}" data-tab="${id}">${label}${id==="carnet"&&nf?` (${nf})`:""}</button>`).join("");
 }
-function go(id){ current=id; history.replaceState(null,"","#"+id); renderTabs(); TABS.find(t=>t[0]===id)[2](); }
+function go(id, scroll){ current=id; history.replaceState(null,"","#"+id); renderTabs(); TABS.find(t=>t[0]===id)[2](); if(scroll) $("nav.tabs").scrollIntoView({behavior:"smooth"}); }
 
-function renderUne(){
-  // Sélection : articles récents à plus fort score, diversité de médias et de rubriques.
-  const pool = ARTS.filter(a=>ago(a.date)<=7).sort((a,b)=>(b.score-a.score)||b.date.localeCompare(a.date));
-  const picks=[], perSource={}, perSec={};
-  for(const a of pool){
-    const s=a.source, r=a.section;
-    if((perSource[s]||0)>=2 || (perSec[r]||0)>=3) continue;
-    picks.push(a); perSource[s]=(perSource[s]||0)+1; perSec[r]=(perSec[r]||0)+1;
-    if(picks.length>=12) break;
-  }
-  const bySec = SECTIONS.map(s=>[s, ARTS.filter(a=>(a.sections||[]).includes(s) && ago(a.date)<=7).length]);
+// ---------- Commencer ici ----------
+function renderStart(){
+  const today = new Date().toISOString().slice(0,10);
+  const next = G.CALENDAR.filter(c=>c.d>=today).slice(0,4);
   $("#main").innerHTML = `
-   <div class="head"><div><div class="kicker">Les 7 derniers jours</div><h2>À la une de la campagne</h2>
-   <p>Jusqu'à 12 sujets sélectionnés automatiquement (récence, rubrique, diversité des médias). Ce n'est pas une hiérarchie éditoriale : ouvrez les articles pour juger.</p></div></div>
-   <div class="chips" style="margin-bottom:14px">${bySec.map(([s,n])=>`<button class="chip sec" data-sec="${esc(s)}">${esc(s)} · ${n}</button>`).join("")}</div>
-   ${picks.length ? `<div class="grid">${picks.map(card).join("")}</div>` : empty(ARTS.length ? "Pas d'article sur les 7 derniers jours." : NO_DATA)}`;
+  <section>
+   <div class="head"><div><div class="kicker">Point de départ</div><h2>Où en est la course ?</h2><p>Situation au ${esc(G.RACE.date)}. Les choses bougent vite : chaque point renvoie à sa source.</p></div></div>
+   <div class="panel"><ul class="tight race">${G.RACE.points.map(([t,s])=>`<li>${esc(t)} ${srcLinks(s)}</li>`).join("")}</ul>
+   <p class="caveat">${esc(G.RACE.caveat)}</p></div>
+  </section>
+  <section>
+   <div class="head"><div><div class="kicker">Méthode en 6 étapes</div><h2>Comment se faire son propre avis</h2><p>Pas besoin de tout savoir : suivez ces étapes, à votre rythme.</p></div></div>
+   <div class="steps">${G.STEPS.map(([t,p])=>`<div class="card step"><h3>${esc(t)}</h3><p>${esc(p)}</p></div>`).join("")}</div>
+   <div class="shortcuts">
+     <button class="btn primary" data-tab="bords">1. Découvrir les bords politiques →</button>
+     <button class="btn" data-tab="comparer">2. Comparer les mesures</button>
+     <button class="btn" data-tab="carnet">3. Noter mon avis</button>
+     <button class="btn" data-tab="ecouter">4. Écouter un débat</button>
+   </div>
+  </section>
+  <section>
+   <div class="head"><div><div class="kicker">Prochaines échéances</div><h2>À venir</h2></div><button class="btn" data-tab="comprendre">Tout le calendrier →</button></div>
+   <div class="grid">${next.map(c=>`<div class="card"><div class="meta">${fmtDay(c.d)}${c.soft?" · annoncé, à confirmer":""}</div><h3>${esc(c.t)}</h3><p style="margin:0;font-size:13px;color:var(--muted)">${esc(c.p)}</p></div>`).join("")}</div>
+  </section>`;
 }
 
+// ---------- Bords politiques ----------
+function renderBords(){
+  const f = FAM[state.fam] || G.FAMILIES[0];
+  const news = ARTS.filter(a=>(a.bords||[]).includes(f.id)).slice(0,6);
+  const media = (MEDIA.items||[]).filter(a=>(a.bords||[]).includes(f.id)).slice(0,4);
+  $("#main").innerHTML = `
+   <div class="head"><div><div class="kicker">De gauche à droite</div><h2>Les bords politiques</h2>
+   <p>Cliquez sur une famille pour voir ses valeurs, ses candidats et leurs mesures. L'axe gauche-droite est une simplification : beaucoup de positions ne s'y rangent pas parfaitement.</p></div></div>
+   <div class="axis-legend"><span>← Gauche</span><span>Droite →</span></div>
+   <div class="axis" role="tablist">${G.FAMILIES.map(x=>`<button data-fam="${esc(x.id)}" class="${x.id===f.id?"on":""}">${esc(x.short)}</button>`).join("")}</div>
+   <div class="panel family">
+     <div class="kicker">Famille politique</div>
+     <h3>${esc(f.name)}</h3>
+     <p class="values"><strong>Ses idées clés :</strong> ${esc(f.values)}</p>
+     ${f.label_note?`<p class="meta" style="margin:0 0 10px">ℹ️ ${esc(f.label_note)}</p>`:""}
+     ${f.status_note?`<div class="note blue" style="margin-bottom:12px">${esc(f.status_note)} ${srcLinks(f.status_src)}</div>`:""}
+     <div class="cols">
+       <div><h4>Ce que ses partisans mettent en avant</h4><ul>${f.points_forts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+       <div><h4>Ce que ses critiques lui reprochent</h4><ul>${f.critiques.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+     </div>
+   </div>
+   <div class="head"><div><h2 style="font-size:20px">Candidats et personnalités</h2></div></div>
+   <div class="grid2">${f.candidates.map(candCard).join("")}</div>
+   <div class="head"><div><h2 style="font-size:20px">Dernières actualités de ce bord</h2></div>${news.length?`<button class="btn" data-bord="${esc(f.id)}">Tout voir →</button>`:""}</div>
+   ${news.length?`<div class="grid">${news.map(card).join("")}</div>`:empty(ARTS.length?"Pas d'article récent pour ce bord.":NO_DATA)}
+   ${media.length?`<div class="head"><div><h2 style="font-size:20px">À écouter / regarder</h2></div></div><div class="grid">${media.map(card).join("")}</div>`:""}`;
+}
+function candCard(c){
+  const pos = Object.entries(c.positions||{});
+  const themeLabel = id => (G.THEMES.find(t=>t.id===id)||{}).label||id;
+  return `<div class="cand">
+    <h4>${esc(c.name)}</h4><div class="party">${esc(c.party)}</div>
+    <div class="status">${esc(c.status)} ${srcLinks(c.src)}</div>
+    ${pos.length?pos.map(([t,ms])=>`<div class="pos-theme">${esc(themeLabel(t))}</div><ul class="tight">${ms.map(([m,s])=>`<li>${esc(m)} ${srcLinks(s)}</li>`).join("")}</ul>`).join("")
+      :`<p class="cmp-none">Mesures non détaillées dans nos sources de presse à ce jour${c.site?" — consultez le site officiel":""}.</p>`}
+    <div class="chips" style="margin-top:10px">${c.site?`<a class="btn" href="${esc(c.site)}" target="_blank" rel="noopener">Site officiel ↗</a>`:""}
+      ${PEOPLE_BY_ID[c.id]?`<button class="btn" data-person="${esc(c.id)}">Ses actualités</button>`:""}</div>
+  </div>`;
+}
+
+// ---------- Qui propose quoi ? ----------
+function renderCompare(){
+  const th = G.THEMES.find(t=>t.id===state.theme) || G.THEMES[0];
+  const rows = [];
+  for(const f of G.FAMILIES){
+    if(state.cmpFam && f.id!==state.cmpFam) continue;
+    for(const c of f.candidates){ if(c.positions || !state.cmpFam) rows.push([f,c]); }
+  }
+  const withPos = rows.filter(([,c])=>(c.positions||{})[th.id]);
+  const without = rows.filter(([,c])=>!(c.positions||{})[th.id] && c.positions);
+  const cmpLinks = {retraites:["retraites_cmp"], ecologie:["nucleaire_cmp"], ecole:["ecole_ps"]}[th.id];
+  $("#main").innerHTML = `
+   <div class="head"><div><div class="kicker">Comparatif par thème</div><h2>Qui propose quoi ?</h2>
+   <p>Choisissez un thème. Les candidats sont rangés de gauche à droite. Seules figurent les mesures rapportées par la presse ou les sites officiels, avec leur source : un candidat absent n'a pas forcément rien proposé.</p></div></div>
+   <div class="chips" style="margin-bottom:12px">${G.THEMES.map(t=>`<button class="chip big ${t.id===th.id?"on":""}" data-theme="${esc(t.id)}">${t.icon} ${esc(t.label)}</button>`).join("")}</div>
+   <div class="filters"><select id="cmp-fam" aria-label="Bord politique"><option value="">Tous les bords</option>${G.FAMILIES.map(f=>`<option value="${esc(f.id)}" ${f.id===state.cmpFam?"selected":""}>${esc(f.name)}</option>`).join("")}</select></div>
+   <div class="panel" style="margin-bottom:14px">
+     <h3 style="margin:0 0 6px">${th.icon} ${esc(th.label)} : ce qui est en jeu</h3>
+     <p style="margin:0 0 10px;font-size:14px">${esc(th.enjeu)}</p>
+     <div class="cols"><div><h4>Ce qui fait débat</h4><ul>${th.debats.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+     <div><h4>Questions à vous poser</h4><ul>${th.questions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+       <button class="btn" style="margin-top:8px" data-tab="carnet">✎ Noter mon avis sur ce thème</button></div></div>
+     ${cmpLinks?`<p class="meta" style="margin:10px 0 0">Comparatif de la presse : ${cmpLinks.map(id=>`<a href="${esc(G.SOURCES[id].u)}" target="_blank" rel="noopener">${esc(G.SOURCES[id].m)} — ${esc(G.SOURCES[id].t)}</a>`).join(" · ")}</p>`:""}
+   </div>
+   <div class="panel">
+     ${withPos.length?withPos.map(([f,c])=>`<div class="cmp-row"><div class="cmp-who"><b>${esc(c.name)}</b><span>${esc(c.party)}</span><div style="margin-top:4px">${bordChip(f.id)}</div></div>
+       <div class="cmp-what"><ul>${c.positions[th.id].map(([m,s])=>`<li>${esc(m)} ${srcLinks(s)}</li>`).join("")}</ul></div></div>`).join("")
+       : empty("Aucune mesure sourcée pour ce thème avec ce filtre.")}
+     ${without.length?`<p class="cmp-none" style="margin-top:12px">Non précisé dans nos sources pour : ${without.map(([,c])=>esc(c.name)).join(", ")}.</p>`:""}
+   </div>
+   <p class="caveat">Contenu rédigé à partir d'articles de presse au ${esc(fmtDay(G.updated))}. Les programmes évoluent : certains candidats n'ont pas encore publié leur programme complet.</p>`;
+  $("#cmp-fam").onchange = e => { state.cmpFam = e.target.value; renderCompare(); };
+}
+
+// ---------- Actualités ----------
 function filtered(){
-  const q = state.q.trim().toLocaleLowerCase("fr").normalize("NFD").replace(/[̀-ͯ]/g,"");
+  const q = fold(state.q.trim());
   return ARTS.filter(a =>
     (!state.sec || (a.sections||[]).includes(state.sec)) &&
     (!state.person || (a.people||[]).includes(state.person)) &&
+    (!state.bord || (a.bords||[]).includes(state.bord)) &&
     (!state.source || a.source===state.source) &&
     (state.period==="all" || ago(a.date) <= +state.period) &&
-    (!q || (a.title+" "+a.source).toLocaleLowerCase("fr").normalize("NFD").replace(/[̀-ͯ]/g,"").includes(q)));
+    (!q || fold(a.title+" "+a.source).includes(q)));
 }
-function renderFil(){
+function unePicks(){
+  const pool = ARTS.filter(a=>ago(a.date)<=7).sort((a,b)=>(b.score-a.score)||b.date.localeCompare(a.date));
+  const picks=[], perSource={}, perSec={}, perBord={};
+  for(const a of pool){
+    const b=(a.bords||[])[0]||"-";
+    if((perSource[a.source]||0)>=2 || (perSec[a.section]||0)>=3 || (b!=="-" && (perBord[b]||0)>=2)) continue;
+    picks.push(a); perSource[a.source]=(perSource[a.source]||0)+1; perSec[a.section]=(perSec[a.section]||0)+1; perBord[b]=(perBord[b]||0)+1;
+    if(picks.length>=9) break;
+  }
+  return picks;
+}
+function renderActus(){
   const sources = [...new Set(ARTS.map(a=>a.source))].sort((a,b)=>a.localeCompare(b,"fr"));
   const people = [...PEOPLE].sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+  const picks = unePicks();
+  const noFilter = !state.q && !state.sec && !state.person && !state.bord && !state.source;
   $("#main").innerHTML = `
-   <div class="head"><div><div class="kicker">Toutes les rubriques</div><h2>Fil d'actualité</h2>
-   <p>Filtrez par rubrique, personnalité, média ou période. Les étiquettes sont attribuées automatiquement à partir du titre.</p></div></div>
+   ${noFilter?`<div class="head"><div><div class="kicker">Les 7 derniers jours</div><h2>À la une</h2>
+   <p>Sélection automatique : récence, rubrique, et au plus deux sujets par média et par bord politique pour garder l'équilibre.</p></div></div>
+   ${picks.length?`<div class="grid">${picks.map(card).join("")}</div>`:empty(ARTS.length?"Pas d'article sur les 7 derniers jours.":NO_DATA)}`:""}
+   <div class="head"><div><div class="kicker">Toute la veille</div><h2>Fil d'actualité</h2>
+   <p>Filtrez par bord politique, rubrique, personnalité, média ou période. Les étiquettes sont attribuées automatiquement d'après le titre.</p></div></div>
    <div class="filters">
      <input type="search" id="f-q" placeholder="Rechercher dans les titres…" value="${esc(state.q)}" aria-label="Recherche">
+     <select id="f-bord" aria-label="Bord politique"><option value="">Tous les bords</option>${G.FAMILIES.map(f=>`<option value="${esc(f.id)}" ${f.id===state.bord?"selected":""}>${esc(f.name)}</option>`).join("")}</select>
      <select id="f-sec" aria-label="Rubrique"><option value="">Toutes les rubriques</option>${SECTIONS.map(s=>`<option ${s===state.sec?"selected":""}>${esc(s)}</option>`).join("")}</select>
      <select id="f-person" aria-label="Personnalité"><option value="">Toutes les personnalités</option>${people.map(p=>`<option value="${esc(p.id)}" ${p.id===state.person?"selected":""}>${esc(p.name)}</option>`).join("")}</select>
      <select id="f-source" aria-label="Média"><option value="">Tous les médias</option>${sources.map(s=>`<option ${s===state.source?"selected":""}>${esc(s)}</option>`).join("")}</select>
-     <select id="f-period" aria-label="Période">${[["1","24 heures"],["7","7 jours"],["30","30 jours"],["90","90 jours"],["all","Tout l'historique"]].map(([v,l])=>`<option value="${v}" ${v===state.period?"selected":""}>${l}</option>`).join("")}</select>
+     <select id="f-period" aria-label="Période">${[["1","24 heures"],["7","7 jours"],["30","30 jours"],["90","90 jours"],["all","Tout"]].map(([v,l])=>`<option value="${v}" ${v===state.period?"selected":""}>${l}</option>`).join("")}</select>
+     ${noFilter?"":`<button class="btn" id="f-reset">Effacer les filtres</button>`}
    </div>
    <div id="fil-results"></div>`;
   const upd = () => {
@@ -278,143 +424,180 @@ function renderFil(){
     $("#fil-results").innerHTML = ARTS.length===0 ? empty(NO_DATA) :
       `<p class="count">${list.length.toLocaleString("fr-FR")} article${list.length>1?"s":""}</p>` +
       (list.length ? `<div class="grid">${list.slice(0,state.limit).map(card).join("")}</div>` : empty("Aucun article ne correspond à ces filtres.")) +
-      (list.length>state.limit ? `<button class="more" id="more">Afficher plus</button>` : "");
+      (list.length>state.limit ? `<button class="btn more" id="more">Afficher plus</button>` : "");
   };
-  const bind = (id,key) => $("#"+id).addEventListener(id==="f-q"?"input":"change", e=>{state[key]=e.target.value; state.limit=40; upd();});
-  bind("f-q","q"); bind("f-sec","sec"); bind("f-person","person"); bind("f-source","source"); bind("f-period","period");
+  const bind = (id,key) => $("#"+id).addEventListener(id==="f-q"?"input":"change", e=>{state[key]=e.target.value; state.limit=30; id==="f-q"?upd():renderActus();});
+  bind("f-q","q"); bind("f-bord","bord"); bind("f-sec","sec"); bind("f-person","person"); bind("f-source","source"); bind("f-period","period");
+  if($("#f-reset")) $("#f-reset").onclick = ()=>{Object.assign(state,{q:"",sec:"",person:"",bord:"",source:"",period:"30"}); renderActus();};
   upd();
 }
 
+// ---------- Podcasts & vidéos ----------
+function renderListen(){
+  const showsByName = Object.fromEntries((MEDIA.shows||[]).map(s=>[s.name,s]));
+  const items = (MEDIA.items||[]).filter(i=>(!state.mtype||i.type===state.mtype)&&(!state.mbord||(i.bords||[]).includes(state.mbord)));
+  const linkFor = l => {
+    const s = showsByName[l.name] || Object.values(showsByName).find(x=>fold(x.name)===fold(l.name));
+    if(s && s.url) return s.url;
+    return l.type==="podcast" ? "https://podcasts.apple.com/fr/search?term="+encodeURIComponent(l.q) : "https://www.youtube.com/results?search_query="+encodeURIComponent(l.q);
+  };
+  $("#main").innerHTML = `
+   <div class="head"><div><div class="kicker">Écouter, regarder</div><h2>Podcasts & vidéos</h2>
+   <p>Une sélection d'émissions pour comprendre et entendre des points de vue opposés. Conseil : pour chaque thème, écoutez au moins un défenseur et un critique avant de trancher.</p></div></div>
+   <div class="grid">${G.LISTEN.map(l=>`<div class="card"><div class="listen-type">${l.type==="podcast"?"🎧 Podcast":"🎬 Vidéo"} · ${esc(l.by)}</div><h3>${esc(l.name)}</h3><p style="margin:0;font-size:13px;color:var(--muted)">${esc(l.why)}</p>
+     <div class="card-foot"><a class="btn" href="${esc(linkFor(l))}" target="_blank" rel="noopener">${l.type==="podcast"?"Écouter":"Regarder"} ↗</a></div></div>`).join("")}</div>
+   <div class="head"><div><div class="kicker">Mis à jour chaque jour</div><h2>Derniers épisodes et vidéos sur la présidentielle</h2>
+   <p>Collectés automatiquement sur les flux publics de ces émissions et chaînes (titres citant l'élection ou un candidat, 45 derniers jours).</p></div></div>
+   <div class="filters">
+     <select id="m-type" aria-label="Format"><option value="">Podcasts et vidéos</option><option value="podcast" ${state.mtype==="podcast"?"selected":""}>Podcasts</option><option value="video" ${state.mtype==="video"?"selected":""}>Vidéos</option></select>
+     <select id="m-bord" aria-label="Bord politique"><option value="">Tous les bords</option>${G.FAMILIES.map(f=>`<option value="${esc(f.id)}" ${f.id===state.mbord?"selected":""}>${esc(f.name)}</option>`).join("")}</select>
+   </div>
+   ${items.length?`<div class="grid">${items.slice(0,state.mlimit).map(card).join("")}</div>${items.length>state.mlimit?`<button class="btn more" id="mmore">Afficher plus</button>`:""}`
+     : empty((MEDIA.items||[]).length?"Aucun épisode pour ce filtre.":"Les épisodes et vidéos apparaîtront après la prochaine collecte automatique.")}`;
+  $("#m-type").onchange = e => { state.mtype=e.target.value; renderListen(); };
+  $("#m-bord").onchange = e => { state.mbord=e.target.value; renderListen(); };
+  if($("#mmore")) $("#mmore").onclick = () => { state.mlimit+=24; renderListen(); };
+}
+
+// ---------- Baromètre ----------
 function renderBarometre(){
   const rows = [...(MENTIONS.people||[])];
   const w = state.window;
   rows.sort((a,b)=>(b[w]-a[w]) || a.name.localeCompare(b.name,"fr"));
   const max = Math.max(1,...rows.map(r=>r[w]));
   const label = w==="d7" ? "7 derniers jours" : "30 derniers jours";
+  const famName = id => (FAM[id]||{}).short || "Divers";
   $("#main").innerHTML = `
    <div class="head"><div><div class="kicker">Exposition médiatique</div><h2>Baromètre médiatique</h2>
-   <p>Nombre de titres d'articles collectés qui citent chaque personnalité. Cette mesure dépend des médias suivis et de la formulation des titres.</p></div></div>
+   <p>Nombre de titres d'articles collectés qui citent chaque personnalité. Utile pour voir qui occupe l'espace médiatique — pas pour savoir qui a raison ni qui va gagner.</p></div></div>
    <div class="panel">
     <div class="panel-head"><div><h3>Titres d'articles citant chaque personnalité · ${label}</h3>
       <p>Classement par nombre de titres ; à égalité, ordre alphabétique.</p></div>
       <div class="seg" role="group" aria-label="Période"><button data-win="d7" class="${w==="d7"?"on":""}">7 jours</button><button data-win="d30" class="${w==="d30"?"on":""}">30 jours</button></div></div>
     ${rows.length ? `<div class="bars">${rows.map(r=>`
-      <div class="lab" title="${esc(r.name)} · ${esc(r.family)}">${esc(r.name)}</div>
+      <div class="lab" title="${esc(r.name)} · ${esc(r.family)}">${esc(r.name)}<small>${esc(famName(r.bord))}</small></div>
       <div class="track" data-tip="${esc(r.name)}|${esc(r.family)}|${r.d7}|${r.d30}">
         <div class="fill" style="width:${(r[w]/max*85).toFixed(2)}%"></div><span class="val">${r[w]}</span></div>`).join("")}</div>`
       : empty(NO_DATA)}
-    <p class="caveat"><strong>Ce n'est pas un sondage.</strong> Un nombre élevé indique une forte présence dans les titres collectés, quelle qu'en soit la tonalité (positive, critique ou neutre). Il ne mesure ni la popularité ni les intentions de vote. Étiquettes politiques indicatives ; la liste des personnalités ne préjuge pas d'une candidature.</p>
-    ${rows.length ? `<details class="table"><summary>Voir le tableau des données</summary><table><thead><tr><th>Personnalité</th><th>Famille politique (indicative)</th><th class="n">7 jours</th><th class="n">30 jours</th></tr></thead><tbody>
-      ${rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.family)}</td><td class="n">${r.d7}</td><td class="n">${r.d30}</td></tr>`).join("")}</tbody></table></details>`:""}
+    <p class="caveat"><strong>Ce n'est pas un sondage.</strong> Un nombre élevé indique une forte présence dans les titres collectés, quelle qu'en soit la tonalité (positive, critique ou neutre). Il ne mesure ni la popularité ni les intentions de vote.</p>
+    ${rows.length ? `<details class="table"><summary>Voir le tableau des données</summary><table><thead><tr><th>Personnalité</th><th>Parti</th><th>Bord</th><th class="n">7 jours</th><th class="n">30 jours</th></tr></thead><tbody>
+      ${rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.family)}</td><td>${esc(famName(r.bord))}</td><td class="n">${r.d7}</td><td class="n">${r.d30}</td></tr>`).join("")}</tbody></table></details>`:""}
    </div>`;
 }
 
-function renderPeople(){
-  const m = Object.fromEntries((MENTIONS.people||[]).map(p=>[p.id,p]));
-  const list = [...PEOPLE].sort((a,b)=>a.name.localeCompare(b.name,"fr"));
-  $("#main").innerHTML = `
-   <div class="head"><div><div class="kicker">Ordre alphabétique</div><h2>Personnalités suivies</h2>
-   <p>Liste indicative de personnalités citées dans la course à l'Élysée, déclarées ou non. Seule la liste publiée par le Conseil constitutionnel (au plus tard le 26 mars 2027) fait foi. Toutes sont suivies avec les mêmes requêtes et la même règle de comptage.</p></div></div>
-   ${list.length ? `<div class="people">${list.map(p=>{const x=m[p.id]||{d7:0,d30:0,latest:[]};return `
-    <article class="card person"><h3>${esc(p.name)}</h3><div class="fam">${esc(p.family)} <span style="font-weight:500">(indicatif)</span></div>
-     <div class="nums"><div><b>${x.d7}</b>titres · 7 j</div><div><b>${x.d30}</b>titres · 30 j</div></div>
-     ${x.latest.length?`<ul>${x.latest.map(a=>`<li><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.title)}</a> <span class="meta">· ${esc(a.source)}, ${fmtDate(a.date)}</span></li>`).join("")}</ul>`:`<span class="meta">Aucun titre récent collecté.</span>`}
-     <div class="card-foot"><button class="chip" data-person="${esc(p.id)}">Voir tous les articles →</button></div></article>`;}).join("")}</div>` : empty(NO_DATA)}`;
-}
-
-function renderCalendar(){
+// ---------- Comprendre ----------
+function renderLearn(){
   const today = new Date().toISOString().slice(0,10);
+  const q = fold(state.gq);
+  const gl = G.GLOSSARY.filter(([t,d])=>!q || fold(t+" "+d).includes(q));
   $("#main").innerHTML = `
-   <div class="head"><div><div class="kicker">Échéances</div><h2>Calendrier de l'élection</h2>
-   <p>Les grandes étapes jusqu'au second tour.</p></div></div>
-   <div class="note">Dates relevées dans la presse et déduites des règles électorales en vigueur. <strong>Vérifiez-les sur les sites officiels</strong> avant toute publication : le décret de convocation des électeurs fait foi.</div>
-   <div class="panel"><ol class="timeline">${CALENDAR.map(c=>`<li class="${c.d<today?"past":""} ${c.key?"key":""}"><div class="d">${fmtDay(c.d)}</div><h4>${esc(c.t)}</h4><p>${esc(c.p)}</p></li>`).join("")}</ol></div>
-   <div class="head"><div><h2 style="font-size:20px">Sources officielles</h2></div></div>
-   <div class="prose"><ul class="sources">${OFFICIAL.map(([n,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul></div>`;
+  <section>
+   <div class="head"><div><div class="kicker">Échéances</div><h2>Calendrier de l'élection</h2><p>Les points en pointillés sont annoncés mais pas encore confirmés.</p></div></div>
+   <div class="note" style="margin-bottom:14px">Dates relevées dans la presse et déduites des règles électorales. <strong>Vérifiez-les sur les sites officiels</strong> (Conseil constitutionnel, service-public.fr, ministère de l'Intérieur) : le décret de convocation des électeurs fait foi.</div>
+   <div class="panel"><ol class="timeline">${G.CALENDAR.map(c=>`<li class="${c.d<today?"past":""} ${c.key?"key":""} ${c.soft?"soft":""}"><div class="d">${fmtDay(c.d)}</div><h4>${esc(c.t)}</h4><p>${esc(c.p)}</p></li>`).join("")}</ol></div>
+  </section>
+  <section>
+   <div class="head"><div><div class="kicker">Lexique</div><h2>Les mots de la campagne</h2><p>Les termes qui reviennent dans les programmes, expliqués simplement.</p></div></div>
+   <div class="filters"><input type="search" id="g-q" placeholder="Chercher un mot (ex. : 49.3, CSG, capitalisation…)" value="${esc(state.gq)}" aria-label="Chercher dans le lexique"></div>
+   <div class="gloss" id="gloss">${gl.map(([t,d])=>`<div><b>${esc(t)}</b>${esc(d)}</div>`).join("") || empty("Aucun terme trouvé.")}</div>
+  </section>
+  <section>
+   <div class="head"><div><div class="kicker">Varier ses sources</div><h2>Où s'informer ?</h2><p>Chaque média a une ligne éditoriale. Pour un avis équilibré, croisez des sources de sensibilités différentes et vérifiez les chiffres.</p></div></div>
+   <div class="mediag">${G.MEDIA_GUIDE.map(g=>`<div class="card"><h3>${esc(g.group)}</h3><ul>${g.items.map(([n,u,d])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul></div>`).join("")}</div>
+  </section>`;
+  $("#g-q").addEventListener("input", e=>{ state.gq=e.target.value; const q=fold(state.gq);
+    $("#gloss").innerHTML = G.GLOSSARY.filter(([t,d])=>!q||fold(t+" "+d).includes(q)).map(([t,d])=>`<div><b>${esc(t)}</b>${esc(d)}</div>`).join("") || empty("Aucun terme trouvé."); });
 }
 
-function renderSelection(){
-  const list = ARTS.filter(a=>favs[a.url]);
-  const orphan = Object.entries(favs).filter(([u])=>!ARTS.some(a=>a.url===u)).map(([,a])=>a);
-  const all = [...list, ...orphan].sort((a,b)=>b.date.localeCompare(a.date));
+// ---------- Mon carnet ----------
+function renderNotebook(){
+  const saved = Object.values(favs).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   $("#main").innerHTML = `
-   <div class="head"><div><div class="kicker">Conservée dans ce navigateur</div><h2>Ma sélection</h2>
-   <p>Marquez des articles avec ☆ pour préparer une note ou une revue de presse. La sélection est enregistrée localement, sur cet appareil uniquement.</p></div>
-   ${all.length?`<div style="display:flex;gap:8px"><button class="star" id="copy">Copier la liste</button><button class="star" id="clear">Tout retirer</button></div>`:""}</div>
-   ${all.length?`<div class="grid">${all.map(card).join("")}</div>`:empty("Votre sélection est vide.")}`;
-  if(all.length){
-    $("#copy").onclick = async () => {
-      const txt = all.map(a=>`• ${a.title} — ${a.source}, ${fmtDate(a.date)}\n  ${a.url}`).join("\n");
-      try{ await navigator.clipboard.writeText(txt); $("#copy").textContent="Copié ✓"; }catch(e){ prompt("Copiez la liste :", txt); }
-    };
-    $("#clear").onclick = () => { if(confirm("Retirer tous les articles de la sélection ?")){ favs={}; saveFavs(); go("selection"); } };
-  }
+   <div class="head"><div><div class="kicker">Rien ne quitte votre navigateur</div><h2>Mon carnet</h2>
+   <p>Notez votre avis thème par thème, avant et après avoir lu les propositions. Vos notes et articles gardés sont enregistrés uniquement sur cet appareil.</p></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="nb-copy">Copier tout mon carnet</button><button class="btn" id="nb-clear">Tout effacer</button></div></div>
+   <div class="notebook">${G.THEMES.map(t=>`<div class="card"><h3>${t.icon} ${esc(t.label)}</h3><p class="q">${esc(t.questions[0])}</p>
+     <textarea data-note="${esc(t.id)}" placeholder="Mon avis, mes doutes, les arguments qui m'ont marqué…">${esc(notes[t.id]||"")}</textarea>
+     <div class="card-foot"><button class="btn" data-theme="${esc(t.id)}">Voir qui propose quoi →</button><span class="meta" data-saved="${esc(t.id)}"></span></div></div>`).join("")}</div>
+   <div class="head"><div><h2 style="font-size:20px">Articles et épisodes gardés</h2></div></div>
+   ${saved.length?`<div class="grid">${saved.map(card).join("")}</div>`:empty("Cliquez sur « ☆ Garder » sous un article ou une vidéo pour le retrouver ici.")}`;
+  document.querySelectorAll("textarea[data-note]").forEach(ta=>{
+    let t; ta.addEventListener("input",()=>{ clearTimeout(t); t=setTimeout(()=>{ notes[ta.dataset.note]=ta.value; store.set("notes",notes);
+      const m=$(`[data-saved="${ta.dataset.note}"]`); if(m){ m.textContent="Enregistré ✓"; setTimeout(()=>m.textContent="",1500);} },400); });
+  });
+  $("#nb-copy").onclick = async () => {
+    const txt = G.THEMES.filter(t=>notes[t.id]).map(t=>`## ${t.label}\n${notes[t.id]}`).join("\n\n") +
+      (saved.length?`\n\n## À lire / écouter\n`+saved.map(a=>`• ${a.title} — ${a.source||a.show||""}, ${fmtDate(a.date)}\n  ${a.url}`).join("\n"):"");
+    try{ await navigator.clipboard.writeText(txt||"(carnet vide)"); $("#nb-copy").textContent="Copié ✓"; }catch(e){ prompt("Copiez votre carnet :", txt); }
+  };
+  $("#nb-clear").onclick = () => { if(confirm("Effacer toutes vos notes et articles gardés ?")){ favs={}; notes={}; store.set("favoris",favs); store.set("notes",notes); renderTabs(); renderNotebook(); } };
 }
 
+// ---------- Méthode ----------
 function renderMethod(){
   const errs = DATA.source_errors||[];
   $("#main").innerHTML = `
    <div class="head"><div><div class="kicker">Transparence</div><h2>Méthode & sources</h2></div></div>
    <div class="prose">
-    <h3>Comment fonctionne la collecte</h3>
+    <h3>Deux types de contenus</h3>
     <ul>
-     <li>Chaque jour, un script interroge Google Actualités (recherches thématiques, par personnalité et par média) et les flux RSS politiques de plusieurs rédactions.</li>
-     <li>Seuls le <strong>titre, le lien, le média et la date</strong> publiés par les flux sont conservés. Le texte des articles n'est ni lu ni stocké.</li>
-     <li>Un article n'est retenu que si son titre se rapporte à l'élection présidentielle (ou cite une personnalité suivie dans un contexte électoral). Les présidentielles étrangères sont écartées.</li>
-     <li>Les rubriques sont attribuées par mots-clés dans le titre ; un article peut appartenir à plusieurs rubriques. Les doublons (même titre dans plusieurs flux) sont fusionnés.</li>
-     <li>Historique conservé sur ${Math.round(240/30)} mois environ.</li>
+     <li><strong>Fiches « Bords politiques » et « Qui propose quoi ? »</strong> : rédigées à partir d'articles de médias nationaux (France 24, franceinfo, LCP, Public Sénat, Ouest-France…) et des sites officiels. Chaque mesure renvoie à sa source. Mise à jour : ${esc(fmtDay(G.updated))}. Les sites « comparateurs » non identifiés ont été écartés, car ils se contredisent souvent.</li>
+     <li><strong>Actualités, podcasts et vidéos</strong> : collectés automatiquement chaque jour (Google Actualités, flux RSS des rédactions, répertoire Apple Podcasts, flux YouTube publics). Seuls le titre, le lien, la source et la date sont conservés.</li>
     </ul>
     <h3>Neutralité</h3>
     <ul>
-     <li>Toutes les personnalités suivies reçoivent les mêmes requêtes et la même règle de comptage, et sont présentées par ordre alphabétique (sauf dans le baromètre, trié par nombre de titres).</li>
-     <li>Les couleurs du site ne reprennent pas celles des partis.</li>
-     <li>Les sondages sont signalés via les articles qui en parlent ; le site ne publie ni ne calcule de résultats. Consultez la notice de chaque sondage (Commission des sondages).</li>
+     <li>Mêmes rubriques pour chaque famille : idées clés, arguments des partisans, critiques des adversaires, candidats, mesures sourcées.</li>
+     <li>Les étiquettes contestées (« extrême gauche », « extrême droite ») sont signalées avec la position des partis concernés.</li>
+     <li>Le classement gauche-droite est une convention ; les couleurs du site ne reprennent pas celles des partis.</li>
+     <li>« À la une » limite le nombre de sujets par média et par bord politique.</li>
+     <li>Le site ne donne aucune consigne de vote.</li>
     </ul>
     <h3>Limites</h3>
     <ul>
-     <li>Veille large mais <strong>non exhaustive</strong> : articles sous paywall, réseaux sociaux et vidéos ne sont pas couverts ; les flux peuvent omettre des publications.</li>
-     <li>Le classement automatique peut se tromper : un titre ironique, une homonymie ou une rubrique mal attribuée restent possibles.</li>
+     <li>Les programmes ne sont pas tous publiés : « non précisé » signifie absent de nos sources, pas forcément absent du programme.</li>
+     <li>La collecte automatique classe les articles d'après leur titre : erreurs d'étiquette possibles.</li>
+     <li>Les réseaux sociaux (X, Instagram, TikTok) ne sont pas collectés : leurs contenus ne sont pas accessibles par flux publics fiables. Les comptes officiels sont accessibles depuis les sites des candidats.</li>
     </ul>
     <h3>Dernière collecte</h3>
-    <p>${DATA.updated_at ? `${new Date(DATA.updated_at).toLocaleString("fr-FR")} · ${DATA.sources_ok}/${DATA.sources_total} requêtes abouties · ${DATA.new_count} nouveaux articles` : "Pas encore de collecte."}</p>
-    ${errs.length?`<details><summary>${errs.length} source(s) indisponible(s) lors de la dernière collecte</summary><ul>${errs.map(e=>`<li>${esc(e.source)} — <span class="meta">${esc(e.error)}</span></li>`).join("")}</ul></details>`:""}
-    <h3>Médias représentés</h3>
-    <ul class="sources">${[...new Set(ARTS.map(a=>a.source))].sort((a,b)=>a.localeCompare(b,"fr")).map(s=>`<li>${esc(s)}</li>`).join("") || "<li>—</li>"}</ul>
+    <p>${DATA.updated_at ? `${new Date(DATA.updated_at).toLocaleString("fr-FR")} · ${DATA.sources_ok}/${DATA.sources_total} requêtes abouties · ${DATA.new_count} nouveaux articles · ${(MEDIA.items||[]).length} podcasts/vidéos` : "Pas encore de collecte."}</p>
+    ${errs.length?`<details><summary>${errs.length} source(s) indisponible(s)</summary><ul>${errs.map(e=>`<li>${esc(e.source)} — <span class="meta">${esc(e.error)}</span></li>`).join("")}</ul></details>`:""}
+    <h3>Articles de référence utilisés pour les fiches</h3>
+    <ul class="sources">${Object.values(G.SOURCES).sort((a,b)=>a.m.localeCompare(b.m,"fr")).map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.m)}</a> — ${esc(s.t)}</li>`).join("")}</ul>
    </div>`;
 }
 
-function saveFavs(){ try{ localStorage.setItem(FAV_KEY, JSON.stringify(favs)); }catch(e){} renderTabs(); }
-
-// ---- Interactions ----
+// ---------- Interactions ----------
 document.addEventListener("click", e=>{
-  const t = e.target.closest("[data-tab],[data-sec],[data-person],[data-fav],[data-win],#more");
+  const t = e.target.closest("[data-tab],[data-sec],[data-person],[data-bord],[data-fav],[data-win],[data-fam],[data-theme],#more");
   if(!t) return;
-  if(t.dataset.tab) return go(t.dataset.tab);
+  if(t.dataset.tab) return go(t.dataset.tab, true);
   if(t.dataset.win){ state.window=t.dataset.win; return renderBarometre(); }
-  if(t.id==="more"){ state.limit+=40; return renderFil(); }
+  if(t.dataset.fam){ state.fam=t.dataset.fam; return renderBords(); }
+  if(t.dataset.theme){ state.theme=t.dataset.theme; return go("comparer", current!=="comparer"); }
+  if(t.id==="more"){ state.limit+=30; return renderActus(); }
   if(t.dataset.fav){
-    const a = ARTS.find(x=>x.url===t.dataset.fav) || favs[t.dataset.fav];
-    if(favs[t.dataset.fav]) delete favs[t.dataset.fav];
-    else if(a) favs[t.dataset.fav] = {title:a.title,url:a.url,source:a.source,date:a.date,sections:a.sections||[],people:a.people||[]};
-    saveFavs();
-    const on = !!favs[t.dataset.fav];
-    t.classList.toggle("on",on); t.textContent = on?"★ Sélectionné":"☆ Sélection"; t.setAttribute("aria-pressed",on);
+    const k=t.dataset.fav, a = ARTS.find(x=>x.url===k) || (MEDIA.items||[]).find(x=>x.url===k) || favs[k];
+    if(favs[k]) delete favs[k];
+    else if(a) favs[k] = {title:a.title,url:a.url,source:a.source||a.show,date:a.date,type:a.type,sections:a.sections||[],people:a.people||[],bords:a.bords||[]};
+    store.set("favoris",favs); renderTabs();
+    const on=!!favs[k]; t.classList.toggle("on",on); t.textContent=on?"★ Dans mon carnet":"☆ Garder"; t.setAttribute("aria-pressed",on);
     return;
   }
-  if(t.dataset.sec){ Object.assign(state,{sec:t.dataset.sec,person:"",source:"",q:"",period:"30",limit:40}); return go("fil"); }
-  if(t.dataset.person){ Object.assign(state,{person:t.dataset.person,sec:"",source:"",q:"",period:"30",limit:40}); return go("fil"); }
+  const reset = {sec:"",person:"",bord:"",source:"",q:"",period:"30",limit:30};
+  if(t.dataset.sec){ Object.assign(state,reset,{sec:t.dataset.sec}); return go("actus", true); }
+  if(t.dataset.person){ Object.assign(state,reset,{person:t.dataset.person,period:"90"}); return go("actus", true); }
+  if(t.dataset.bord){ Object.assign(state,reset,{bord:t.dataset.bord}); return go("actus", true); }
 });
 const tip = $("#tip");
 document.addEventListener("mousemove", e=>{
   const t = e.target.closest("[data-tip]");
   if(!t){ tip.style.opacity=0; return; }
   const [n,f,d7,d30] = t.dataset.tip.split("|");
-  tip.innerHTML = `<strong>${n}</strong><br>${f} (indicatif)<br>${d7} titre${d7>1?"s":""} sur 7 jours · ${d30} sur 30 jours`;
+  tip.innerHTML = `<strong>${n}</strong><br>${f}<br>${d7} titre${d7>1?"s":""} sur 7 jours · ${d30} sur 30 jours`;
   tip.style.opacity=1;
   tip.style.left = Math.min(e.clientX+14, innerWidth-270)+"px";
   tip.style.top = (e.clientY+14)+"px";
 });
-
 addEventListener("hashchange", ()=>{ const id=location.hash.slice(1); if(id!==current && TABS.some(t=>t[0]===id)) go(id); });
 header();
 go(current);

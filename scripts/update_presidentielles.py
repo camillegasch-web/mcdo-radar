@@ -27,30 +27,50 @@ MAX_ITEMS = 4000
 
 # Liste indicative de personnalités citées dans la course à l'Élysée.
 # Elle ne préjuge pas d'une candidature : la liste officielle est publiée par le
-# Conseil constitutionnel. « aliases » = formes reconnues dans les titres.
+# Conseil constitutionnel. « bord » = identifiant de famille politique, identique à
+# docs/presidentielles/data/guide.js. « aliases » = formes reconnues dans les titres.
 PEOPLE = [
-    {"id": "arthaud", "name": "Nathalie Arthaud", "family": "Lutte ouvrière", "aliases": ["nathalie arthaud", "arthaud"]},
-    {"id": "attal", "name": "Gabriel Attal", "family": "Renaissance", "aliases": ["gabriel attal", "attal"]},
-    {"id": "bardella", "name": "Jordan Bardella", "family": "Rassemblement national", "aliases": ["jordan bardella", "bardella"]},
-    {"id": "bertrand", "name": "Xavier Bertrand", "family": "Les Républicains", "aliases": ["xavier bertrand"]},
-    {"id": "darmanin", "name": "Gérald Darmanin", "family": "Renaissance", "aliases": ["gerald darmanin", "darmanin"]},
-    {"id": "dupont-aignan", "name": "Nicolas Dupont-Aignan", "family": "Debout la France", "aliases": ["dupont-aignan", "dupont aignan"]},
-    {"id": "faure", "name": "Olivier Faure", "family": "Parti socialiste", "aliases": ["olivier faure"]},
-    {"id": "glucksmann", "name": "Raphaël Glucksmann", "family": "Place publique", "aliases": ["raphael glucksmann", "glucksmann"]},
-    {"id": "hollande", "name": "François Hollande", "family": "Parti socialiste", "aliases": ["francois hollande", "hollande"]},
-    {"id": "le-pen", "name": "Marine Le Pen", "family": "Rassemblement national", "aliases": ["marine le pen"]},
-    {"id": "marechal", "name": "Marion Maréchal", "family": "Identité-Libertés", "aliases": ["marion marechal"]},
-    {"id": "melenchon", "name": "Jean-Luc Mélenchon", "family": "La France insoumise", "aliases": ["jean-luc melenchon", "melenchon"]},
-    {"id": "philippe", "name": "Édouard Philippe", "family": "Horizons", "aliases": ["edouard philippe"]},
-    {"id": "polony", "name": "Natacha Polony", "family": "Divers", "aliases": ["natacha polony", "polony"]},
-    {"id": "retailleau", "name": "Bruno Retailleau", "family": "Les Républicains", "aliases": ["bruno retailleau", "retailleau"]},
-    {"id": "roussel", "name": "Fabien Roussel", "family": "Parti communiste", "aliases": ["fabien roussel"]},
-    {"id": "ruffin", "name": "François Ruffin", "family": "Gauche", "aliases": ["francois ruffin", "ruffin"]},
-    {"id": "tondelier", "name": "Marine Tondelier", "family": "Les Écologistes", "aliases": ["marine tondelier", "tondelier"]},
-    {"id": "villepin", "name": "Dominique de Villepin", "family": "Divers", "aliases": ["dominique de villepin", "villepin"]},
-    {"id": "wauquiez", "name": "Laurent Wauquiez", "family": "Les Républicains", "aliases": ["laurent wauquiez", "wauquiez"]},
-    {"id": "zemmour", "name": "Éric Zemmour", "family": "Reconquête", "aliases": ["eric zemmour", "zemmour"]},
+    {"id": "arthaud", "name": "Nathalie Arthaud", "family": "Lutte ouvrière", "bord": "revolutionnaire", "aliases": ["nathalie arthaud", "arthaud"]},
+    {"id": "kazib", "name": "Anasse Kazib", "family": "Révolution permanente", "bord": "revolutionnaire", "aliases": ["anasse kazib", "kazib"]},
+    {"id": "melenchon", "name": "Jean-Luc Mélenchon", "family": "La France insoumise", "bord": "gauche-radicale", "aliases": ["jean-luc melenchon", "melenchon"]},
+    {"id": "roussel", "name": "Fabien Roussel", "family": "Parti communiste", "bord": "communiste", "aliases": ["fabien roussel"]},
+    {"id": "tondelier", "name": "Marine Tondelier", "family": "Les Écologistes", "bord": "ecologistes", "aliases": ["marine tondelier", "tondelier"]},
+    {"id": "glucksmann", "name": "Raphaël Glucksmann", "family": "Place publique / PS", "bord": "sociale-democratie", "aliases": ["raphael glucksmann", "glucksmann"]},
+    {"id": "hollande", "name": "François Hollande", "family": "Parti socialiste", "bord": "sociale-democratie", "aliases": ["francois hollande", "hollande"]},
+    {"id": "attal", "name": "Gabriel Attal", "family": "Renaissance", "bord": "centre", "aliases": ["gabriel attal", "attal"]},
+    {"id": "philippe", "name": "Édouard Philippe", "family": "Horizons", "bord": "centre", "aliases": ["edouard philippe"]},
+    {"id": "retailleau", "name": "Bruno Retailleau", "family": "Les Républicains", "bord": "droite", "aliases": ["bruno retailleau", "retailleau"]},
+    {"id": "lisnard", "name": "David Lisnard", "family": "Nouvelle Énergie", "bord": "droite", "aliases": ["david lisnard", "lisnard"]},
+    {"id": "villepin", "name": "Dominique de Villepin", "family": "Divers", "bord": "divers", "aliases": ["dominique de villepin", "villepin"]},
+    {"id": "le-pen", "name": "Marine Le Pen", "family": "Rassemblement national", "bord": "extreme-droite", "aliases": ["marine le pen"]},
+    {"id": "bardella", "name": "Jordan Bardella", "family": "Rassemblement national", "bord": "extreme-droite", "aliases": ["jordan bardella", "bardella"]},
+    {"id": "zemmour", "name": "Éric Zemmour", "family": "Reconquête", "bord": "extreme-droite", "aliases": ["eric zemmour", "zemmour"]},
+    {"id": "dupont-aignan", "name": "Nicolas Dupont-Aignan", "family": "Debout la France", "bord": "souverainistes", "aliases": ["dupont-aignan", "dupont aignan"]},
+    {"id": "philippot", "name": "Florian Philippot", "family": "Les Patriotes", "bord": "souverainistes", "aliases": ["florian philippot", "philippot"]},
+    {"id": "asselineau", "name": "François Asselineau", "family": "UPR", "bord": "souverainistes", "aliases": ["francois asselineau", "asselineau"]},
 ]
+PEOPLE_BY_ID = {p["id"]: p for p in PEOPLE}
+
+# Partis cités dans un titre -> famille politique (en plus des personnalités).
+PARTY_BORDS = {
+    "revolutionnaire": r"lutte ouvriere|\bnpa\b|revolution permanente",
+    "gauche-radicale": r"\blfi\b|insoumis|france insoumise",
+    "communiste": r"\bpcf\b|communiste",
+    "ecologistes": r"\becologistes\b|\beelv\b",
+    "sociale-democratie": r"\bps\b|socialiste|place publique",
+    "centre": r"\brenaissance\b|\bhorizons\b|\bmodem\b|macroniste|bloc central",
+    "droite": r"\blr\b|les republicains|nouvelle energie",
+    "extreme-droite": r"\brn\b|rassemblement national|reconquete",
+    "souverainistes": r"debout la france|les patriotes|\bupr\b|frexit",
+}
+
+
+def find_bords(title, people):
+    t = normal(title)
+    bords = [PEOPLE_BY_ID[p]["bord"] for p in people if p in PEOPLE_BY_ID]
+    bords += [b for b, rx in PARTY_BORDS.items() if re.search(rx, t)]
+    return [b for b in dict.fromkeys(bords) if b != "divers"]
+
 
 SECTIONS = [
     "Candidatures", "Sondages", "Programmes", "Partis & alliances",
@@ -236,6 +256,7 @@ def classify(a):
     a["sections"] = list(dict.fromkeys(sections))
     a["section"] = hint if hint in a["sections"] else a["sections"][0]
     a["people"] = people
+    a["bords"] = find_bords(a["title"], people)
     return a
 
 
@@ -256,6 +277,93 @@ def score(a):
 def dedupe_key(a):
     base = re.sub(r"[^a-z0-9]+", "", normal(a["title"]))
     return base if len(base) >= 24 else re.sub(r"/$", "", a["url"].split("?")[0]).lower()
+
+
+# --- Podcasts & vidéos ------------------------------------------------------------------
+# Podcasts : recherchés dans le répertoire public Apple Podcasts, puis lecture du flux RSS.
+PODCASTS = [
+    ("Le Temps du débat", "Le Temps du débat"),
+    ("L'Heure du Monde", "L'Heure du Monde"),
+    ("Les Informés", "Les informés de franceinfo"),
+    ("L'invité de 8h20", "L'invité de 8h20 le grand entretien"),
+    ("Code source", "Code source Le Parisien"),
+    ("Actus du jour", "HugoDécrypte Actus du jour"),
+    ("Le débat de midi", "Le débat de midi France Inter"),
+    ("La Story", "La Story Les Echos"),
+]
+# Vidéos : chaînes YouTube (identifiant résolu depuis la page publique de la chaîne).
+YOUTUBE = [
+    ("LCP", "@LCP"), ("Public Sénat", "@publicsenat"), ("franceinfo", "@franceinfo"),
+    ("HugoDécrypte", "@HugoDecrypte"), ("Le Monde", "@lemondefr"), ("France 24", "@FRANCE24"),
+    ("ARTE", "@arte"), ("Le Figaro", "@LeFigaro"), ("BFMTV", "@BFMTV"), ("CNEWS", "@CNEWS"),
+    ("Mediapart", "@Mediapart"), ("Brut", "@brut"),
+]
+MEDIA_DAYS = 45
+MEDIA_RELEVANT = r"presidentiel|2027|elysee|candidat|campagne|programme|debat|sondage|meeting|election|vote|scrutin|primaire"
+
+
+def media_item(entry, kind, show):
+    t = normal(entry["title"])
+    people = find_people(entry["title"])
+    if re.search(NOISE, t) or not (re.search(MEDIA_RELEVANT, t) or people):
+        return None
+    if not (re.search(r"presidentiel|2027|elysee|candidat|campagne|primaire", t) or people):
+        return None  # « débat » ou « vote » seuls sont trop vagues
+    try:
+        if (NOW - dt.datetime.fromisoformat(entry["date"])).days > MEDIA_DAYS:
+            return None
+    except ValueError:
+        return None
+    return {"title": entry["title"], "url": entry["url"], "date": entry["date"], "type": kind,
+            "show": show, "people": people, "bords": find_bords(entry["title"], people)}
+
+
+def podcast_work(item):
+    label, term = item
+    try:
+        q = urllib.parse.urlencode({"term": term, "entity": "podcast", "media": "podcast", "country": "fr", "limit": "10"})
+        found = json.loads(get("https://itunes.apple.com/search?" + q)).get("results", [])
+        want = normal(label)
+        best = next((r for r in found if normal(r.get("collectionName", "")).startswith(want)), None)
+        if not best or not best.get("feedUrl"):
+            return label, [], None, "Émission non trouvée dans le répertoire public"
+        entries = parse_rss(get(best["feedUrl"]), "Podcast", label, source_name=label, direct=True)
+        items = [m for e in entries if (m := media_item(e, "podcast", label))]
+        return label, items, best.get("collectionViewUrl"), None
+    except Exception as e:
+        return label, [], None, str(e)[:160]
+
+
+def youtube_work(item):
+    label, handle = item
+    try:
+        page = get("https://www.youtube.com/" + handle).decode("utf-8", "ignore")
+        m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', page) or re.search(r"channel/(UC[\w-]{22})", page)
+        if not m:
+            return label, [], None, "Identifiant de chaîne introuvable"
+        raw = get("https://www.youtube.com/feeds/videos.xml?channel_id=" + m.group(1))
+        entries = parse_rss(raw, "Vidéo", label, source_name=label, direct=True)
+        items = [x for e in entries if (x := media_item(e, "video", label))]
+        return label, items, "https://www.youtube.com/" + handle, None
+    except Exception as e:
+        return label, [], None, str(e)[:160]
+
+
+def collect_media(old_items):
+    merged = {i["url"]: i for i in old_items
+              if (NOW - dt.datetime.fromisoformat(i["date"])).days <= MEDIA_DAYS}
+    shows, errors = [], []
+    with cf.ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(podcast_work, PODCASTS)) + list(pool.map(youtube_work, YOUTUBE))
+    for label, items, link, err in results:
+        if err:
+            errors.append({"source": label, "error": err})
+        shows.append({"name": label, "url": link, "ok": err is None})
+        for i in items:
+            merged.setdefault(i["url"], i)
+    items = sorted(merged.values(), key=lambda x: x["date"], reverse=True)[:600]
+    return {"updated_at": NOW.isoformat(), "items": items, "shows": shows, "errors": errors,
+            "method": "Derniers épisodes et vidéos dont le titre concerne la présidentielle ou cite une personnalité suivie."}
 
 
 # --- Collecte ------------------------------------------------------------------------
@@ -295,7 +403,7 @@ def mentions(articles):
         daily = [0] * 30
         for a in d30:
             daily[29 - age_days(a)] += 1
-        out.append({"id": p["id"], "name": p["name"], "family": p["family"],
+        out.append({"id": p["id"], "name": p["name"], "family": p["family"], "bord": p["bord"],
                     "d7": len(d7), "d30": len(d30), "daily30": daily,
                     "latest": [{"title": a["title"], "url": a["url"], "source": a["source"], "date": a["date"]} for a in mine[:3]]})
     return out
@@ -323,6 +431,7 @@ def build(raw_articles, previous_keys=frozenset(), stats=None):
             continue
         cur["sections"] = list(dict.fromkeys(cur["sections"] + a["sections"]))
         cur["people"] = list(dict.fromkeys(cur["people"] + a["people"]))
+        cur["bords"] = list(dict.fromkeys(cur.get("bords", []) + a.get("bords", [])))
         if a.get("channel") == "RSS direct" and cur.get("channel") != "RSS direct":
             cur.update(url=a["url"], source=a["source"], channel=a["channel"])
     articles = sorted(merged.values(), key=lambda x: x["date"], reverse=True)[:MAX_ITEMS]
@@ -357,7 +466,7 @@ def main():
         "new_count": new_count, "source_errors": errors[:20],
         "source_count": len({a["source"] for a in articles}),
         "sections": SECTIONS,
-        "people": [{k: p[k] for k in ("id", "name", "family")} for p in PEOPLE],
+        "people": [{k: p[k] for k in ("id", "name", "family", "bord")} for p in PEOPLE],
         "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
         "articles": articles,
     }
@@ -367,6 +476,13 @@ def main():
         "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
         "people": mentions(articles),
     })
+    try:
+        old_media = json.loads((OUT / "media.json").read_text(encoding="utf-8")).get("items", [])
+    except Exception:
+        old_media = []
+    media = collect_media(old_media)
+    write("media", "PRESI_MEDIA", media)
+    print(f"PODCASTS & VIDÉOS : {len(media['items'])} éléments ; {len(media['errors'])} sources en erreur")
     print(f"COLLECTE : {ok}/{len(full)} flux ; {new_count} nouveaux ; {len(articles)} articles ; {info['source_count']} médias")
     if errors:
         print(f"ATTENTION : {len(errors)} sources indisponibles :", errors[:3])

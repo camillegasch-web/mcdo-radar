@@ -1,7 +1,7 @@
 {
  "updated_at": null,
  "sources_ok": 0,
- "sources_total": 89,
+ "sources_total": 86,
  "new_count": 0,
  "source_errors": [],
  "source_count": 0,
@@ -18,107 +18,110 @@
   {
    "id": "arthaud",
    "name": "Nathalie Arthaud",
-   "family": "Lutte ouvrière"
+   "family": "Lutte ouvrière",
+   "bord": "revolutionnaire"
   },
   {
-   "id": "attal",
-   "name": "Gabriel Attal",
-   "family": "Renaissance"
-  },
-  {
-   "id": "bardella",
-   "name": "Jordan Bardella",
-   "family": "Rassemblement national"
-  },
-  {
-   "id": "bertrand",
-   "name": "Xavier Bertrand",
-   "family": "Les Républicains"
-  },
-  {
-   "id": "darmanin",
-   "name": "Gérald Darmanin",
-   "family": "Renaissance"
-  },
-  {
-   "id": "dupont-aignan",
-   "name": "Nicolas Dupont-Aignan",
-   "family": "Debout la France"
-  },
-  {
-   "id": "faure",
-   "name": "Olivier Faure",
-   "family": "Parti socialiste"
-  },
-  {
-   "id": "glucksmann",
-   "name": "Raphaël Glucksmann",
-   "family": "Place publique"
-  },
-  {
-   "id": "hollande",
-   "name": "François Hollande",
-   "family": "Parti socialiste"
-  },
-  {
-   "id": "le-pen",
-   "name": "Marine Le Pen",
-   "family": "Rassemblement national"
-  },
-  {
-   "id": "marechal",
-   "name": "Marion Maréchal",
-   "family": "Identité-Libertés"
+   "id": "kazib",
+   "name": "Anasse Kazib",
+   "family": "Révolution permanente",
+   "bord": "revolutionnaire"
   },
   {
    "id": "melenchon",
    "name": "Jean-Luc Mélenchon",
-   "family": "La France insoumise"
-  },
-  {
-   "id": "philippe",
-   "name": "Édouard Philippe",
-   "family": "Horizons"
-  },
-  {
-   "id": "polony",
-   "name": "Natacha Polony",
-   "family": "Divers"
-  },
-  {
-   "id": "retailleau",
-   "name": "Bruno Retailleau",
-   "family": "Les Républicains"
+   "family": "La France insoumise",
+   "bord": "gauche-radicale"
   },
   {
    "id": "roussel",
    "name": "Fabien Roussel",
-   "family": "Parti communiste"
-  },
-  {
-   "id": "ruffin",
-   "name": "François Ruffin",
-   "family": "Gauche"
+   "family": "Parti communiste",
+   "bord": "communiste"
   },
   {
    "id": "tondelier",
    "name": "Marine Tondelier",
-   "family": "Les Écologistes"
+   "family": "Les Écologistes",
+   "bord": "ecologistes"
+  },
+  {
+   "id": "glucksmann",
+   "name": "Raphaël Glucksmann",
+   "family": "Place publique / PS",
+   "bord": "sociale-democratie"
+  },
+  {
+   "id": "hollande",
+   "name": "François Hollande",
+   "family": "Parti socialiste",
+   "bord": "sociale-democratie"
+  },
+  {
+   "id": "attal",
+   "name": "Gabriel Attal",
+   "family": "Renaissance",
+   "bord": "centre"
+  },
+  {
+   "id": "philippe",
+   "name": "Édouard Philippe",
+   "family": "Horizons",
+   "bord": "centre"
+  },
+  {
+   "id": "retailleau",
+   "name": "Bruno Retailleau",
+   "family": "Les Républicains",
+   "bord": "droite"
+  },
+  {
+   "id": "lisnard",
+   "name": "David Lisnard",
+   "family": "Nouvelle Énergie",
+   "bord": "droite"
   },
   {
    "id": "villepin",
    "name": "Dominique de Villepin",
-   "family": "Divers"
+   "family": "Divers",
+   "bord": "divers"
   },
   {
-   "id": "wauquiez",
-   "name": "Laurent Wauquiez",
-   "family": "Les Républicains"
+   "id": "le-pen",
+   "name": "Marine Le Pen",
+   "family": "Rassemblement national",
+   "bord": "extreme-droite"
+  },
+  {
+   "id": "bardella",
+   "name": "Jordan Bardella",
+   "family": "Rassemblement national",
+   "bord": "extreme-droite"
   },
   {
    "id": "zemmour",
    "name": "Éric Zemmour",
-   "family": "Reconquête"
+   "family": "Reconquête",
+   "bord": "extreme-droite"
+  },
+  {
+   "id": "dupont-aignan",
+   "name": "Nicolas Dupont-Aignan",
+   "family": "Debout la France",
+   "bord": "souverainistes"
+  },
+  {
+   "id": "philippot",
+   "name": "Florian Philippot",
+   "family": "Les Patriotes",
+   "bord": "souverainistes"
+  },
+  {
+   "id": "asselineau",
+   "name": "François Asselineau",
+   "family": "UPR",
+   "bord": "souverainistes"
   }
  ],
  "method": "",

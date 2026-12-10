@@ -16,16 +16,22 @@
 
 **Site :** https://camillegasch-web.github.io/mcdo-radar/presidentielles/
 
-Veille quotidienne de l'élection présidentielle 2027 (1er tour le 18 avril, 2nd tour le 2 mai 2027, d'après les dates relayées par la presse ; à vérifier sur les sites officiels).
+Un outil non partisan pour comprendre la présidentielle 2027 (1er tour le 18 avril, 2nd tour le 2 mai 2027, d'après la presse) et se faire son propre avis.
 
-- **À la une** : jusqu'à 12 sujets des 7 derniers jours (récence, rubrique, diversité des médias).
-- **Fil d'actualité** : filtres par rubrique (Candidatures, Sondages, Programmes, Partis & alliances, Règles & calendrier, Fact-checking, Analyses & débats), personnalité, média, période et recherche.
-- **Baromètre médiatique** : nombre de titres collectés citant chaque personnalité sur 7 / 30 jours. **Ce n'est pas un sondage** : il mesure la présence dans les titres collectés, quelle que soit leur tonalité.
-- **Personnalités** : liste indicative (ordre alphabétique) de personnalités citées dans la course, sans préjuger de leur candidature. Liste modifiable dans `PEOPLE` de `scripts/update_presidentielles.py`.
-- **Calendrier** des échéances (parrainages, liste officielle, campagne officielle, scrutins) avec liens vers les sources officielles.
-- **Ma sélection** : articles marqués, copiables pour une revue de presse (stockés dans le navigateur).
+- **Commencer ici** : état de la course (daté, sourcé), méthode en 6 étapes pour se faire un avis, prochaines échéances.
+- **Bords politiques** : 9 familles de l'extrême gauche aux souverainistes. Pour chacune : idées clés, arguments des partisans et des critiques, candidats, mesures **sourcées** par thème, actualités et vidéos du bord.
+- **Qui propose quoi ?** : comparatif par thème (retraites, salaires, finances, immigration, sécurité, école, écologie, institutions, santé/logement) avec l'enjeu, ce qui fait débat et des questions à se poser.
+- **Actualités** : « À la une » équilibrée (2 sujets max. par média et par bord) et fil filtrable par bord, rubrique, personnalité, média, période.
+- **Podcasts & vidéos** : sélection d'émissions + derniers épisodes/vidéos collectés automatiquement (Apple Podcasts, flux YouTube publics).
+- **Baromètre médiatique** : titres citant chaque personnalité sur 7/30 jours (**pas un sondage**).
+- **Comprendre** : calendrier, lexique (49.3, CSG, capitalisation…), guide des médias par sensibilité et organismes de chiffrage/fact-checking.
+- **Mon carnet** : notes par thème et articles gardés, stockés uniquement dans le navigateur, copiables.
 
-Collecte : `scripts/update_presidentielles.py` (Google Actualités + flux RSS politiques du Monde, de franceinfo, du Figaro et de Public Sénat), lancé par le même workflow quotidien que McDo Radar. Tests hors-ligne : `python scripts/test_presidentielles.py`. Données : `docs/presidentielles/data/`. Classement sur les titres uniquement, sans lecture du texte intégral ; un échec de cette collecte ne bloque pas McDo Radar.
+**Fichiers :**
+- `docs/presidentielles/data/guide.js` : fiches et mesures **rédigées à la main** à partir de la presse nationale (France 24, franceinfo, LCP, Public Sénat, Ouest-France…) et des sites officiels, chaque mesure avec sa source. À mettre à jour quand les programmes évoluent (date en tête de fichier).
+- `scripts/update_presidentielles.py` : collecte quotidienne (actualités, podcasts, vidéos), classement par rubrique et par bord politique d'après le titre. Personnalités suivies : `PEOPLE`.
+- `scripts/test_presidentielles.py` : tests hors-ligne, lancés avant chaque collecte.
+- Un échec de cette collecte ne bloque pas McDo Radar.
 
 ## Contenu
 

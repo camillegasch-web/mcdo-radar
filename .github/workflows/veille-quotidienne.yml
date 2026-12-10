@@ -9,6 +9,7 @@ on:
       - 'docs/index.html'
       - 'docs/editorial.js'
       - 'docs/presidentielles/index.html'
+      - 'docs/presidentielles/data/guide.js'
       - 'scripts/**'
       - '.github/workflows/veille-quotidienne.yml'
 permissions:
