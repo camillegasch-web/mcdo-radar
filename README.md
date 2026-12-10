@@ -29,6 +29,7 @@ Un outil non partisan pour comprendre la présidentielle 2027 (1er tour le 18 av
 
 **Fichiers :**
 - `docs/presidentielles/data/guide.js` : fiches et mesures **rédigées à la main** à partir de la presse nationale (France 24, franceinfo, LCP, Public Sénat, Ouest-France…) et des sites officiels, chaque mesure avec sa source. À mettre à jour quand les programmes évoluent (date en tête de fichier).
+- `docs/presidentielles/data/mesures.js` : les grandes mesures expliquées une par une (comment elles seraient mises en place, effets au quotidien, arguments pour et contre), rédigées à la main avec leurs sources.
 - `scripts/update_presidentielles.py` : collecte quotidienne (actualités, podcasts, vidéos), classement par rubrique et par bord politique d'après le titre. Personnalités suivies : `PEOPLE`.
 - `scripts/test_presidentielles.py` : tests hors-ligne, lancés avant chaque collecte.
 - Un échec de cette collecte ne bloque pas McDo Radar.
