@@ -12,6 +12,21 @@
 - La collecte publie `docs/data/weekly.json` et `docs/data/weekly.js`, ainsi que `docs/data/news.json` et `docs/data/news.js`.
 - Les scores et angles éditoriaux sont indicatifs. L'outil travaille sur les titres et métadonnées, **pas sur la lecture du texte intégral**.
 
+## Radar Présidentielle 2027
+
+**Site :** https://camillegasch-web.github.io/mcdo-radar/presidentielles/
+
+Veille quotidienne de l'élection présidentielle 2027 (1er tour le 18 avril, 2nd tour le 2 mai 2027, d'après les dates relayées par la presse ; à vérifier sur les sites officiels).
+
+- **À la une** : jusqu'à 12 sujets des 7 derniers jours (récence, rubrique, diversité des médias).
+- **Fil d'actualité** : filtres par rubrique (Candidatures, Sondages, Programmes, Partis & alliances, Règles & calendrier, Fact-checking, Analyses & débats), personnalité, média, période et recherche.
+- **Baromètre médiatique** : nombre de titres collectés citant chaque personnalité sur 7 / 30 jours. **Ce n'est pas un sondage** : il mesure la présence dans les titres collectés, quelle que soit leur tonalité.
+- **Personnalités** : liste indicative (ordre alphabétique) de personnalités citées dans la course, sans préjuger de leur candidature. Liste modifiable dans `PEOPLE` de `scripts/update_presidentielles.py`.
+- **Calendrier** des échéances (parrainages, liste officielle, campagne officielle, scrutins) avec liens vers les sources officielles.
+- **Ma sélection** : articles marqués, copiables pour une revue de presse (stockés dans le navigateur).
+
+Collecte : `scripts/update_presidentielles.py` (Google Actualités + flux RSS politiques du Monde, de franceinfo, du Figaro et de Public Sénat), lancé par le même workflow quotidien que McDo Radar. Tests hors-ligne : `python scripts/test_presidentielles.py`. Données : `docs/presidentielles/data/`. Classement sur les titres uniquement, sans lecture du texte intégral ; un échec de cette collecte ne bloque pas McDo Radar.
+
 ## Contenu
 
 - **France** — actualités de McDonald's France et de sa communication.
