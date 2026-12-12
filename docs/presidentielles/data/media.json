@@ -1,6 +1,104 @@
 {
- "updated_at": "2026-12-12T00:33:08.898275+00:00",
+ "updated_at": "2026-12-12T23:08:15.755709+00:00",
  "items": [
+  {
+   "title": "Présidentielle : une campagne plus violente que les précédentes ?",
+   "url": "https://www.youtube.com/watch?v=jx21yP6j7Us",
+   "date": "2026-12-12T21:27:35+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "\"Comme Marine Le Pen, Mayotte est sensible aux enjeux d'immigrations\" (Eliott Mamane)",
+   "url": "https://www.youtube.com/watch?v=YUSNp4fETPA",
+   "date": "2026-12-12T20:49:09+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Marine Le Pen : \"Un lien entre l’immigration clandestine et la montée des violences à Mayotte\"",
+   "url": "https://www.youtube.com/watch?v=26VomcmCU9o",
+   "date": "2026-12-12T20:30:43+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Jean-Luc Mélenchon reçoit un accueil chaleureux aux Antilles",
+   "url": "https://www.youtube.com/shorts/uzZAcDMvdEw",
+   "date": "2026-12-12T20:00:01+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Présidentielle : Comment s'opère le duel à distance entre Marine Le Pen et Mélenchon en Outre-mer ?",
+   "url": "https://www.youtube.com/watch?v=ZeCGlwHmt6o",
+   "date": "2026-12-12T19:25:06+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "melenchon",
+    "le-pen"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027 • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=fdivZjJo85I",
+   "date": "2026-12-12T17:28:52+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Dans les coulisses du meeting de Raphaël Glucksmann",
+   "url": "https://www.youtube.com/watch?v=Z46VW54WIFw",
+   "date": "2026-12-12T10:08:49+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "glucksmann"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ]
+  },
+  {
+   "title": "«Il y a un survote Mélenchon chez les électeurs musulmans les plus rigoristes",
+   "url": "https://www.youtube.com/shorts/vPJZdIka6JM",
+   "date": "2026-12-12T05:43:33+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
   {
    "title": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ? • FRANCE 24",
    "url": "https://www.youtube.com/watch?v=M-i9r6s1IZE",
@@ -565,7 +663,7 @@
   },
   {
    "source": "L'Heure du Monde",
-   "error": "unclosed token: line 5637, column 3"
+   "error": "unclosed CDATA section: line 5621, column 1015"
   },
   {
    "source": "Les Informés",
@@ -589,7 +687,7 @@
   },
   {
    "source": "La Story",
-   "error": "unclosed CDATA section: line 8021, column 380"
+   "error": "unclosed CDATA section: line 8021, column 1495"
   },
   {
    "source": "LCP",
