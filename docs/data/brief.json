@@ -1,12 +1,372 @@
 {
-  "updated_at": "2026-12-13T22:53:32.314515+00:00",
+  "updated_at": "2026-12-15T03:41:07.344367+00:00",
   "sections": {
     "France": [],
     "Local": [],
     "RH McDo": [],
     "Concurrence": [],
-    "Inspiration RH": [],
-    "Campagnes créatives": [],
+    "Inspiration RH": [
+      {
+        "title": "HR Technologies France 2027 : DRH, l’amour est au programme !",
+        "url": "https://www.parlonsrh.com/evenements/hr-technologies-france-2027-drh-lamour-est-au-programme/",
+        "source": "Parlons RH",
+        "date": "2026-12-14T17:44:42+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Parlons RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "La génération Z n’est pas un problème RH. C’est un test de management.",
+        "url": "https://culture-rh.com/acteo-generation-z-management/",
+        "source": "Culture RH",
+        "date": "2026-12-14T15:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Coralie Lelievre : « Avec la Talent Intelligence, on passe d’une logique réactive à une démarche proactive »",
+        "url": "https://www.parlonsrh.com/coralie-lelievre-avec-la-talent-intelligence-on-passe-dune-logique-reactive-a-une-demarche-proactive/",
+        "source": "Parlons RH",
+        "date": "2026-12-14T13:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Parlons RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Les ventes générées par l’affiliation progressent de 302%, mais la rémunération des influenceurs stagne - Les Gens d'Internet",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEJOQmdwUzlkZE5UMHVxWDFWQVNhLVpHQm13WEVZVHROS3hla3JabXd2MVRXVV9ucl9pVDk5OFJFb05zMWZHZ3Ytb3k0TDR0UW5sYk5fNGNfbGVIenZJLUltbnFvQ3FHOXh3c0gtUEwyemR5aThSZ0FlUjZ0aWQySjFvWUNJd0xWLVl2aG1rbEFFcWRqRVJvOXVrUUFSVjN4WkxNVDZKeDVoRkJ4T3VYZXlUeDI2N1VxZ215ellyd0dwYng0OWRKZFZaZVN6NHFSSkVF0gHYAUFVX3lxTE9QT25jSWhfZG5EancwbDlaYzNkcnQtSmZtelZDbVB2OUllU1I1TjdWUFRiQWxZWWtBU3lsbGxjeU1IclF2ZjUycFN4cTZTUjRLMzN2bzFXMGJoY1dfNW5selpoMUpvNlBSYkE3NjNZNDJOY05fcTFRbGdPc2V1NjBWQWJnUmFjVUtaTUVhRTFaNnZTd1VCdks3Nm1ZNUZDd1FnOE9xR0N5Mm5HLV9hZl9BZnh4Smg0b0JzaGhFWkNpTDN4RkhEVzJHb211aTVDRHEtYlU5SU1Uag",
+        "source": "Les Gens d'Internet",
+        "date": "2026-12-14T12:19:44+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "site:gensdinternet.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 44,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Ce que 733 DRH et dirigeants attendent du prochain président de la République",
+        "url": "https://www.helloworkplace.fr/cercle-humania-propositions-presidentielle/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-14T10:22:36+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Tendances RH 2027 : les enjeux à connaître !",
+        "url": "https://culture-rh.com/guide-pratique-tendances-rh-2027/",
+        "source": "Culture RH",
+        "date": "2026-12-14T09:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 56,
+          "tags": [
+            "studies"
+          ],
+          "source_tier": 1,
+          "reason": "Chiffres ou étude RH à vérifier avant publication",
+          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Faut-il vraiment aimer les gens pour travailler dans les RH ?",
+        "url": "https://www.parlonsrh.com/faut-il-vraiment-aimer-les-gens-pour-travailler-dans-les-rh/",
+        "source": "Parlons RH",
+        "date": "2026-12-14T09:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Parlons RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Réseau, transmission, IA : comment « Générations EFAP » prépare ses étudiants au marché de l’emploi",
+        "url": "https://www.blogdumoderateur.com/reseau-transmission-ia-comment-generations-efap-prepare-etudiants-marche-emploi/",
+        "source": "Blog du Modérateur",
+        "date": "2026-12-14T08:17:39+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Blog du Modérateur",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 37,
+          "tags": [],
+          "source_tier": 2,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      }
+    ],
+    "Campagnes créatives": [
+      {
+        "title": "Justement - Maison créative - réalisations - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWkRvdDIwOU5rNHppX0xRUGViZUg5azVpY2xoVWF3YW1zdFJiQUVvZWdfR2JWa0NHMHB5YmtlTWJUa1BJcjZUNEw1T3VGX3VTQ3RtQjV2WkRvZTBVbFpj",
+        "source": "La Réclame",
+        "date": "2026-12-14T22:18:35+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "La BCE dévoile les futurs billets en euros : des oiseaux et des fleuves à la place des ponts",
+        "url": "https://creapills.com/bce-futurs-billets-euros-oiseaux-fleuves-20261214",
+        "source": "Creapills",
+        "date": "2026-12-14T18:34:03+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "Flux Creapills",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "GREY GOOSE habille le Printemps Haussmann d’un affichage « Night & Day » - J'ai un pote dans la com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1hwNVI0N1Z6VUtpR2lTOVE1WnZBdmtQZlNhYlF4ckNLX0hWZUFEMGhTbkladG9yZUZ1NkFtcW5iYWw5aFFfazl6NERMcGppazRDQ2p2emVHdnNEaVp0Um50STVYNXF3TktVTGFCenlpQmxRWFpNLXdOdFBKenIxWFJmdmstUE5YV3dnMlBTY3EyUVRhWkE",
+        "source": "J'ai un pote dans la com",
+        "date": "2026-12-14T15:04:07+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:jai-un-pote-dans-la.com (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Cette campagne transforme de vraies réponses d’IA en conseils glaçants pour les enfants",
+        "url": "https://www.danstapub.com/bbh-usa-campagne-ia-enfants-chatbots/",
+        "source": "Dans Ta Pub",
+        "date": "2026-12-14T13:30:00+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "Flux Dans Ta Pub",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Oli (de Bigflo & Oli) transforme les distributeurs de gare en galeries d’art - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44cTljN0NxNDhsd3V4UTV2cEE0M3ZsVl9LV0E3ZWNBZDc1SERBWmxweUV5UTVDZnpEVVBnU0ZHYmU4T05nWk53LUJsTzBIdFVqT1JoVnRiSWJUYTNw",
+        "source": "La Réclame",
+        "date": "2026-12-14T13:15:56+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Passer d’un site institutionnel à un site transactionnel. - Agrica - Sweetpunk - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFRIaVpiUnhuVnRaOElCdG9YODFrYThtZ2pBWmZxNTdPb2dmZXRTQkc1TGhRYmF6b2w4MlZkU2ZSbGliM0VqaEM1RHpZS2dQVHlmRHhNdFlNV3dQTWQ1SGMtQUpxR24xdUQwSkV5NlU0UG5YWklQZ3lBSklBTjNyN0J4Wl9VS252ME5GeWtpWFZYTUsxX2lOOGRoU2s0OGY3",
+        "source": "La Réclame",
+        "date": "2026-12-14T12:16:00+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Faire d’un secteur en tension une voie qui suscite des vocations - Opco Mobilités - Sweetpunk - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRoVklCaS0yUkdGZE4zSUlkT2l6NVhZejdKMUNldUcwNGJzUHIyX1VTWGlSc1lvVUVOVThQUnM4N0EtaDg0MTZrbDVQNHdGUS1DMlQ1aGt2SEoyWFdaajI5VVNaSm5tWTc3Y20weWdObzE1ZTgyTEZrbFdzY2t5TW5PakFDRVA4UmtZTVBFWEVyR012WXpkc3ZPYkhoSFdZRERDblZBOHVDeHc",
+        "source": "La Réclame",
+        "date": "2026-12-14T12:15:53+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Le Crédit Agricole Aquitaine invente un faux parfum pour apprendre à flairer l’arnaque",
+        "url": "https://www.danstapub.com/credit-agricole-aquitaine-fraudeur-parfum/",
+        "source": "Dans Ta Pub",
+        "date": "2026-12-14T10:15:06+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "Flux Dans Ta Pub",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      }
+    ],
     "Signaux sensibles": [],
     "Podcasts & interviews": []
   }
