@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:58:41.261829+00:00",
+  "updated_at": "2026-12-17T14:24:04.667910+00:00",
   "sections": {
     "France": [
       {
@@ -53,6 +53,30 @@
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
+      },
+      {
+        "title": "McDonald’s ouvre à Harelbeke le cinquième restaurant du franchisé Kenny Schelstraete - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEJ0WnRZSFhBRUhEcFRPMS1VdWp5UC05a0EtVmZRZ3JkcVNHYWljWVdQREVlQTVlOHhhbVZ1aUZRZUl3OUZzaVFYaWpSbEJyTzJja1dXZVZ0ZDAtbnZqQ0E0ckRrV1BGZG5UblA2UnZ3UlNPMUhrc2JTbmJZN2kxcEs3bFlucDVkYVZtWTNDZXNTOG90VGc",
+        "source": "L’Express Franchise",
+        "date": "2026-12-16T14:23:03+00:00",
+        "section": "Local",
+        "sections": [
+          "France",
+          "Local"
+        ],
+        "query": "McDonald's franchisé restaurant région",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 58,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 3,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
       }
     ],
     "Local": [
@@ -77,6 +101,30 @@
             "newsletter"
           ],
           "source_tier": 1,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "McDonald’s ouvre à Harelbeke le cinquième restaurant du franchisé Kenny Schelstraete - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEJ0WnRZSFhBRUhEcFRPMS1VdWp5UC05a0EtVmZRZ3JkcVNHYWljWVdQREVlQTVlOHhhbVZ1aUZRZUl3OUZzaVFYaWpSbEJyTzJja1dXZVZ0ZDAtbnZqQ0E0ckRrV1BGZG5UblA2UnZ3UlNPMUhrc2JTbmJZN2kxcEs3bFlucDVkYVZtWTNDZXNTOG90VGc",
+        "source": "L’Express Franchise",
+        "date": "2026-12-16T14:23:03+00:00",
+        "section": "Local",
+        "sections": [
+          "France",
+          "Local"
+        ],
+        "query": "McDonald's franchisé restaurant région",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 58,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 3,
           "reason": "Actualité McDo directement exploitable pour la veille",
           "angle": "À creuser : quel impact sur l'image de McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
@@ -137,52 +185,10 @@
     ],
     "Inspiration RH": [
       {
-        "title": "Expertise du CSE : comment l’employeur peut-il la sécuriser ? - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1FOQ0ZhMGM0Y1FSaEhoQjJrVHA1RGw1c09zbkFHWXZla0ZwVTlhWXozNHdTMm9aVWw1RlVjeW5fS2pjRWNLa0F1RGQ1Um45NE41YjdjVDE1cFo0S2dOUnBDVEFBYWdnUldSMExvMFloSjdBUWpsaHVaV0xrMFBONk53",
-        "source": "Culture RH",
-        "date": "2026-12-16T16:30:28+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Voici les 15 métiers les plus menacés par les bouleversements liés à l'IA selon le Forum économique mondial - Siècle Digital",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMTZ5SFItNk5RLUVKR2FoSmg0Z1RmTi1yUWlZYXdiQ0FNZE1JalNxZlM4VkhHNTZWQ2pqUmczT3hrS3hHamwyU0NWay10djVsRVRvbGlKSTlkdFpkcDc4NjhoMThUOVRwSzhrb2ZwWi1XVl9paVFTUnJ6NENUWXhCZHVqNjNmbW5DdDFRSUowVVViTUhGcFR1cmlkV1E2YllFdnRDSk1aRld5c0tfQmh1WHh2MDV0V2ZjemdqMVhuWTNMeFBheGVTTTJQOEpPMTN6RjZsM25xZFpjeXc",
-        "source": "Siècle Digital",
-        "date": "2026-12-16T15:00:11+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:siecledigital.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 37,
-          "tags": [],
-          "source_tier": 2,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Jean-Pierre Beylat : « L’enjeu d’un projet de transformation est d’aligner l’ensemble de l’organisation »",
-        "url": "https://www.parlonsrh.com/jean-pierre-beylat-lenjeu-dun-projet-de-transformation-est-daligner-lensemble-de-lorganisation/",
+        "title": "Évaluation de formation : que reste-t-il vraiment ?",
+        "url": "https://www.parlonsrh.com/evaluation-de-formation-que-reste-t-il-vraiment/",
         "source": "Parlons RH",
-        "date": "2026-12-16T13:00:00+00:00",
+        "date": "2026-12-17T13:00:00+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
@@ -202,39 +208,39 @@
         }
       },
       {
-        "title": "Féminiser la tech ne suffit pas : encore faut-il permettre aux femmes d’y construire leur carrière - Maddyness",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rUTBSTmVIQVViY3l4bTFpYWxLSjhYUm5naXltOVBNdDNTc0NaYUQ1M09vZXdLcGZaeUg4Q0JoRThqcENiTElzT211d28",
-        "source": "Maddyness",
-        "date": "2026-12-16T12:17:46+00:00",
+        "title": "Enosis Group réunit 30 candidats lors de son ENovate Talent Day à Casablanca - lnt.ma",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUl9zZjdaN2hOUUQ1d3JEdEc4WXpfbzN4bHNXNlQtODVZTS1HMnVPYkNyTnlTTnU4dUVuWXZXU19SSXVYb0UyZW51N1Q2YXJKNUJDUjZoRFdaRFZzc245MG1Cd0dUUk9vUGNXYTYySElEOFdxcGNTb3RiZGNmRmFzZ3JfTU9NcjZzcHVoQVM0b2FYNTRjZGsw",
+        "source": "lnt.ma",
+        "date": "2026-12-17T12:25:31+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "site:maddyness.com (recrutement OR marque employeur OR RH OR carrière)",
+        "query": "campagne communication RH métiers talents candidats",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 44,
+          "score": 41,
           "tags": [
             "impact"
           ],
-          "source_tier": 2,
+          "source_tier": 3,
           "reason": "Pratique RH ou marque employeur potentiellement transposable",
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       },
       {
-        "title": "Noël 2026 au bureau : la crise s’invite au pied du sapin - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81dTBNNjRMQzIwdWRKNU1WLWhYTzFWcUZKUkU2Z3NhVnZqRWZtQ3hIcEtYWWM0aDZhcWNhMDJELUs5c0EwVU84TFlPMGUwaEpzZmtibTlPMlpCUQ",
-        "source": "Culture RH",
-        "date": "2026-12-16T10:08:32+00:00",
+        "title": "Démographie : la revanche silencieuse du travail (5/5) – Le retour du politique dans l’entreprise",
+        "url": "https://www.parlonsrh.com/demographie-la-revanche-silencieuse-du-travail-5-5-le-retour-du-politique-dans-lentreprise/",
+        "source": "Parlons RH",
+        "date": "2026-12-17T09:00:00+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
+        "query": "Flux Parlons RH",
+        "channel": "RSS direct",
         "type": "article",
         "editorial": {
           "score": 40,
@@ -246,10 +252,31 @@
         }
       },
       {
-        "title": "Déblocage exceptionnel de l’épargne salariale : les implications pour l’employeur",
-        "url": "https://www.helloworkplace.fr/deblocage-exceptionnel-pee/",
+        "title": "DRH : responsable de tout, décideur de quoi ?",
+        "url": "https://myrhline.com/type-article/chroniques-drh-engage-frederic-faye/",
+        "source": "myRHline",
+        "date": "2026-12-17T07:04:57+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux myRHline",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 37,
+          "tags": [],
+          "source_tier": 2,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Déployer l’IA sans inquiéter les salariés : la méthode de Malakoff Humanis",
+        "url": "https://www.helloworkplace.fr/accord-ia-malakoff-humanis-interview-rex/",
         "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-16T10:05:13+00:00",
+        "date": "2026-12-17T06:37:08+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
@@ -269,10 +296,33 @@
         }
       },
       {
-        "title": "Se former aux métiers du numérique en deux ans grâce au BTS : les conseils d’Ynov",
-        "url": "https://www.blogdumoderateur.com/se-former-metiers-numerique-deux-ans-bts-conseils-ynov/",
+        "title": "« Le recruteur est au carrefour de plein de métiers différents »",
+        "url": "https://www.helloworkplace.fr/metier-recruteur-elise-moron/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-17T06:16:03+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "GEO : comment La Redoute travaille sa visibilité dans les réponses de ChatGPT, Gemini et Perplexity",
+        "url": "https://www.blogdumoderateur.com/comment-la-redoute-travaille-visibilite-reponses-chatgpt-gemini-perplexity/",
         "source": "Blog du Modérateur",
-        "date": "2026-12-16T08:37:38+00:00",
+        "date": "2026-12-17T06:00:26+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
@@ -290,44 +340,44 @@
         }
       },
       {
-        "title": "Actualités Recrutement - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtc1Vfd2JKRG13MUFMMm1nVkpKYW5zRUV5bkl1ekJha2tJTFo3dko2eENZZ3RsTDFVTHNFa3E1UGtMeFozdzZ4UXJrbU9uYmVXMlpHNFhrZy1QMUp2MzBHQW5MTnJ1dEZ3cUhXQkpNZC1aLTRKSktqNktnZGs",
+        "title": "Tendances du travail en 2027 : à quoi s’attendre pour les RHs ?",
+        "url": "https://culture-rh.com/ia-emploi-tendances-travail-rh/",
         "source": "Culture RH",
-        "date": "2026-12-16T01:02:52+00:00",
+        "date": "2026-12-17T05:00:00+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 47,
+          "score": 56,
           "tags": [
-            "impact"
+            "studies"
           ],
           "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "reason": "Chiffres ou étude RH à vérifier avant publication",
+          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       }
     ],
     "Campagnes créatives": [
       {
-        "title": "Facebook et Instagram ne peuvent pas exploiter librement vos données à des fins publicitaires - Siècle Digital",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMnFsYmsxem9pX1V5N2I0Q0ltRHdmVVZrU3kxVF9xWTFuelQ4QUdYeHFyUHFDNjVHU1lCT3o4OE5UNk42bWJZc1pJR0RtNXZzUzVnM2tRd2g3Y1NsVXM2Wnc5QURVUUYwNWU4UUh6U3NxQnNTOFJIR1c4SXVKOUctQXR3eFNqSHpiSUZYbXZrRzg1cGpVMjZZQ21DbUQ5eFJjWERLcG5tOGhzUWJNa013c3RqdVVmb3o5cl9IOGlFTW80VDNkd1VGcXVB",
-        "source": "Siècle Digital",
-        "date": "2026-12-16T15:12:31+00:00",
+        "title": "Médecins sans Frontières - Médecins sans Frontières - Les Présidents - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wOVF3Rnl5cURMai1aWWFKZ1Zhc1VUSDZ4OTJYQV9NMkhkYktWZHB5eS0xVG5NOGE2Wk1LRWtPMUlzS2NxUDAyLVNXTlVSdzcta3NHV1dBUFRqS0dvV0Nmb2Q2cUdSdXNxb2hTQXU2bkJHc0J5aVpCZ0d3Tmw",
+        "source": "La Réclame",
+        "date": "2026-12-17T12:17:21+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
         ],
-        "query": "site:siecledigital.fr (campagne OR publicité OR marketing OR créativité)",
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 51,
+          "score": 46,
           "tags": [
             "campaign"
           ],
@@ -338,36 +388,33 @@
         }
       },
       {
-        "title": "McDonald’s détourne l’emballage de son McMuffin en papier cadeau pour Noël",
-        "url": "https://creapills.com/mcdonalds-papier-cadeau-mcmuffin-noel-20261216",
+        "title": "« Ne laissez pas l’IA me filtrer » : un directeur de création campe devant les agences pour décrocher un job",
+        "url": "https://creapills.com/tente-jaune-recrutement-ia-directeur-creation-20261217",
         "source": "Creapills",
-        "date": "2026-12-16T14:59:29+00:00",
+        "date": "2026-12-17T11:59:12+00:00",
         "section": "Campagnes créatives",
         "sections": [
-          "France",
           "Campagnes créatives"
         ],
         "query": "Flux Creapills",
         "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 73,
+          "score": 49,
           "tags": [
-            "campaign",
-            "impact",
-            "newsletter"
+            "campaign"
           ],
           "source_tier": 1,
-          "reason": "Actualité McDo directement exploitable pour la veille",
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       },
       {
-        "title": "ASICS : la campagne « Good Vibes » gagne 10,6 points de mémorisation publicitaire en France - INfluencia",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnp5dmhHTkdnVmMwdmo0OXprZUdKYWhoYXZFVlFXdkZZZHZCY09LRmlwMVpXUnlBbUoxeldPTWpXeXlyMXJ2dGx0dVJCTkpiNVpORGlUMXZmdi1FQm1yTEI1cktKUkN3Z3U0bVhXdjdPTmJGLW00czhDQmZhZUFrelNTYTFDU2hjZkJrRGdlRnBIYmFB",
+        "title": "Nouvel An : la campagne et le littoral séduisent les Français, selon Airbnb - INfluencia",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWZ6Zm8tY3JsdE5ESmhlOGlqc3RaRm5vTVpSR0EwT3ZPWjk4bFNPXzNzdV96OU9Zei1aR2pJZG1uYUNhc1R0UlpPbDlQTDhKOXRjMlExdXdRNE4wX2hCWW9KZkVLcTAtdzVmMWxyWHBmY1l6MWNGSEh2LUotVmZzT1pvLWwyZw",
         "source": "INfluencia",
-        "date": "2026-12-16T13:38:59+00:00",
+        "date": "2026-12-17T10:03:56+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
@@ -387,56 +434,10 @@
         }
       },
       {
-        "title": "Pandora transforme le masque de Docteur Doom en bijou pour la sortie d’Avengers : Doomsday",
-        "url": "https://creapills.com/pandora-charm-docteur-fatalis-avengers-doomsday-20261216",
-        "source": "Creapills",
-        "date": "2026-12-16T13:11:36+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 49,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 1,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Le Crédit Agricole Aquitaine lance « Fraudeur », un faux parfum pour flairer les arnaques",
-        "url": "https://creapills.com/credit-agricole-fraudeur-parfum-fraude-bancaire-20261216",
-        "source": "Creapills",
-        "date": "2026-12-16T09:57:38+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 49,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 1,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "ChatGPT transforme une journée banale en bande-annonce de film",
-        "url": "https://www.danstapub.com/chatgpt-make-a-day-do-anything-isle-of-any/",
+        "title": "Ryan Reynolds transforme GTA 6 en « Nice City » pour donner aux enfants malades",
+        "url": "https://www.danstapub.com/ryan-reynolds-gta-6-nice-city-sickkids/",
         "source": "Dans Ta Pub",
-        "date": "2026-12-16T09:45:37+00:00",
+        "date": "2026-12-17T09:11:19+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
@@ -456,16 +457,16 @@
         }
       },
       {
-        "title": "Faute d’avoir reçu l’affiche de « Dune 3 », ce cinéma vendéen devient viral en la dessinant lui-même",
-        "url": "https://creapills.com/cinema-affiche-dune-dessinee-main-20261216",
-        "source": "Creapills",
-        "date": "2026-12-16T09:09:10+00:00",
+        "title": "Ô Cuisine confie à Saucy la campagne social media de son lancement aux États-Unis - Stratégies",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjdiSElrYUQwQmt1UWhVU3J2d0VxTnVKZWhlQmJTRmhZdzJVZjVYUEtCNXFoQXFIblRqSXc4X0laak9FTzNia3lRVllVX3ZENEFySnpiWnAzdkVWV0dhbWN0eHl3TVBpcENkR2Fqb1ROWTlXVzJNWFBTZGFxLU5IQWNId3hkMXVRU01wZ19pMVhuanJsLTkxRmt4cVFBdllZVmVPdnFGU1JKMlNuZ0tfZmhqYjI2Smg3NnBLekVaRXZyOWpnRWxWbXk0V29HNUVRb19sX2prSQ",
+        "source": "Stratégies",
+        "date": "2026-12-17T04:30:00+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
         ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
+        "query": "site:strategies.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
         "type": "article",
         "editorial": {
           "score": 49,
@@ -479,16 +480,16 @@
         }
       },
       {
-        "title": "Netflix transforme ses séries sombres en programmes de Noël dans un film déjanté",
-        "url": "https://www.danstapub.com/netflix-pub-noel-2026-kieran-culkin/",
-        "source": "Dans Ta Pub",
-        "date": "2026-12-16T08:55:21+00:00",
+        "title": "Publicité, industries culturelles : Refractio, la plateforme d’achat d’extraits de cinéma commercialisée à partir de janvier - CB News",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV2FqTy1ZWWdyZHR5Tk5tRVJnazlSZXRnYm9VOFNHc1p5QW5ubWdPYk0wdEFtbnRHbkw5UnJoOTdsT1dnd29kc1pxUDRzaGNSSi1CYVc2UFBoc1hkZ0dVNG0tVjJSVWZCa2pkZS1EcWNOS0pKWUZiM1JhY0RMZy1XOW4xWDJ0LVpzb0ZzMFEwVXBfWElrQm81dVVuYkk3Ti01d2RPUXAzYkNFMS1ZYXF1cjlMdGY1R2VqVjEw",
+        "source": "CB News",
+        "date": "2026-12-16T18:42:32+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
         ],
-        "query": "Flux Dans Ta Pub",
-        "channel": "RSS direct",
+        "query": "site:cbnews.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
         "type": "article",
         "editorial": {
           "score": 49,
@@ -496,6 +497,52 @@
             "campaign"
           ],
           "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "heaven signe une campagne en stop motion pour Carte Noire - L'ADN Data",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2g0VUg5RHVNcU1ES2hHb1FUb0JueW14V3c5TWVhaUNMUTFLN01SWmJ4aXlTLTRZeWNkMjY0VFM0aFFLWHNmYlBDMEhjMWFVZUlGYktLbUNoQzJ1Q25JX3lDR0pMOThKQkJTbFZ1V3BGdFJSY043ZDN0X21lUEJib2h1Q2lGek0yM3Jfc0VFd1hwdw",
+        "source": "L'ADN Data",
+        "date": "2026-12-16T17:29:48+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:ladn.eu (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 49,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 1,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Facebook et Instagram ne peuvent pas exploiter librement vos données à des fins publicitaires - Siècle Digital",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMnFsYmsxem9pX1V5N2I0Q0ltRHdmVVZrU3kxVF9xWTFuelQ4QUdYeHFyUHFDNjVHU1lCT3o4OE5UNk42bWJZc1pJR0RtNXZzUzVnM2tRd2g3Y1NsVXM2Wnc5QURVUUYwNWU4UUh6U3NxQnNTOFJIR1c4SXVKOUctQXR3eFNqSHpiSUZYbXZrRzg1cGpVMjZZQ21DbUQ5eFJjWERLcG5tOGhzUWJNa013c3RqdVVmb3o5cl9IOGlFTW80VDNkd1VGcXVB",
+        "source": "Siècle Digital",
+        "date": "2026-12-16T15:12:31+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:siecledigital.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 51,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
           "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
