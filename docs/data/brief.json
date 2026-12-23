@@ -1,41 +1,68 @@
 {
-  "updated_at": "2026-12-22T15:01:14.803582+00:00",
+  "updated_at": "2026-12-23T14:55:00.987858+00:00",
   "sections": {
     "France": [
       {
-        "title": "McDonald’s fait appel à Paul de Saint Sernin pour l’arrivée de Fuze Tea - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NV1ItbEJob0VhaVhGWjlyZERuU1NYelV6c01MVDl0amQydWFfaEhwSVJkbW8yNGhFNDVaMGxUbW5rQjRRM1BDQzBSend1UVhtdDNSYlRpRGZTRHJXMDRXb3YyR3JhYmF2SEhZQTBsSmM",
-        "source": "La Réclame",
-        "date": "2026-12-21T13:03:18+00:00",
-        "section": "France",
+        "title": "McDonald's ouvre un tout nouveau restaurant en Lorraine : voici où - Actu.fr",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWc3T0xUNnZteE9IY0RiMXJzanJqdU1memlqSnotajNKSF9FU3JMdFBIMnZCX3JNRGp2bms4Z3E4YUlYT2xBSVNZQ1VBX3VBVGQ1NGppZjhDMWdSVTVDcEMxYURXS2YzY19yenhTdXNBTHJDaUNNZ1JZMF9JNXJLQjNPY1JpdnduV3ppWlNzV2NpdzNzeV9jZGdIOTNWSVc3LWYzOQ",
+        "source": "Actu.fr",
+        "date": "2026-12-23T06:02:02+00:00",
+        "section": "Local",
         "sections": [
-          "France"
+          "France",
+          "Local"
         ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 53,
+          "score": 64,
           "tags": [
-            "impact"
+            "impact",
+            "newsletter"
           ],
-          "source_tier": 2,
+          "source_tier": 1,
           "reason": "Actualité McDo directement exploitable pour la veille",
           "angle": "À creuser : quel impact sur l'image de McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       },
       {
-        "title": "« Les gens se prennent en photo avec » : ce restaurant McDonald’s attire les touristes du monde entier grâce à son logo unique - Ouest-France",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNGdya0laSzdGUF9lN1Q5RXNHS2xLNE9RN2JLWGRwZWRNYkpsMGpEY0JOSWV0QW8yY0hJV2xpeUlGZlJzcC01cVlPTWNHTFRzaGpXc3l5dkVTdUkxV1UtQWtvVHo4Vlpoa3hPdmNnd2V6NXZCcl9oVzRodGcwUVZiN21XVDVrNUp6czFwQXAwNlZCQklLcW92LUVDWmtHUHphMHMza1BMUm0tNkoxbGtTeDRzZDlLUmtnZVE1QjhhWERQanhxalNZOGxISEY5bkpVVXE0c3BYRTdaTzJFUTZWUTlXcEh3WVdfbG90OHdndEkxdlpEU1JxbkxEdEJ0ZHFlNF9fRHNBM2kwR2piX0MzZ3ZZVENyNnZGNWFWYk5wY1licEROcGtvNERQYi10WlJhU2lEVERiLVhOQ3RTNVE",
-        "source": "Ouest-France",
-        "date": "2026-12-21T12:26:51+00:00",
+        "title": "Un retraité se masturbe devant une jeune fille dans un McDonald's de Seine-Maritime - Actu.fr",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORFhQM3ppUGh6ZDVEUG82R3JZRHFuNmViRjdTNWFmY0NBb2JZSWtvWloxelVzbmlDZHo4VUlSQU1WU1dfRkJ6bWZNcGhtcVJ5T1pWVk8xblgzUzYxTFpCV1VISDdYSU85SzN2VHBsSHJDamZKQ1ZBSGQtc1RweWZJcS1neEFhMVFrU1NPZXFWcHNHaWtxSG1pS1pvS0M0UUdaWXNleDlaNWxuUm5LcUp2U1laRUtXZG53QXFvYVhyMk1LTXhpRGZ6VExiUUpaRloycUUzRHc2azRSTGVH",
+        "source": "Actu.fr",
+        "date": "2026-12-22T17:03:33+00:00",
         "section": "Local",
         "sections": [
           "France",
           "Local"
         ],
-        "query": "McDonald's recrutement restaurant ville France",
+        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 64,
+          "tags": [
+            "impact",
+            "newsletter"
+          ],
+          "source_tier": 1,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Au Lac-Saint-Jean, une franchisée de Québec ouvre son troisième McDonald's à Métabetchouan-Lac-à-la-Croix - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQREdRcUtXV1NCQ2hCUF9lMk1fSjlxc08zLVUyaDg0RnJQbzgwb2dHMm8xVTg1anhnWGdSOVhlMjNIc3Q2RGhkUnNSOEp2M0tfTUN4V3g1bnVuTXVNVExMVzZwVmQ3dmczRnZmdjctaS1wYS1LZkM0ZjM2bHhRTlZzakhfSzdRMloxMFE",
+        "source": "L’Express Franchise",
+        "date": "2026-12-22T09:52:19+00:00",
+        "section": "Local",
+        "sections": [
+          "France",
+          "Local"
+        ],
+        "query": "McDonald's franchisé restaurant région",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
@@ -52,16 +79,66 @@
     ],
     "Local": [
       {
-        "title": "« Les gens se prennent en photo avec » : ce restaurant McDonald’s attire les touristes du monde entier grâce à son logo unique - Ouest-France",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNGdya0laSzdGUF9lN1Q5RXNHS2xLNE9RN2JLWGRwZWRNYkpsMGpEY0JOSWV0QW8yY0hJV2xpeUlGZlJzcC01cVlPTWNHTFRzaGpXc3l5dkVTdUkxV1UtQWtvVHo4Vlpoa3hPdmNnd2V6NXZCcl9oVzRodGcwUVZiN21XVDVrNUp6czFwQXAwNlZCQklLcW92LUVDWmtHUHphMHMza1BMUm0tNkoxbGtTeDRzZDlLUmtnZVE1QjhhWERQanhxalNZOGxISEY5bkpVVXE0c3BYRTdaTzJFUTZWUTlXcEh3WVdfbG90OHdndEkxdlpEU1JxbkxEdEJ0ZHFlNF9fRHNBM2kwR2piX0MzZ3ZZVENyNnZGNWFWYk5wY1licEROcGtvNERQYi10WlJhU2lEVERiLVhOQ3RTNVE",
-        "source": "Ouest-France",
-        "date": "2026-12-21T12:26:51+00:00",
+        "title": "McDonald's ouvre un tout nouveau restaurant en Lorraine : voici où - Actu.fr",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWc3T0xUNnZteE9IY0RiMXJzanJqdU1memlqSnotajNKSF9FU3JMdFBIMnZCX3JNRGp2bms4Z3E4YUlYT2xBSVNZQ1VBX3VBVGQ1NGppZjhDMWdSVTVDcEMxYURXS2YzY19yenhTdXNBTHJDaUNNZ1JZMF9JNXJLQjNPY1JpdnduV3ppWlNzV2NpdzNzeV9jZGdIOTNWSVc3LWYzOQ",
+        "source": "Actu.fr",
+        "date": "2026-12-23T06:02:02+00:00",
         "section": "Local",
         "sections": [
           "France",
           "Local"
         ],
-        "query": "McDonald's recrutement restaurant ville France",
+        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 64,
+          "tags": [
+            "impact",
+            "newsletter"
+          ],
+          "source_tier": 1,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Un retraité se masturbe devant une jeune fille dans un McDonald's de Seine-Maritime - Actu.fr",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORFhQM3ppUGh6ZDVEUG82R3JZRHFuNmViRjdTNWFmY0NBb2JZSWtvWloxelVzbmlDZHo4VUlSQU1WU1dfRkJ6bWZNcGhtcVJ5T1pWVk8xblgzUzYxTFpCV1VISDdYSU85SzN2VHBsSHJDamZKQ1ZBSGQtc1RweWZJcS1neEFhMVFrU1NPZXFWcHNHaWtxSG1pS1pvS0M0UUdaWXNleDlaNWxuUm5LcUp2U1laRUtXZG53QXFvYVhyMk1LTXhpRGZ6VExiUUpaRloycUUzRHc2azRSTGVH",
+        "source": "Actu.fr",
+        "date": "2026-12-22T17:03:33+00:00",
+        "section": "Local",
+        "sections": [
+          "France",
+          "Local"
+        ],
+        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 64,
+          "tags": [
+            "impact",
+            "newsletter"
+          ],
+          "source_tier": 1,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Au Lac-Saint-Jean, une franchisée de Québec ouvre son troisième McDonald's à Métabetchouan-Lac-à-la-Croix - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQREdRcUtXV1NCQ2hCUF9lMk1fSjlxc08zLVUyaDg0RnJQbzgwb2dHMm8xVTg1anhnWGdSOVhlMjNIc3Q2RGhkUnNSOEp2M0tfTUN4V3g1bnVuTXVNVExMVzZwVmQ3dmczRnZmdjctaS1wYS1LZkM0ZjM2bHhRTlZzakhfSzdRMloxMFE",
+        "source": "L’Express Franchise",
+        "date": "2026-12-22T09:52:19+00:00",
+        "section": "Local",
+        "sections": [
+          "France",
+          "Local"
+        ],
+        "query": "McDonald's franchisé restaurant région",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
@@ -78,6 +155,29 @@
     ],
     "RH McDo": [],
     "Concurrence": [
+      {
+        "title": "Epicerie salée : Lesieur met les sauces iconiques de Quick sur toutes les tables - LSA conso",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOXVhVGhaMkF6TEU3M0otRExpRGpCSkYwcU5pem4tYmIwaEJCYXpuajZVYXYxSDVjcXpOY1VQQzRRZkJiVkpVY2ZBdHZ0dnBsY1d2ZnJ2UXppZk83ZnJCMnVSbE9tZW9KMkRJVVhRVG5udnhCdFNmRVVPS3Y3YkFMcWpjQl9ucTlDUUVxdFhEelg0NEpjMXFudmdWT3NVcUh3ZGk1NXdiVmFWZ045ODhPSDdERE92ZjRXSzF0eWRSWmJoVWJQTFpCbjdYX0lyQkZ6S2ZOcGJseE9UNG5mQ1dhc2lSd040YTQtZl9xSHlHQQ",
+        "source": "LSA conso",
+        "date": "2026-12-23T10:01:00+00:00",
+        "section": "Concurrence",
+        "sections": [
+          "Concurrence"
+        ],
+        "query": "site:lsa-conso.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 45,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Signal concurrentiel à comparer à McDo",
+          "angle": "À creuser : que fait différemment cette enseigne ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "Burger King ouvre un nouveau restaurant à Marseille : il est situé près de cet hôpital - Actu.fr",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWNwOC1TWGdldG80U2I5amIwS1h3czNlekhoelhfN2d1ZmxtcFZIOERYVHBwelR1LWxRdG5oNW5PQXdSRjlMZ0drQkdReXZrODBJQjlOaGVvb01qQ3JrRzFMRmh4V2FFTFRvVU1FcktrV0s1cnFrajBtV3RnQlRqSWNOWUZZVHVsVzQtZktoY0RSZTE4c3BhRDVTZEZkV2NRODd5VTVVMXJuV3ViVmV5NGIxRWt1bWtnMl8yeHV1bkR1ZXctOE5QMjVqRG0wbjdESHlIQlRDQ2NFdGxuZ3ZSV01kZlBNbGNqVlZzdDNR",
@@ -100,63 +200,14 @@
           "angle": "À creuser : que fait différemment cette enseigne ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
-      {
-        "title": "KFC invente un jeu télévisé autour du poulet (par Focalys) - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xT0JJN1lTaEM3c1ZRa2p0eXk0MjRrbXNNR1BfNFZ5OWkxWFVEX01ObDZENDNiUmFlQld2cXpRYVJYVjRmajZLd05rX20tbW1MekRLQlBR",
-        "source": "La Réclame",
-        "date": "2026-12-21T13:03:23+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Concurrence",
-          "Campagnes créatives"
-        ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 62,
-          "tags": [
-            "campaign",
-            "impact",
-            "newsletter"
-          ],
-          "source_tier": 2,
-          "reason": "Signal concurrentiel à comparer à McDo",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Burger King ouvre un restaurant à l'ouest de Bordeaux : l'enseigne n'en avait pas dans cette commune - Actu.fr",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWlFjazBOUEo0U3dmY0ljVkxzZ2F0UVpDNG9QTzJiZXV3eXVRN0FKOTBvSGhWZFpadU5SbUEzZkp0MkcyZHJWdThPRHlkZ3dtb1BaZ2tjSUs1VWs3ZHNqYjRnS0JIVzBzUmxzanl1amhENjQxVWtqMWk5WDQ2Wk5vZkhRbzA1dWYydE9mLVJVdDRKbzhVc3l5Q2dqcEpEejl1RDBFemJ4QW5ua2dDdXNRZkZ1aU1YSXk4MmtHdWJqcUpZbGJFejZOeTYtSGRLSGhtc3N5dk1TdmFwY2ppa3hseU90TnBoM1l6WEEyaU1mM09zOUxjbGNV",
-        "source": "Actu.fr",
-        "date": "2026-12-21T12:27:21+00:00",
-        "section": "Concurrence",
-        "sections": [
-          "Concurrence"
-        ],
-        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 48,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Signal concurrentiel à comparer à McDo",
-          "angle": "À creuser : que fait différemment cette enseigne ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
       }
     ],
     "Inspiration RH": [
       {
-        "title": "Environnement de travail toxique : 1er motif de départ des Français - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyRmJneVdTMlBuUEFFWWFvNEE3M3ZzeFUyYUpiX24yNjEzdXExWjdPZWlsS0w5Ny03UEFIVi1qUXBnc1hTVGhhelNSZVJOcEpidzlTXzNFdnlKeXRpMF9oUDc1QXZYc0tZMVZjYlBYaFZPZHQxaXdqTQ",
+        "title": "Revalorisation retraite fonctionnaire 2027 : taux, date d’application, pensions concernées… Tout savoir ! - Culture RH",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0pjUXd1NV9TUk1CMkp2LUE1d2RFZVNvZkRSV0Q2TTdhbmdUYnM3VEZ4SW5kbFF5TEpOTklDVy1WVDc1c1BqMUgxSG5nVGkxLWYwQVJMcE5VUWE3eTV6ZXgzUnNyb0dYcl95WlMtQm15MjEzdVFnUGlFOEtrMTlLMGgyWkk5S0xXZ280b0h3",
         "source": "Culture RH",
-        "date": "2026-12-22T10:10:26+00:00",
+        "date": "2026-12-23T10:34:25+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
@@ -174,54 +225,33 @@
         }
       },
       {
-        "title": "Emploi Jura - L'Hôtellerie Restauration",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzNTTXk4S3p5SmVENnBCTEkxMmdscDMwZWlFR2QyQWJkNTBLaUszYUo5VVp4M2lEZE00OXQ2dXRzZ1Bfb2ozY3dOck5PVXVza1hMRG95Zko2ZDRHcXBTSzBCNnFpVkZOeTc4VVdlV2V0aFo3OTBpRU1LdWhsOUgyTg",
-        "source": "L'Hôtellerie Restauration",
-        "date": "2026-12-22T07:21:14+00:00",
+        "title": "REPLAY WEBINAR | Embauches, départs, avenants : maîtriser le risque juridique sans être juriste",
+        "url": "https://www.parlonsrh.com/replay-webinar-embauches-departs-avenants-maitriser-le-risque-juridique-sans-etre-juriste/",
+        "source": "Parlons RH",
+        "date": "2026-12-23T09:42:41+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
+        "query": "Flux Parlons RH",
+        "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 48,
+          "score": 47,
           "tags": [
             "impact"
           ],
           "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       },
       {
-        "title": "Influence RH et négociation sociale : ce que les DRH peuvent vraiment changer",
-        "url": "https://myrhline.com/type-article/influence-rh-negociation-sociale/",
-        "source": "myRHline",
-        "date": "2026-12-22T06:45:58+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux myRHline",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 37,
-          "tags": [],
-          "source_tier": 2,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Recrutement, IA, salaires : l’année 2026 en 12 chiffres",
-        "url": "https://www.helloworkplace.fr/recrutement-rh-ia-salaire-chiffres-2026/",
+        "title": "5 livres RH à lire pendant les fêtes (et à citer au dessert)",
+        "url": "https://www.helloworkplace.fr/5-livres-rh-fetes-fin-annee/",
         "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-22T06:17:44+00:00",
+        "date": "2026-12-23T06:34:58+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
@@ -230,29 +260,48 @@
         "channel": "RSS direct",
         "type": "article",
         "editorial": {
-          "score": 63,
-          "tags": [
-            "studies",
-            "impact",
-            "newsletter"
-          ],
+          "score": 40,
+          "tags": [],
           "source_tier": 1,
-          "reason": "Chiffres ou étude RH à vérifier avant publication",
-          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       },
       {
-        "title": "Bill Gates alerte sur les emplois que l’IA pourrait faire disparaître définitivement - Siècle Digital",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWxOdDN6eFVKNmtoNHJScDY2UVRLZVBmdHZFeXBNcWc4UURkYlZPd1hzR3llWHNxaFlsT0kyaXJXcVlqbzV4RG16S3otOGVhMkhkNW5hUWtoMFBBZm1yeVdabXVIZVdIRy13Y2ZDZ0NSM3MtMEdLS3ZfMnZmVHFUOUxNdzhPQ0loWjF5Rmd1Y21uMEVDNnRZdnE1NUpzV2RpaWF4amowdG1wR3JSdGdyVThQQjZ6Ym4wQTkyLQ",
-        "source": "Siècle Digital",
-        "date": "2026-12-21T14:31:09+00:00",
+        "title": "Les 10 articles les plus utiles aux recruteurs et aux RH en 2026",
+        "url": "https://www.helloworkplace.fr/articles-utiles-helloworkplace-2026/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-23T06:24:42+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "site:siecledigital.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
+        "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
+        "source": "Blog du Modérateur",
+        "date": "2026-12-23T06:00:52+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Blog du Modérateur",
+        "channel": "RSS direct",
         "type": "article",
         "editorial": {
           "score": 37,
@@ -264,10 +313,56 @@
         }
       },
       {
-        "title": "Présidentielle 2027 : les attentes RH pour le prochain quinquennat",
-        "url": "https://culture-rh.com/presidentielle-2027-attentes-rh-quinquennat/",
+        "title": "Emploi des seniors en 2027 : les 8 secteurs qui recruteront le plus",
+        "url": "https://culture-rh.com/emploi-seniors-2027/",
         "source": "Culture RH",
-        "date": "2026-12-21T13:00:00+00:00",
+        "date": "2026-12-23T05:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "IA et management : 8 usages concrets et prompts à tester",
+        "url": "https://culture-rh.com/ia-management-8-usages-prompts-managers/",
+        "source": "Culture RH",
+        "date": "2026-12-23T04:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Environnement de travail toxique : 1er motif de départ des Français",
+        "url": "https://culture-rh.com/environnement-travail-toxique-actifs-francais/",
+        "source": "Culture RH",
+        "date": "2026-12-22T10:00:00+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
@@ -283,53 +378,170 @@
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
-      {
-        "title": "Decathlon sort une carte cadeau en fonte de 5 kilos pour faire travailler vos biceps",
-        "url": "https://creapills.com/decathlon-carte-cadeau-fonte-5-kilos-20261221",
-        "source": "Creapills",
-        "date": "2026-12-21T11:06:20+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Jacques Paris cache la carrière de Gabby Williams dans un poster de Maxi Basket",
-        "url": "https://www.danstapub.com/maxi-basket-poster-gabby-williams/",
-        "source": "Dans Ta Pub",
-        "date": "2026-12-21T11:00:34+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Dans Ta Pub",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
       }
     ],
     "Campagnes créatives": [
+      {
+        "title": "Le Van Spotify - Spotify - We Are Social - agence Digitale - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HRmNpM1ZUYUZmQTNoUmlPaThtTTctdTQ5MWd6azZLcFlIaUZteVhENVkwZ0J5MFFYVTJlZGItaTZhYVZpWXJyU29wUXV4RGdxWFhxX3lmN3FqVHNqWHlsVUFSbUhqWEhSYWQweg",
+        "source": "La Réclame",
+        "date": "2026-12-23T14:48:50+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Spotify Day List - We Are Social - agence Digitale - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lcUdTYk5rb3NUOEV0ejF0dmxqSnFvbF9CcGlORmQ4MXljamtUX0toVTJNel9iQnhZb2JqWkRjY19pOTJNMkwwNkFOc05CZHNZTjl5QWdKZ0NMYy1mbDNRSk9oc1JkdW1yM1ZIREJ0OA",
+        "source": "La Réclame",
+        "date": "2026-12-23T14:48:42+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "influence TikTok campagne marque nouveau format",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Keke Palmer Chief La Roche-Posay Officer - La Roche-Posay - Monks - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVF9wNnJ1d3hwd1JQaml3Z19NZzlqa0hOR0xEMHp5TW5NRjJBd0toNmhQZHFwRkpGRjE3RmFIRjZzYW4wdXJ2RlVLRnZEaGMxYzVfSUd2ZDM1aFVhNEtsUXRJa2ZQRG84T2ZsNTVXcGxja2hPTVMtdjhFdDdVVFgyekd2UFF4N1RHcHc",
+        "source": "La Réclame",
+        "date": "2026-12-23T13:50:22+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Jamais trop tarte - Interfel - Monks - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtM0VlbTM5ZTB3T0ViVkkzNkpUMFJoaG16eEZ1aF8xcmYzU0Z6YVVKcVg5TE9nY3ZmbUdWSWVnT3I0U0dLSHh6Nm1jZFRvS05xUnpfeXFKMWxnNjBJb0VrMXhWTXZVMnczcDM0",
+        "source": "La Réclame",
+        "date": "2026-12-23T13:50:18+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Surveillant! - Disney+ - Monks - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vXzZiRnQyVzRRY1ZBSkw2UWtlbmc0SWxjbTMtdTc3dVdxVWNlSjlDTWVxRHoxTEwxVU4yenVQZGc5MTQ0dDgwVklJampkVVRYUU1pSlI2Q19pZzAzejhldA",
+        "source": "La Réclame",
+        "date": "2026-12-23T13:50:03+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "84 - DesCodeuses - Monks - agence Publicité / communication / 360 - La Réclame",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41RTJMWlBqNWhwRXlhWk81QzF6Z09tb01zcVJrRWFQQ1pqZEN2ZEFrNEE1dmg1N21BMzdJM1BLLU5IWHA2S0pzN0JScjJXVjRqUEpxMzZxYw",
+        "source": "La Réclame",
+        "date": "2026-12-23T11:49:56+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Secours populaire : une campagne de Noël qui invite à regarder dehors - J'ai un pote dans la com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVJWVVZSTS16Q3VOTk9YcDhURnBMZUFNUzNTd1ZhTW1QM2FwRlc0ZHVoM3NKbjdJTUo3YXdMTU56bEhMYkY4aUdUd282WGd3ajg1UENKb1lUZFB5QzFWT2NKRFNqQTJrUVJod0lWcFU5TEhZRHNwLXE5UmN4Z1RjeUNZOGQtckFybUxpR0JoVGo",
+        "source": "J'ai un pote dans la com",
+        "date": "2026-12-22T17:42:31+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "site:jai-un-pote-dans-la.com (campagne OR publicité OR marketing OR créativité)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "IKEA réinvente ses notices pour que parents et enfants montent leurs meubles ensemble",
         "url": "https://creapills.com/ikea-notice-montage-parents-enfants-20261222",
@@ -348,167 +560,6 @@
             "campaign"
           ],
           "source_tier": 1,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Ce mobile pour bébé détecte les signes précoces d’autisme et d’épilepsie",
-        "url": "https://creapills.com/eurofarma-baby-minder-ia-nourrisson-20261222",
-        "source": "Creapills",
-        "date": "2026-12-22T13:02:38+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 49,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 1,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Disney dévoile un court-métrage de Noël en prises de vues réelles avec un vrai Olaf",
-        "url": "https://creapills.com/disneyland-paris-robot-olaf-noel-20261222",
-        "source": "Creapills",
-        "date": "2026-12-22T10:45:28+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 49,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 1,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "OpenAI lance ChatGPT for Marketing, un plugin pour créer des campagnes fidèles à sa marque",
-        "url": "https://www.blogdumoderateur.com/openai-chatgpt-for-marketing/",
-        "source": "Blog du Modérateur",
-        "date": "2026-12-22T10:08:17+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Blog du Modérateur",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Noël 2026 : des desserts toujours plus créatifs et conviviaux, ces sept produits repérés par la rédaction - LSA conso",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUTROT2RvVV9Jbm8zRW54dW5MbHVHNHc4ZGQyd1ducUpUSE9KQWlxQm5ybHhLVjN3ZHFTUU1IMjIzVndYdE9HWmJWU2h6X1ZaeHJ0dkdzOTNmZlZvNldVRlN2N1hOakt4QmVaU3NqeEVJcU1xd0k3aHVsaV8zMjBOU1JnNkJyekJzMzV3WTlVeWtOQ3FQanRtVG5weFQyQXZoX1RQc1VvZVNtdC1PNzZyNmlmUmdhbDMxSTdSZ3hzZ3NvU2J0WjFVNFZQaUZRTURfa0JNbHl6bXR4MkpoWG0xa0xVTlBoOFhfalJUN1V3c1ZJN3Z0Q2xSOEp6SXRaNjgwT0lOeXE4aFlUdkhVX3J5Ng",
-        "source": "LSA conso",
-        "date": "2026-12-22T10:00:00+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lsa-conso.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Affichage des prix : 34 250 euros d’amende pour un E.Leclerc, 155 références sans étiquetage - LSA conso",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQM1Q1eEMtVFRTWTlJWXZETnc0d0R6UXQ5Z2dCRWhJc0pjdVdLTWRKeDAwU29nUV90bnNXUWVWeGxPWDU0bWQ1Q2EyWi1qVktwU3ZQcGkxNXJFVEhGNktZZUg1eS1Pa2t1Zkl3NDBqRExicXNMdElyLWxNWlFDSEZLUEJNbndkY2N3NHNjYTlYREpXWE9ra3VOb2N3SFNWZjZKZ3lzbEQ5LTlDV3Z2bmkwaGNuSUdiMER5Vm9uVl9NLXNNRUY0ckhrVE84Wm8ySkdTcTN4MGhxTGZfNDlmOXRlRjFNaG94d2hISnFvaEI0VFFRY1NPdUhNX0FSQVBqNVo1",
-        "source": "LSA conso",
-        "date": "2026-12-22T08:38:56+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lsa-conso.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Convergence média : comment Orange Advertising fait alliance - E-marketing.fr",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHUwSVZzTVE0Z1U0RW96RE9NaW5kVkFCODd4LVZUR3VBc3h4Z0UyYl9QOGtrcmRkeGZqekF1UXJlMmt0QTRzTGZVVkE4WmRsR1M2SjZBa2phTnNsMkJfWlh5MjRvcjBUTGFjUHpPQWtvQnJ6OUVJZUdNTHRSeXVBUGNPUFhEQ1llRDM2TEFPbzRCOVdfMUd4LUxOZE0",
-        "source": "E-marketing.fr",
-        "date": "2026-12-22T08:30:46+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:e-marketing.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 43,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 3,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Bonial lance « Bonial for Brands », son offre retail media pour les marques en France - J'ai un pote dans la com",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RFNSekphd3FpZ2tCT2VaY3FZTEo4R1JqMUUwcVdaQUhNNEl5djNXLV9ycS1jeUx5RnR5WFg4dlpXcXlZZC1NaWU5bzlmd3g5Uy1adXJFb2dnNW84TmN4Qm5tYzNqcnJVVzF5RFBVNjU",
-        "source": "J'ai un pote dans la com",
-        "date": "2026-12-22T07:03:48+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:jai-un-pote-dans-la.com (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
           "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
