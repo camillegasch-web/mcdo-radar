@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-24T14:52:19.343560+00:00",
+ "updated_at": "2026-12-25T14:48:48.349437+00:00",
  "items": [
+  {
+   "title": "Les goodies des candidats à la présidentielle made in France ??",
+   "url": "https://www.youtube.com/shorts/ErvErfiagOQ",
+   "date": "2026-12-25T13:15:54+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Victoire du RN en 2027 : pourquoi Tavoillot redoute des blocages",
+   "url": "https://www.youtube.com/shorts/LeQ0x2g0Ggs",
+   "date": "2026-12-24T21:00:08+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
   {
    "title": "Elections présidentielles françaises en 2027 : comment s'organiser ? • FRANCE 24",
    "url": "https://www.youtube.com/watch?v=2oQskzDMZWw",
@@ -1542,7 +1562,7 @@
   },
   {
    "source": "Code source",
-   "error": "no element found: line 5686, column 50"
+   "error": "unclosed CDATA section: line 5694, column 431"
   },
   {
    "source": "Actus du jour",
@@ -1554,7 +1574,7 @@
   },
   {
    "source": "La Story",
-   "error": "unclosed CDATA section: line 7940, column 277"
+   "error": "unclosed token: line 7942, column 3"
   },
   {
    "source": "LCP",
