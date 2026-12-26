@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-25T14:48:37.419658+00:00",
+  "updated_at": "2026-12-26T14:13:02.075285+00:00",
   "sections": {
-    "France": [],
+    "France": [
+      {
+        "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français - Le Figaro",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONDBfeVVCVUIxSGxBMjlwcGRsZzNiYy1oQlBwWXUzV19hUVp3a2M2R013Y2lhLVI1TDFxb3B2WGRsSkdFdzJ3dEUzUlhlS0ZESE9IcF8yZko1QXRObmNjZ1BubS1SMEFSSHE3SUFWbmRJR3doMzJpeXZEbmViR0JmaWloazk4R1JLZmctNV8wa2JqWk45Wk4xMlJvZlo4VHZsOVZFSFItUjZaVjkxclJUcWh1OUgyNHZQelZCQUc0Q3YzM18wZkVNYzZQdHZEdjVhZnRKeWV2TzFLaTlLaGszRDVNdGViWlBWNFVxLTdCM00tekNBNHpEWi10cndsbXRJWTlmTDliUGkxMDhmZWV6M25yZWIyaFdmWXdlTFZLMS15dHM",
+        "source": "Le Figaro",
+        "date": "2026-12-26T11:00:00+00:00",
+        "section": "France",
+        "sections": [
+          "France"
+        ],
+        "query": "McDonald's France actualité",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 50,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 3,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      }
+    ],
     "Local": [],
     "RH McDo": [],
     "Concurrence": [],
@@ -28,135 +52,24 @@
         }
       },
       {
-        "title": "Tendances QVCT 2027 : les 10 enjeux à venir",
-        "url": "https://culture-rh.com/tendances-qvct-2027/",
-        "source": "Culture RH",
-        "date": "2026-12-24T08:00:00+00:00",
+        "title": "Offres d'emploi Chargé de recrutement & Marque Employeur - Stage 6 mois - Apec",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaGMyUTUyUnNmMERocDc3QXZPS0xVWFM2SjRKeS1JMEI1MzRobWdKMHplY2JmTDNaSEstRlRhbHIzVUtBMEZRYWdGQWJQdjE0SjVqR3R3RWE1ZzBuTUhpajBEX3FPQVZZUHNWUWtKUXRQV0ZPNDJtVXExNDBMbF8wc1hUMTc2dmRVLURlZEhCeXVhcGN5N2F2Qm5TQUdrVHB5VUFQSjB1VlhrM2FENlU5QUN5U0JRbnFHMXhfQjRORUZuRURCNzBqeldweUtHR2RwYjlNUk9CSzJkdHdtSm5JSlFyR01SVmVUUHV0Ng",
+        "source": "Apec",
+        "date": "2026-12-25T03:39:03+00:00",
         "section": "Inspiration RH",
         "sections": [
           "Inspiration RH"
         ],
-        "query": "Flux Culture RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 63,
-          "tags": [
-            "studies",
-            "impact",
-            "newsletter"
-          ],
-          "source_tier": 1,
-          "reason": "Chiffres ou étude RH à vérifier avant publication",
-          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "« J’ai failli passer à côté d’elle » : ils racontent leur plus belle histoire de recrutement",
-        "url": "https://www.helloworkplace.fr/recit-histoire-de-recrutement/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-24T06:34:14+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Le cimetière tech 2026 : 10 services qui nous ont quittés cette année",
-        "url": "https://www.blogdumoderateur.com/cimetiere-tech-2026/",
-        "source": "Blog du Modérateur",
-        "date": "2026-12-24T06:00:51+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Blog du Modérateur",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 37,
-          "tags": [],
-          "source_tier": 2,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Usage de l’IA par les candidats : comment les recruteurs s’adaptent",
-        "url": "https://www.helloworkplace.fr/usage-ia-candidats-recruteurs-adaptation/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-24T06:00:35+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Team building en entreprise : 5 idées qui cassent les codes - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hVjlfd0ViNWE1VEl0N1psb2g3VFd3dWJleTZuaTE3TWlleDNKWkQ3MGV4ZG8xTDBzVzd4RkhONFhoWGY1LW5HNkM4LXpvZEJGWER6cXVCTHRFMGpURmVBMzczVjY2bDB5WmxSZGZHcnVEdjI5Q0E",
-        "source": "Culture RH",
-        "date": "2026-12-24T05:01:43+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
+        "query": "site:apec.fr (recrutement OR marque employeur OR RH OR carrière)",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 40,
-          "tags": [],
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
           "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Premier emploi des jeunes : un parcours du combattant ?",
-        "url": "https://culture-rh.com/premier-emploi-jeunes/",
-        "source": "Culture RH",
-        "date": "2026-12-24T05:00:00+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Culture RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
@@ -181,29 +94,6 @@
             "campaign"
           ],
           "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Ce panneau publicitaire prend l’eau pour dénoncer l’inégalité face aux inondations",
-        "url": "https://creapills.com/panneau-publicitaire-inondation-pluie-nino-20261224",
-        "source": "Creapills",
-        "date": "2026-12-24T08:10:44+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 49,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 1,
           "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."

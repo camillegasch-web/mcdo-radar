@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T14:48:37.419658+00:00",
-  "sources_ok": 115,
+  "updated_at": "2026-12-26T14:13:02.075285+00:00",
+  "sources_ok": 114,
   "sources_total": 116,
   "source_names": [
     "- Le Mans.maville.com",
@@ -128,10 +128,8 @@
     "RH Matin",
     "RMC",
     "Radio France",
-    "Ramsay Santé",
     "Reporterre, le média de l'écologie",
     "Réussir",
-    "Shopify",
     "Siècle Digital",
     "Snacking.fr",
     "SportsMarketing.fr",
@@ -177,16 +175,43 @@
     "www.republikgroup.com",
     "Éditions Tissot"
   ],
-  "source_count": 173,
+  "source_count": 171,
   "source_priority_policy": "Sélection éditoriale indicative : score déterminé par titre, source, rubrique et date. Aucun contenu intégral analysé.",
-  "new_count": 9,
+  "new_count": 10,
   "source_errors": [
+    {
+      "source": "Marketing Dive",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "source": "La Réclame",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
   "articles": [
+    {
+      "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONDBfeVVCVUIxSGxBMjlwcGRsZzNiYy1oQlBwWXUzV19hUVp3a2M2R013Y2lhLVI1TDFxb3B2WGRsSkdFdzJ3dEUzUlhlS0ZESE9IcF8yZko1QXRObmNjZ1BubS1SMEFSSHE3SUFWbmRJR3doMzJpeXZEbmViR0JmaWloazk4R1JLZmctNV8wa2JqWk45Wk4xMlJvZlo4VHZsOVZFSFItUjZaVjkxclJUcWh1OUgyNHZQelZCQUc0Q3YzM18wZkVNYzZQdHZEdjVhZnRKeWV2TzFLaTlLaGszRDVNdGViWlBWNFVxLTdCM00tekNBNHpEWi10cndsbXRJWTlmTDliUGkxMDhmZWV6M25yZWIyaFdmWXdlTFZLMS15dHM",
+      "source": "Le Figaro",
+      "date": "2026-12-26T11:00:00+00:00",
+      "section": "France",
+      "sections": [
+        "France"
+      ],
+      "query": "McDonald's France actualité",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 50,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 3,
+        "reason": "Actualité McDo directement exploitable pour la veille",
+        "angle": "À creuser : quel impact sur l'image de McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
     {
       "title": "L’instant IA T1 2027 : encadrer l’IA dans ses pratiques RH - Culture RH",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTV1VLRHF1VUQ3Z3BnNzBFS2Rxd1BhaXREeWtMVGp6eVZ4RTExRE1Vb29OOTJhbDZiRnFaWU1BaUlrcGdfZWhKY2FrU3E4TVoyd2N2R2pDTXlvUjFFZ0RURkxB",
@@ -228,6 +253,54 @@
         "source_tier": 2,
         "reason": "Idée de campagne ou dispositif créatif à explorer",
         "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Offres d'emploi Chargé de recrutement & Marque Employeur - Stage 6 mois - Apec",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaGMyUTUyUnNmMERocDc3QXZPS0xVWFM2SjRKeS1JMEI1MzRobWdKMHplY2JmTDNaSEstRlRhbHIzVUtBMEZRYWdGQWJQdjE0SjVqR3R3RWE1ZzBuTUhpajBEX3FPQVZZUHNWUWtKUXRQV0ZPNDJtVXExNDBMbF8wc1hUMTc2dmRVLURlZEhCeXVhcGN5N2F2Qm5TQUdrVHB5VUFQSjB1VlhrM2FENlU5QUN5U0JRbnFHMXhfQjRORUZuRURCNzBqeldweUtHR2RwYjlNUk9CSzJkdHdtSm5JSlFyR01SVmVUUHV0Ng",
+      "source": "Apec",
+      "date": "2026-12-25T03:39:03+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:apec.fr (recrutement OR marque employeur OR RH OR carrière)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 47,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 1,
+        "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "« La mécanique en grand » : Air France recrute 1 200 mécaniciens et techniciens en CDI Alors que s’ouvrait la Semaine de l’Industrie, Air France a annoncé le lancement d’une vaste campagne de recrutement intitulée « La mécanique en grand »; la première - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMENRaUpfYXpSRnF2MDNfb1ItYTQ5cmI4OV9WdXVwT1BGYUdibTNUdHFJQmdJUVhrdDFleEoybHd5ay11M01zN1FFNFhRaGhqYUFSekpjN1JGbUZONV9rVmhONmRpanYwelVybXpsNDM4Nk1XMjFyVlQtY2J3UC1odmdvbVVTLWp6VmdzNXd3Nm5Gd1FiYWFtQ0QyRWxFUjNnYjZ4QWlHUGRDNnVNa2lSVTlhV1J6bm5sbHBTeVBMNERqUGNE",
+      "source": "LinkedIn",
+      "date": "2026-12-24T09:37:52+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH",
+        "Campagnes créatives"
+      ],
+      "query": "site:linkedin.com/posts marque employeur campagne recrutement",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 58,
+        "tags": [
+          "campaign",
+          "impact"
+        ],
+        "source_tier": 3,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }
     },
@@ -748,6 +821,29 @@
         ],
         "source_tier": 1,
         "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Emploi Manche : offres d'emploi dans l'hôtellerie et la restauration - L'Hôtellerie Restauration",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01TzlTSWxLWWVMRTNMb29hZDZ4LWJDRnFDaHo0Ymhtc3VyVDhUa2VuTVVENVdZVUQ3RTFoeDQzNVRpUUkwYkxXUGtxbTFkd3QyWWktSjVhbVA1VUtISXpFTzFmVHFhaURVZzFBcmcySTg2cHhNUXdDQw",
+      "source": "L'Hôtellerie Restauration",
+      "date": "2026-12-22T21:16:27+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 48,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 1,
+        "reason": "Actualité sectorielle ou RH à qualifier",
         "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }
@@ -1929,7 +2025,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 46,
+        "score": 42,
         "tags": [
           "campaign"
         ],
@@ -1952,7 +2048,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 34,
+        "score": 30,
         "tags": [],
         "source_tier": 3,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -1973,7 +2069,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 40,
+        "score": 36,
         "tags": [],
         "source_tier": 1,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -1994,7 +2090,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "impact"
         ],
@@ -2017,7 +2113,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 48,
+        "score": 44,
         "tags": [
           "impact"
         ],
@@ -2040,7 +2136,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 46,
+        "score": 42,
         "tags": [
           "campaign"
         ],
@@ -2063,7 +2159,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "impact"
         ],
@@ -2086,7 +2182,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 46,
+        "score": 42,
         "tags": [
           "campaign"
         ],
@@ -2109,7 +2205,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 49,
+        "score": 45,
         "tags": [
           "campaign"
         ],
@@ -2132,7 +2228,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 49,
+        "score": 45,
         "tags": [
           "campaign"
         ],
@@ -2155,7 +2251,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 55,
+        "score": 51,
         "tags": [
           "impact"
         ],
@@ -8109,6 +8205,27 @@
       }
     },
     {
+      "title": "Note de service 2027 : exemple, modèle à télécharger et rédaction - Culture RH",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80TVB4amJqVk9aa1R2NXRUNmlOU3MxSnh0VnVJVTVVUmcySEhPYVdhaFJSbW9ubFF3M3YxYTU4U2hDNHdMb1Y0YXU5aTc1dGZSM2ZZNVdaR1BGZUxTVjBqWGI3NWFNdzEycFNtMk0xdTBKNy1CXzBseTZkRQ",
+      "source": "Culture RH",
+      "date": "2026-12-08T08:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 36,
+        "tags": [],
+        "source_tier": 1,
+        "reason": "Actualité sectorielle ou RH à qualifier",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "On parle beaucoup de l’expérience candidat. Mais qu’en est-il de l’expérience recruteur ? Depuis quelques années, on accorde de plus en plus d’importance à l’expérience candidat, et c’est tant mieux. Être transparent sur le poste, tenir les candidats informés - LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeVJNN3N3OXB6S1BTczlWX0xlMkdyTUFJSW1Dam9FMzlnM1VfQmxLUFhhVVRDek5EajJha3ZNSU1rZHRsQXF5bG1OSURWVUxpSXQ0YV9vLUJXVkxfcmp3MldqcDZsLVlrc1JJT183TlM4VlB2Uy00bFhvUFVLaE51bkdINjZiZzkzSUdlTUIxTUc2U05PZnBIdDJpc2o2NVc0WVh1MlpvekQwQUxFUTR6c2trU2lfZklDTWFsRTI4YUhTbFAtMDNSMzhYWWlQQQ",
       "source": "LinkedIn",
@@ -8802,6 +8919,29 @@
       }
     },
     {
+      "title": "Emploi Massieux : offres d'emploi dans l'hôtellerie et la restauration - L'Hôtellerie Restauration",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uZ1BqRjVISjJzenRqelpCMWJENjB0ZFM4R2hSZmM3aXV0M2RscHZWZTVuOXRvSElIOC1FcTFON3JRUXR6clB6Y25WcHF1THB0Tk9SV1p0X1gxM0ItLWJ5eFEzLWxZM2dVcGc",
+      "source": "L'Hôtellerie Restauration",
+      "date": "2026-12-07T08:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 44,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 1,
+        "reason": "Actualité sectorielle ou RH à qualifier",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "Une annonce très consultée peut être une annonce qui recrute mal. L’Apec - Association Pour l'Emploi des Cadres, dans son étude sur les pratiques de recrutement de 2026, souligne que le décalage entre les profils recherchés et les candidatures reçues con - LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXFPanVBT0duNEhmYjZONkxXSWlrQnM0UWlyVXExUHh1TjNfa09EMU13cGYzZkRuOGVkSkYzbnl6OFFoZkpVZDBJQjdmdFR6bVdiczhGanFvZEozWVpYOVVvNmpDYmp2YW4zem8tc2NyLU9VLU1fTENoeEFaOFJtREkzQTRJOUxZbXVnUjhrRHRQLWNYT2hHbERIdkNFSXE5dXNRazlQNm1jdURMQnU0eTZMdmEtMDMxZWc",
       "source": "LinkedIn",
@@ -9086,7 +9226,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 37,
+        "score": 33,
         "tags": [
           "impact"
         ],
@@ -9109,7 +9249,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 36,
+        "score": 32,
         "tags": [],
         "source_tier": 1,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -9130,7 +9270,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 30,
+        "score": 26,
         "tags": [],
         "source_tier": 3,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -9151,7 +9291,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 45,
+        "score": 41,
         "tags": [
           "campaign"
         ],
@@ -9174,7 +9314,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 33,
+        "score": 29,
         "tags": [],
         "source_tier": 2,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -9195,7 +9335,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 42,
+        "score": 38,
         "tags": [
           "campaign"
         ],
@@ -9218,7 +9358,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 45,
+        "score": 41,
         "tags": [
           "campaign"
         ],
@@ -9241,7 +9381,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 42,
+        "score": 38,
         "tags": [
           "campaign"
         ],
@@ -23327,7 +23467,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -23351,7 +23491,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 49,
+        "score": 45,
         "tags": [
           "campaign"
         ],
@@ -23374,7 +23514,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 39,
+        "score": 35,
         "tags": [
           "impact"
         ],
@@ -23397,7 +23537,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -23420,7 +23560,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -23443,7 +23583,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -23466,7 +23606,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -23489,7 +23629,7 @@
       "channel": "RSS direct",
       "type": "article",
       "editorial": {
-        "score": 36,
+        "score": 32,
         "tags": [
           "impact"
         ],
@@ -23512,7 +23652,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -23535,7 +23675,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 26,
+        "score": 22,
         "tags": [],
         "source_tier": 3,
         "reason": "Actualité sectorielle ou RH à qualifier",
@@ -23556,7 +23696,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 41,
+        "score": 37,
         "tags": [
           "campaign"
         ],
@@ -23579,7 +23719,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 40,
+        "score": 36,
         "tags": [
           "impact"
         ],
@@ -23602,7 +23742,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 38,
+        "score": 34,
         "tags": [
           "campaign"
         ],
@@ -23625,7 +23765,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 33,
+        "score": 29,
         "tags": [
           "impact"
         ],
@@ -23648,7 +23788,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 48,
+        "score": 44,
         "tags": [
           "impact"
         ],
@@ -23671,7 +23811,7 @@
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
-        "score": 37,
+        "score": 33,
         "tags": [
           "impact"
         ],
@@ -24996,6 +25136,29 @@
           "impact"
         ],
         "source_tier": 1,
+        "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "Nouvelles couleurs, même conviction ! 🙏🏼 Début Octobre, j’ai rejoint La Recrue en tant que HRBP ! Pourquoi ce choix ? Pendant sept ans, j’ai eu la chance de construire l’expérience candidat et collaborateur d’un groupe de 35 filiales, avec une équipe RH so - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTjFQcGJnUk9CTkNXR3EzZDhQQ3RudTVrb08tWGhRaXFhejBLdjg5dXpsMFc5dDU3Um1QTEZDVjY5cGxxZGs3M2MtbVlPSnp3UC1kR2VRcXF6MGJYV1R3SXc1UkRXcHBDd0NDOVFYSmdTaks5dDl1ZDUySzFTVGI0QTV2QkhGOTFjQmROQkkwUlVvd3JlaFpYWEZQM1dCeFlicmtZNkNTMDhXSGR3dkMxT3FHdHhiQTkwakE",
+      "source": "LinkedIn",
+      "date": "2026-11-08T08:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:linkedin.com/posts communication RH expérience candidat",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 29,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 3,
         "reason": "Pratique RH ou marque employeur potentiellement transposable",
         "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
@@ -45350,6 +45513,29 @@
       }
     },
     {
+      "title": "Le premier panneau publicitaire dont le message se révèle… en croquant des pommes - Creapills",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVmZfdE1VcTVrd3FxNHItWUlfS2txWWRIbkRUNko5MHdrOTQzMXQ3OGFrNUdhdk52Mmc0OHo2cW9vX3h6bkFsN0R2Nkt1TG1PN0tiazB0R0dXb1dYcm1KSnA5aHZWOFFW",
+      "source": "Creapills",
+      "date": "2026-10-02T07:00:00+00:00",
+      "section": "Campagnes créatives",
+      "sections": [
+        "Campagnes créatives"
+      ],
+      "query": "site:creapills.com (campagne OR publicité OR marketing OR créativité)",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 37,
+        "tags": [
+          "campaign"
+        ],
+        "source_tier": 1,
+        "reason": "Idée de campagne ou dispositif créatif à explorer",
+        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "Libérer du temps de travail : la nouvelle exigence des salariés - Culture RH",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IemY5NjRwdHJtY0tZLU9nUVNMSUVtem9IWUZrYnFFYmxoaUVCSmNxZjJ6TEkxWVVNNnVOZHI1aExubXhnRWhNR1JNWkxGVmE1YUdOUXFkQlo",
       "source": "Culture RH",
@@ -47418,6 +47604,29 @@
         "Inspiration RH"
       ],
       "query": "site:linkedin.com/posts communication RH expérience candidat",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 29,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 3,
+        "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
+      "title": "1 000 candidatures sur une offre. Bonne nouvelle ? Pas forcément. 🤨 Demain à Human DAY, nous posons la question qui dérange à Leroy Merlin et Mistertemp'​ - leader de l'intérim digital' : faut-il encore chercher à maximiser le volume ? Une heure de table - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnF6NWQyNjVPTjBqSjVHYV80d1V0VjNvQjQzVUg5N1BRRERzVm11SERJUENRVjRJMWk1dVFkcEFaLVdJanY0dEpVUXNpbWVKRTlCYVU4WnkxVGpCM2FSZmwxYVN3TUlCMkk1bGlTcXE2SXlPX2JFNGNHdFJBMERWUUN4ci1KVFd5TVpvVGtLMWdlZVJoZFQ5SE1ja1BIZ0t4RVE",
+      "source": "LinkedIn",
+      "date": "2026-09-23T07:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "site:linkedin.com/posts marque employeur campagne recrutement",
       "channel": "Google Actualités",
       "type": "article",
       "editorial": {
@@ -51995,6 +52204,29 @@
       }
     },
     {
+      "title": "Transparence des salaires 2026 : peut-on demander le salaire de ses collègues et contester un écart - Hassan KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3NYNjNUdHZDYXdqTFNhX0wtTnlfNDJGU2hLaE5SM3pHUDFOeEgyMk1TVVhwS2VLbGVpNEZnQ1NEOWo5MTU1TkNRc0Zpa3dZWUZMbEQwcTN1TF9Vb0s3RUlYYThQTHNHcTEtZFZaRk9XMnlrUEltcTczRXJ6bUdZV3lDOUk4M2dMOHVybDdhVU4yZVNFZDdJbUdB",
+      "source": "Hassan KOHEN",
+      "date": "2026-07-23T07:00:00+00:00",
+      "section": "Inspiration RH",
+      "sections": [
+        "Inspiration RH"
+      ],
+      "query": "transparence salaire formation évolution carrière employeur",
+      "channel": "Google Actualités",
+      "type": "article",
+      "editorial": {
+        "score": 29,
+        "tags": [
+          "impact"
+        ],
+        "source_tier": 3,
+        "reason": "Pratique RH ou marque employeur potentiellement transposable",
+        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+      }
+    },
+    {
       "title": "Le futur Burger King de Marennes recrute - le-littoral.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV19xV1FYbi1MNGRXRDg0UnRwd2t2dXBVWDAyZ3dqYnBpaTJNV2w4bEd2SDRHSFNXUWxPZWlFbU1oaURIOHA4Z3RXQlpzNHVaX01DTDhIT1dYbk9EMXNCajIySnYtcWtLNDhxMWFHeVdrYlB5cHhnM3BHVk4zWVl4eERJaVVkaW9mSDRnbA?oc=5",
       "source": "le-littoral.com",
@@ -52354,239 +52586,6 @@
         "tags": [],
         "source_tier": 3,
         "reason": "Actualité sectorielle ou RH à qualifier",
-        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Citroën transforme l’Ami en antisèche géante pour le brevet 2026 - J'ai un pote dans la com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40WnRnS2VENGZpLTBvUjFEWXk4aGNQeG9mODg2YzNmckczOEphbF9YRkpVbndETmxucEpIa3NUUDBZZndtMkdUOXMzY0dWd01kVGx0N0kzTlNUQ3RheEk2OGo2MEk2QkdNT0o4aUFnd25KUkw0ckdBYV9FdE9zUQ",
-      "source": "J'ai un pote dans la com",
-      "date": "2026-07-20T07:00:00+00:00",
-      "section": "Campagnes créatives",
-      "sections": [
-        "Campagnes créatives"
-      ],
-      "query": "publicité activation création TikTok France 2026",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 34,
-        "tags": [
-          "campaign"
-        ],
-        "source_tier": 2,
-        "reason": "Idée de campagne ou dispositif créatif à explorer",
-        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Marque employeur : les chiffres clés à connaître (étude WTTJ x Ipsos) - Welcome to the Jungle : Solution",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQktXZWVaTE5ORTRhYjhyT1pYLS1UZnd6akpRd1NUM2oxNzlmdndhaEF0X0NjdlhTbTc3OXc3RU9qZVRwLWlwdEtRWnJCSm5MRzhpdXpCM0RLMC1oRHprRXZqN19xQjM5aXJmVmhQZy02ZF9rakVsak1vU05KZGoyeldzOUhfZXZFRWc",
-      "source": "Welcome to the Jungle : Solution",
-      "date": "2026-07-20T07:00:00+00:00",
-      "section": "Inspiration RH",
-      "sections": [
-        "Inspiration RH"
-      ],
-      "query": "site:welcometothejungle.com (recrutement OR marque employeur OR RH OR carrière)",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 48,
-        "tags": [
-          "studies",
-          "impact"
-        ],
-        "source_tier": 2,
-        "reason": "Chiffres ou étude RH à vérifier avant publication",
-        "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Améliorer durablement la qualité de vie au travail, un engagement porté par Ramsay Santé : bilan des 4 ans - Ramsay Santé",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUm8xNmFlYUZ6bHZIbXFkWTJWVXdPeUl2MFB4X2tvUFZIcTlNQjcxc3RYbjJxUTVNN3FBOU52aFdyR3hsemtEbGE3TWZCTHlEc2RjTXRiZEN5clBVWWFmd2ZmS2VXaEQtbmx6LUwyN2xjZERFak9hMU9RVFN0RmRsalN2X0wyc0NGTmZ0a2d3SGM3cWRnOFhFdTFxMlVKTTA1dFZZT0hCX08wTjdlZng3S2RpWTdzaThONjJ1dExoSGpXemJmNUtYY2ZjWGRJMzhSdV82TTBtVExyRzFLSDB0U1B4alFOWjZYYmd6YkhUdHI2WDZwV1g0SlpWT1RKM0w5YXhnc3RB?oc=5",
-      "source": "Ramsay Santé",
-      "date": "2026-07-17T15:27:10+00:00",
-      "section": "Inspiration RH",
-      "query": "engagement collaborateurs QVCT",
-      "sections": [
-        "Inspiration RH"
-      ],
-      "editorial": {
-        "score": 22,
-        "tags": [],
-        "source_tier": 3,
-        "reason": "Actualité sectorielle ou RH à qualifier",
-        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      },
-      "type": "article"
-    },
-    {
-      "title": "Entretiens de recrutement - Apec",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzVsUDE0bDRENXAwRmsxMDJJTE5iTkZBd0Q0MWFpOHVpWTgwRFg4Ukh5Q20wOG00ZXhXU2djWWdiRDNPZnBrTm8yNUtDYk9PSzM4REpESzVDMDBmQ093cERJb3BNcmdmRDZLZW5icE9wMm8xUFZGUTN3al9CbUdZME9ZSlF6c205eWQtQzVBUUk",
-      "source": "Apec",
-      "date": "2026-07-17T07:00:00+00:00",
-      "section": "Inspiration RH",
-      "sections": [
-        "Inspiration RH"
-      ],
-      "query": "site:apec.fr (recrutement OR marque employeur OR RH OR carrière)",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 35,
-        "tags": [
-          "impact"
-        ],
-        "source_tier": 1,
-        "reason": "Pratique RH ou marque employeur potentiellement transposable",
-        "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Un tour du monde des saveurs avec « Croquez le Monde » - Mcdonald - BBDO Paris - agence Publicité / communication / 360 - La Réclame",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWpJeHM4VHFuT3J5QWFRMWlkaHM5YW41ZG0yNWo1bEhhb0F5RVA1Nkl1cGRpUWNPRXBMZVVzZFNTU0Y4dTRBTVZ2Q1JZR1RsM1VEb09yNVo4V21SRlJXU2tocFBIbDZsSllZd2VVZE5ydnZGemdSMmFTWGo0OHI5V2IyWWdtOWVaVUxzV09SRktzZ1BiUV82eERR",
-      "source": "La Réclame",
-      "date": "2026-07-16T07:00:00+00:00",
-      "section": "France",
-      "sections": [
-        "France",
-        "Campagnes créatives"
-      ],
-      "query": "McDonald's France campagne publicité",
-      "channel": "Google Actualités",
-      "editorial": {
-        "score": 58,
-        "tags": [
-          "campaign",
-          "impact"
-        ],
-        "source_tier": 2,
-        "reason": "Actualité McDo directement exploitable pour la veille",
-        "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      },
-      "type": "article"
-    },
-    {
-      "title": "Malgré ses 98 000 habitants, cette grande ville de France n'a toujours pas de McDonald's : pourquoi ? - L’Express Franchise",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDFYMGVIQVZ3akp3bzVwV0JhNl9HUUFkNjFoU05aWHNBWVlpakxCOTVzblJYaDFhZ3FMWUpWU2JIcVFLNVpLSXZHVWNPM3dON0lUS1lSUTV1R0ZPd1lJc3hRMDFJcmZ0LUUyOHJRTFFOOVdtanBkZzNQZG9ydC1ndGw2elNSeHQ1c2daM2hlN3RHRWhjMGJLa3JXbGZncVNpQVdKazhITnQ1cDRwd2dYejdkYzE3MFlsTVRyYw",
-      "source": "L’Express Franchise",
-      "date": "2026-07-16T07:00:00+00:00",
-      "section": "Local",
-      "sections": [
-        "France",
-        "Local"
-      ],
-      "query": "McDonald's recrutement restaurant ville France",
-      "channel": "Google Actualités",
-      "editorial": {
-        "score": 46,
-        "tags": [
-          "impact"
-        ],
-        "source_tier": 3,
-        "reason": "Actualité McDo directement exploitable pour la veille",
-        "angle": "À creuser : quel impact sur l'image de McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      },
-      "type": "article"
-    },
-    {
-      "title": "McDonald’s France et BBDO Paris vous font voyager cet été - CB News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFhrT3dablhVNVZTeXR4WlFaalhHRWRMMnFpc0F1dVk4ZGVDTjdNb3ljM1dGdE5pZzZrYjRZQVNHU010dmxUQmZkV1lValZUNWhNLVc0eC1oVVRuaEwxLWpxZnI2Zjh3MU1OaWdNVWtnZngwclltQ2ZzTFJqU3BvNU5LaW11Tnh0WXE0NkZB",
-      "source": "CB News",
-      "date": "2026-07-16T07:00:00+00:00",
-      "section": "France",
-      "sections": [
-        "France"
-      ],
-      "query": "McDonald's France campagne publicité",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 44,
-        "tags": [
-          "impact"
-        ],
-        "source_tier": 1,
-        "reason": "Actualité McDo directement exploitable pour la veille",
-        "angle": "À creuser : quel impact sur l'image de McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "12 000 habitants... Et zéro McDonald's sur cet archipel - L’Express Franchise",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjZIT2gyaHVxN2VNak0taFdNeHNzUzExSi1Gb2xfcG1ZOHROdHBUbG9VRThBc1hlWHNjVDlDUVo3VmdhampPTXNURHV1TGpVMElxLWJYTm5DZWFaQ3FMX1dGb2tQcE44RXlsaGpTRXlJX2pGb0hYZ3dka0JOUVRFbTVZajA5UHZyVU9VbQ",
-      "source": "L’Express Franchise",
-      "date": "2026-07-16T07:00:00+00:00",
-      "section": "Local",
-      "sections": [
-        "France",
-        "Local"
-      ],
-      "query": "McDonald's franchisé restaurant région",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 46,
-        "tags": [
-          "impact"
-        ],
-        "source_tier": 3,
-        "reason": "Actualité McDo directement exploitable pour la veille",
-        "angle": "À creuser : quel impact sur l'image de McDo ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Une belle étape académique s'achève : j'ai obtenu mon Master en Management Stratégique des Ressources Humaines, à l'issue de la soutenance de mon mémoire de fin d'études. الحمد لله الذي قدَّر كلّ شيءٍ فأحسَن قدره Ces derniers mois ont été particulièremen - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMDNrZFlTNnFzdVpoQ2JvNjlTek9WYWtHc1hWU1licGNFNllQTlJ6UlBTUzk4cDdKWEp4Tzk5bzZ1RWY3SWotbmZ0SDBQZkFUby0tNjZJSlAyVkZrR2VWSEVVSTJMQ3dpaHl3c0VYRVJxZUFlclpsaDJtMnRLTTNKbDU4eTdaUGlpU0NCb09vUU16cjNFSEJCNlRBS0pKcU9QVUVTWDVTZGxHSFlEeW5aeE1hQ0ZsTkxjV0dOWmxQdnVfX0E",
-      "source": "LinkedIn",
-      "date": "2026-07-16T07:00:00+00:00",
-      "section": "Inspiration RH",
-      "sections": [
-        "Inspiration RH"
-      ],
-      "query": "site:linkedin.com/posts communication RH expérience candidat",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 45,
-        "tags": [
-          "studies",
-          "impact"
-        ],
-        "source_tier": 3,
-        "reason": "Chiffres ou étude RH à vérifier avant publication",
-        "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
-        "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-      }
-    },
-    {
-      "title": "Les 7 meilleures formations dropshipping pour se lancer (2026) - Shopify",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jMlFkS2JsU2Fnck9fMXJCWEhDOFNZS01Jb1hoSlgyRjVoV3Z5RnZJM0lWRmtlaWt2dURtMUU2emo1b2ZTZDYtUDFJc2piaVhCaVFLR3lwMDAyb2Y5UGhpNjZmMjdfTEFsU0ozRUs0bF92dw",
-      "source": "Shopify",
-      "date": "2026-07-16T07:00:00+00:00",
-      "section": "Inspiration RH",
-      "sections": [
-        "Inspiration RH"
-      ],
-      "query": "meilleures campagnes de publicité 2026 France",
-      "channel": "Google Actualités",
-      "type": "article",
-      "editorial": {
-        "score": 29,
-        "tags": [
-          "impact"
-        ],
-        "source_tier": 3,
-        "reason": "Pratique RH ou marque employeur potentiellement transposable",
         "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
         "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
       }

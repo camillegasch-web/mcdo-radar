@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:48:48.349437+00:00",
+ "updated_at": "2026-12-26T14:13:14.633816+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -10,7 +10,6 @@
    "d7": 24,
    "d30": 42,
    "daily30": [
-    0,
     0,
     0,
     0,
@@ -37,6 +36,7 @@
     11,
     11,
     2,
+    0,
     0,
     0,
     0
@@ -67,10 +67,9 @@
    "name": "Anasse Kazib",
    "family": "Révolution permanente",
    "bord": "revolutionnaire",
-   "d7": 2,
-   "d30": 7,
+   "d7": 3,
+   "d30": 8,
    "daily30": [
-    0,
     0,
     0,
     0,
@@ -99,9 +98,16 @@
     2,
     0,
     0,
-    0
+    0,
+    1
    ],
    "latest": [
+    {
+     "title": "Qui est Anasse Kazib, le cheminot candidat à la présidentielle 2027 ?",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeURvVkFwMi1PQnNHdFByYksxS2YwdXhCdm53SHk2cHFXRVhROWtmZURTRGpRbmtZOUdmY0wxekdHQzl6UmxxY3JXZi1JNGk4bm9jNUR6WXdxNjhiSVA0XzZtdF83bkUtMkp1TXluSmFIcXZqVGZxcUlTeE90dkhLT1ZqMGhvS2tUdHBQWmstd0puQ3lzLXJ6WA",
+     "source": "stephanelarue.com",
+     "date": "2026-12-26T13:59:09+00:00"
+    },
     {
      "title": "Anasse Kazib démonte David Lisnard, le candidat ANTI-SYSTÉME préféré des PATRONS",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWW9TQ3NDN29INGZrdnFvQV8zRFhhMnd0TnpYeWFMSVhwZmFnTVlHYlFlNUhkSU1fZnlzSk9yS1Y5VDlOVzl2YUswUS1zb19MbFV1SFNoZEpzYnhBX0hua2lYMXA2WWVfUnNlTmdkcXVkODJON1VIWWlycHlWTWhhZC1pZ2hPM2RRVDdiOVlLOWJRRVEyNURvSkxSenNpalplcl9tLVFzZFJUNGcwMFhqWThxT2JlUdIBvgFBVV95cUxONnhwY0c0bzlYaHBKNEZjbDRJSW96VVc4X2xUNjRRQjhrNkZLaFBhbVhOTzRzV3hmbE5ORVhZcEVwajV1RkRuNWZ6UWtqMC1pOHZoQ0Q1QkZDM3lMREFyWDVycTBuTXRveDhkd2xRQmNucUstV2YwazR2Um96akhpRHJVU1hYV1FmUW5qTkVPNkNJMzRNU0lmTG5rOVZRTXREOTJnNzdkV1I3VG1JV3UyNGlpS2ZOME40Y1dmaHBn",
@@ -113,12 +119,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNk80MzVPSWVxWU9xYm56UTRXODBoLV9iV2xjeG1EckRhbTJwck9rWVYxWmpuc3RfV3BHb1M4UExSZkpiLWlrd1RabTdsMWZrbDBYVGtISlJacEpJNTZkbnVZdnZRbzV5Ymc2bXhNSS15ME5OcENqT0lLNExBNGdkM3FPaC02YXI0aVdiRGlFeTlVc0EwY3l0WENYZC1vUHdSZ2N1RmRyaEk2UF9DbW03c3p3X1hiUjkzQW5FUjQ4N1RZd9IBygFBVV95cUxQcTlFRVlrT09jQ3NQQzdlYlVRVW5DTTk2b2REaGIzbE1MN1JDMGt3M0loRXBiNFFzcThIb0V2eU1vY3pXVFJxT21mSjdzeDV1T0s2RGpPVFpiNGRQUEw0NXBJcGVQb0k2X2kwZlRjVUQ3MXJiWkRPaXpWa2F0a0NZRkZTVmhOVW84cTNVRHRadVNYckFnYW1sRlZyRUVmcUJnV1FFNDBvbUlCQkdKZmVJZFpHSm9zS2doNmZTSWRGTm1wOVo0d3R0TmV3",
      "source": "Revolution Permanente",
      "date": "2026-12-21T17:18:09+00:00"
-    },
-    {
-     "title": "Invisibilisation médiatique depuis 6 mois dans la présidentielle : Anasse Kazib saisit l'ARCOM",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY3ZpNmQtX0lKZUVBSmVyZTFRZUlEZVlFZDFCNEZRQ2FxYTJndTI1ZkFiVUJpUnRyTFBablB0aUZJNFJTTzJJMjRkTTNRYXpVamJ6STluckVza0pqWGNRRVpaRkhTWWRZWG5RTUo2RENlbEt5YlJlR2Vtd25hSHZwVjZlT1BFMG9jTVhwclJZOWFOblEyMFVrZDZVWVlIMjVrU2UzekdUUDVkeDIyQUh4Q3dlM0VVc1haTFZod0JZU2dkVmltbG0w0gHPAUFVX3lxTE9iaHo5eXBZMDdfRUdjQnpycHJ3dy1zdjBEN21tYjhNQTVkX01hVV9kQzgwcS1GaHVNM1BlWkdiZUtsVTVFRmtDVHNwOGg5amdFWXUxZ0otanVDRUI1WlY2RFduakRmRkx6eFFWZG9pR2ZzV1dDQ200NWRhQlhvWms4R04xYVN0dkJXanFLeXd4ZDF5R3YwU3NjQzBSdUJ5OWFGLW13cnl5ZUxnTjdRSE0zREJYZmR1R0JBOXJaNkI1WGktRlhIbUZ2OVlLZjh1TQ",
-     "source": "Revolution Permanente",
-     "date": "2026-12-16T16:25:25+00:00"
     }
    ]
   },
@@ -127,8 +127,8 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 77,
-   "d30": 325,
+   "d7": 74,
+   "d30": 319,
    "daily30": [
     0,
     0,
@@ -136,49 +136,49 @@
     0,
     0,
     0,
-    10,
     4,
     9,
-    11,
-    20,
+    8,
+    23,
     12,
     11,
-    4,
-    14,
-    22,
-    10,
-    46,
-    22,
+    5,
+    12,
+    24,
+    11,
+    45,
+    23,
     16,
     9,
     13,
     15,
     5,
-    27,
-    15,
-    10,
+    26,
+    16,
+    9,
     6,
     11,
-    3
+    4,
+    2
    ],
    "latest": [
+    {
+     "title": "Accord Mélenchon-Tondelier pour la présidentielle 2027 : après avoir claqué la porte des Écologistes, un ancien élu de Nice se range derrière Raphaël Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNQTBadmc2UUpIQ3RuZVVPWWZEc0FPLXZ1cEFiUkR0aEpiUVZYV0dVVU9ST3VPc2NHNUxYdGU2S0x6UWJKV2hRQ1dGbzNVMG5BYUV5YVBRSmJBcDJNQ0JwQWNlU0ZNQUo3V2ptMTQwMy1VZ0ZFcUZQTlgxbDljZHRVMUpUSE1fNEJiWDVwRHpaRng3WWVqUGExVm1qOUY0OGZJSV8yRlh5R3hhVjkySGdINWdSRmtZb3FLeDZQZWtkQzM2UEk5VUcwZG5YVWM5Yk0zWVJJMVQtcDNZS1AtZHEza05GVmRTcGRhT1I1cUg0c293N19wSWhTYXhjQlU0MjBFSmNvSFVySGMxRi1CeWltajJYMXVJRFZkTExkQjJkTk8zUTJiOS1LYkdZOTJfYi13Vk5hWA",
+     "source": "Nice-Matin",
+     "date": "2026-12-26T07:52:01+00:00"
+    },
+    {
+     "title": "Sur X, Jean-Luc Mélenchon candidat LFI à la présidentielle, déclare avoir atteint les 550.000 parrainages citoyens",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQT1RjV3g0NFVVWDFMSk1pbU1sRHhNNEg5d1duRTBPSGk5ZzY5SzFNcFlCWmttcUVuVXhfWFdXbnhTUUZsUW1EMmNsT1pzakoyNGY0VjRGT19WYWhDa3dDWC1YelFyS2hHeXltUGV0el9DaDFVWlNPZkNWNGJmMzM0aFN4QUdMMGNYNlBJbF82RUpDdURVUnh3eWZIWlpHTjNLTF8xLW1zLW05ZXJWQlZvVWFSYjF2YzQ0XzlRcHhWTTl2OTVEY0tGdVZJUlBBYVhLejI2eG9acUxNQVhsYU5sRWRRemtCWWxVOF9mNTczdWNKVGt5cGNHRS1JN0FHbnZidnNfTkJDZGNrWDlCUVY3dnp0S1BibDk1YjVJdFJWcjVoZw",
+     "source": "BFM",
+     "date": "2026-12-25T17:18:56+00:00"
+    },
     {
      "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNTWVER29od09idGlpSWRkWElwRHpFOVdUX2xxTlQyM19jQ1MwVTNOa1FiOVZFOXhHb0pXMnRIR0NOdmpmc2VBTk00b1ZnclRLYVQ2V0loLVkzUzE3Wng1NVJUbTVTZ3ZMLXlKYllxWWNodVVncHRzdldlY2NuSjFLUHRZdHdDazROY0NRWHVJTWRlTFBfb0paWHA3Z3NwWnBiQm1JbFROQ2xLYUhCRk5Rd0ppbEJQQzhOZHNlWm82NUNya3c4UVJWUHN5UVRXZzBwZ05TQ2VhT2gtNzRYU2FERXlZLWhXZjVjU0NtV1RSNm9kZElfX1hQZURUdHN6OHpTeS14ZFMwelQ0SmhDNGQzb2ZBQ2d6d2tNU1kyWFRyNUd3aDMySDZ3U2JUM2VXMW5tU2liUUlTQnpVM25EMWFmY0lNTVVnbEticXdJ",
      "source": "BFM",
      "date": "2026-12-25T07:30:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOFdyMmtFSGdhS0o2b0dUay01YXpuVDUyTTdSRHl2Rzd5UEotZ1p1cUpFb3Jzb0hhd2FvR0hNMjRsMFM3RlBYUjJtTFI3WFR3MFBTY1U4Ri1sRTNxUVVtUzVMS3ZnbjNLTGNfeFBWaHFLMGNtaWN5MXoxZGZHVjBkb29mMkU3dFZQQmhmX2Q5emVfYWEyMmFMMXZNenQtVVZyUU1HXzZCcnNtTEFETzA2Tjh0V2ZRVmpfQ3UyUHFCLWFqNEUtSWE5VmtaaG1ZY1d4ZnJ2RWgzbGRhV3JiNTV5eGZMajBLa2lOMFdaLW1IRUcxUUQ1aWtEcGZseW9UNkx6elU4RUdLSQ",
-     "source": "ladepeche.fr",
-     "date": "2026-12-24T17:04:00+00:00"
-    },
-    {
-     "title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
-     "source": "franceinfo",
-     "date": "2026-12-24T16:44:03+00:00"
     }
    ]
   },
@@ -187,8 +187,8 @@
    "name": "Fabien Roussel",
    "family": "Parti communiste",
    "bord": "communiste",
-   "d7": 24,
-   "d30": 77,
+   "d7": 22,
+   "d30": 76,
    "daily30": [
     0,
     0,
@@ -196,17 +196,16 @@
     0,
     0,
     0,
-    1,
     2,
     7,
     2,
-    7,
-    19,
+    1,
+    25,
     2,
     1,
     0,
-    2,
-    0,
+    1,
+    1,
     0,
     2,
     4,
@@ -219,6 +218,7 @@
     1,
     0,
     1,
+    0,
     0
    ],
    "latest": [
@@ -247,7 +247,7 @@
    "name": "Marine Tondelier",
    "family": "Les Écologistes",
    "bord": "ecologistes",
-   "d7": 2,
+   "d7": 3,
    "d30": 49,
    "daily30": [
     0,
@@ -256,7 +256,6 @@
     0,
     0,
     0,
-    2,
     1,
     1,
     0,
@@ -264,12 +263,12 @@
     2,
     0,
     0,
+    4,
+    3,
+    2,
+    14,
     5,
-    2,
-    2,
-    13,
-    6,
-    10,
+    11,
     3,
     0,
     0,
@@ -279,9 +278,16 @@
     0,
     0,
     2,
-    0
+    0,
+    1
    ],
    "latest": [
+    {
+     "title": "Accord Mélenchon-Tondelier pour la présidentielle 2027 : après avoir claqué la porte des Écologistes, un ancien élu de Nice se range derrière Raphaël Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNQTBadmc2UUpIQ3RuZVVPWWZEc0FPLXZ1cEFiUkR0aEpiUVZYV0dVVU9ST3VPc2NHNUxYdGU2S0x6UWJKV2hRQ1dGbzNVMG5BYUV5YVBRSmJBcDJNQ0JwQWNlU0ZNQUo3V2ptMTQwMy1VZ0ZFcUZQTlgxbDljZHRVMUpUSE1fNEJiWDVwRHpaRng3WWVqUGExVm1qOUY0OGZJSV8yRlh5R3hhVjkySGdINWdSRmtZb3FLeDZQZWtkQzM2UEk5VUcwZG5YVWM5Yk0zWVJJMVQtcDNZS1AtZHEza05GVmRTcGRhT1I1cUg0c293N19wSWhTYXhjQlU0MjBFSmNvSFVySGMxRi1CeWltajJYMXVJRFZkTExkQjJkTk8zUTJiOS1LYkdZOTJfYi13Vk5hWA",
+     "source": "Nice-Matin",
+     "date": "2026-12-26T07:52:01+00:00"
+    },
     {
      "title": "Présidentielle 2027 : Mélenchon et Tondelier vent debout contre les nouvelles dates",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzRjRFlFOW1sQjNlRzBhSDVXT0JtRU9COUNVN3RmeXFLMEw4cjdWMjIzZ1lCczRfNUZPaFhkUEdjb0Jaa1NVZFFzNktZTU9NN3Frc3lneEdEbU51UWhjWjEyVEZTZkQwNjBYUlNraGhYaGRYT2JSQ2RseGYzT3ZDbmE0QzFHUXluVmhUN0V5bGtSSWQ2MWRRSXFRdXdKNVVndUJ6TkZFN0hrSE9uTEpvc05VUDZJOUctN3NB",
@@ -293,12 +299,6 @@
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWHJkdVpHM1pSRjZXNnY3QjU4aURPWk8xTk1xWUFWVU5ZMlZjTU1DMEVOampQdzNDX29hQTBfSXZjODNiNTN3R2lYVXA3ZDJ6YjMycXNlWk5VemZpQVplUFlHc09wM0tHeHRYQ2FSR3ZsS0VPYnBYa3BwX21GRUhkNXVLOXM4MEpydXhlclJILXRZT25rVng1VXBoNGhOLVNrOERNcV9WTzk5bmJzNnRPeEg4ZGFBQzdxQzZlVFMtS3pGUnlyUTUxWWhPVHBubjJqaE9zd1FfejRrbE5hZE81VjZ4T1ZETUJ2TGc",
      "source": "franceinfo",
      "date": "2026-12-23T15:00:54+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html",
-     "source": "Le Monde",
-     "date": "2026-12-16T05:22:13+00:00"
     }
    ]
   },
@@ -307,10 +307,9 @@
    "name": "Raphaël Glucksmann",
    "family": "Place publique / PS",
    "bord": "sociale-democratie",
-   "d7": 60,
-   "d30": 183,
+   "d7": 52,
+   "d30": 187,
    "daily30": [
-    0,
     0,
     0,
     0,
@@ -319,12 +318,12 @@
     0,
     10,
     5,
-    10,
+    9,
     7,
-    28,
+    29,
     4,
-    7,
-    8,
+    6,
+    9,
     9,
     0,
     3,
@@ -336,12 +335,19 @@
     12,
     13,
     5,
-    14,
-    12,
+    11,
+    16,
     2,
-    2
+    2,
+    3
    ],
    "latest": [
+    {
+     "title": "Accord Mélenchon-Tondelier pour la présidentielle 2027 : après avoir claqué la porte des Écologistes, un ancien élu de Nice se range derrière Raphaël Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNQTBadmc2UUpIQ3RuZVVPWWZEc0FPLXZ1cEFiUkR0aEpiUVZYV0dVVU9ST3VPc2NHNUxYdGU2S0x6UWJKV2hRQ1dGbzNVMG5BYUV5YVBRSmJBcDJNQ0JwQWNlU0ZNQUo3V2ptMTQwMy1VZ0ZFcUZQTlgxbDljZHRVMUpUSE1fNEJiWDVwRHpaRng3WWVqUGExVm1qOUY0OGZJSV8yRlh5R3hhVjkySGdINWdSRmtZb3FLeDZQZWtkQzM2UEk5VUcwZG5YVWM5Yk0zWVJJMVQtcDNZS1AtZHEza05GVmRTcGRhT1I1cUg0c293N19wSWhTYXhjQlU0MjBFSmNvSFVySGMxRi1CeWltajJYMXVJRFZkTExkQjJkTk8zUTJiOS1LYkdZOTJfYi13Vk5hWA",
+     "source": "Nice-Matin",
+     "date": "2026-12-26T07:52:01+00:00"
+    },
     {
      "title": "Présidentielle 2027 : qui est Amine Kessaci, l’écologiste qui soutient Raphaël Glucksmann ?",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd1NFMGFvbmFIOUdXdUx2bFA4Q3R4T2o3OUUyUHlIRFJxRlQzVWVQVDg2clpDNWNKNUNuWHl6WU50QzhtQVY3anBRbzJuUDhITzY0RHRhNW1pSTJDV3NsR1NQd2NDTllZLWhtWVB6Mm1XUk9OdUt1U2NWd2lROFY0RVJkWEZzSXZnNHprWDFPTElKUENRdmRYazhuNlR2RjRxRHpYRnFrdm5vV1B4RnhDY041NzlLdkczVWlYQkVxMmhMTVJtUldFQ0R3bkR6V3daWEhKZ1ZFSzhDRXNuOEtSNTFVRlI3cHpVcnhBb25hd3p4R1A4SFE",
@@ -349,16 +355,10 @@
      "date": "2026-12-25T14:19:29+00:00"
     },
     {
-     "title": "Présidentielle 2027 : « Il reste encore un frère », Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann",
-     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdWh3QXVVODVYS29Fem9mNW52MnZQMk1SMW5ELWNPQS04ZXhsZHFfQWFySVVjNjNuMlIxb21FXzNoRVZzWks4S3lfWlhaR0VNQm00OGdSV2dyTG85S2dMam5BSG9qWVNpNWJvODJlM2JBSHNRQlY3MXpKRVFrNGdrbHJvdDJlb2poRnNTVk5TVFlFckVCVWk3cTRpYjNvVDdvbmc5UVYzbjA4WkR3R3Znc1FaRERHejN6UWtuT1hkZVRGZFZlUHNRbW9WTkVfaGw4dTRZMW9YX0M4NlRwN3pXM2dFMW5EQjFpbkY3bUcyaEJnYU5KMVFmTkN4U3lxb3dWdFZCR1ZzemxwZDdjbWJlU0M3Q0xWV29vYi1mTWNxTFNZWHhjU3B4SzVYVmlKTzc3UGdLNThqOUUtSkdLTm5GdHFmbXlYWENHSTNfcQ",
+     "title": "Présidentielle 2027 : qui est Amine Kessaci, figure de la lutte contre le narcotrafic, qui soutient Raphaël Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd1NFMGFvbmFIOUdXdUx2bFA4Q3R4T2o3OUUyUHlIRFJxRlQzVWVQVDg2clpDNWNKNUNuWHl6WU50QzhtQVY3anBRbzJuUDhITzY0RHRhNW1pSTJDV3NsR1NQd2NDTllZLWhtWVB6Mm1XUk9OdUt1U2NWd2lROFY0RVJkWEZzSXZnNHprWDFPTElKUENRdmRYazhuNlR2RjRxRHpYRnFrdm5vV1B4RnhDY041NzlLdkczVWlYQkVxMmhMTVJtUldFQ0R3bkR6V3daWEhKZ1ZFSzhDRXNuOEtSNTFVRlI3cHpVcnhBb25hd3p4R1A4SFE",
      "source": "Le Parisien",
-     "date": "2026-12-25T09:23:26+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : plusieurs cadres marseillais du parti d’Emmanuel Maurel lâchent Raphaël Glucksmann et rejoignent Jean-Luc Mélenchon",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOQ0ppSFo1b3NVQUdWM0R6RG13bEl5dUp5ejBUT2lnR1dRUk1Xc1Z6MTNCMkE0VUtKblFyYmRPOXdvSmRVdGo2a2UyQ1ZOT2c0dWN0QXFSWFJVQ3NnejFJck1CNXRnVGNlOEgxdUhMa0FRSk15aHpUYUVZdmFfUVA3UkFkRGxsVTRSVkh5bTlrSG1DSkdKRWxnSlZWMUk1R1h0SmRGQ1NYUGVkUUNqNmp1RFJVTzRWSlhNa1RTMzFPRmxWeFJLOU5vM0RBTjdtTEZtWk04bHJNaHVJOE42X0kya0Q3V3JSUDJBeF9oS2c4WHBveHRlTWZpRDNmR0dRY0Q2bTlIU0t1UUtPVkpMYkpab1lOVDBuR0VQLUtWX3M0TEF6QU9qcTVYN3BTbU8zT3QwM0NZQ2N1cGhmOUZ4SkN4OFFfQVlpcWVRSWdz",
-     "source": "Le Parisien",
-     "date": "2026-12-24T14:43:21+00:00"
+     "date": "2026-12-25T14:19:29+00:00"
     }
    ]
   },
@@ -367,8 +367,8 @@
    "name": "François Hollande",
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
-   "d7": 18,
-   "d30": 58,
+   "d7": 22,
+   "d30": 66,
    "daily30": [
     0,
     0,
@@ -376,49 +376,49 @@
     0,
     0,
     0,
-    0,
     2,
     2,
     6,
     2,
     2,
     0,
-    3,
-    5,
-    4,
-    0,
-    1,
-    1,
-    0,
     2,
+    4,
     6,
+    0,
+    1,
+    1,
+    0,
+    2,
+    7,
     4,
     3,
     3,
     0,
     3,
-    3,
     2,
-    4
+    3,
+    4,
+    7
    ],
    "latest": [
     {
-     "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
-     "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
-     "source": "franceinfo",
-     "date": "2026-12-25T14:15:38+00:00"
+     "title": "« La situation est critique » : dans un clip futuriste, François Hollande annonce-t-il sa candidature à l’élection présidentielle ?",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPamt2cW44VFh4dVE3T29wc1pBTGVUdElPSHVXMGVXcy1ESkZkLWRlbHE5WjVidEdSTk9EaGhhNWI0dUdGUFBFTDFnRnctRGRWTnlmdkZZcnJxYUdhSFBjdFFIWWtuT2F3MTBEbUEwM2gxVEh5Q2pEb29maFJkY1pGZ1BvQW1nVGx5eFRKRlUzckQ0eEFMVE1qeXZ2bHY3bFFHaTVLaFZwZmlkcGZVdkQza0oxVGI1cE5ReUVIeTB0WWJZY0RpMmdmbW93cTNjV3ZGSW5CX2xpd2x3UQ",
+     "source": "RTL Info",
+     "date": "2026-12-26T09:03:45+00:00"
     },
     {
-     "title": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbTh5cFVBWmxjSFkxV190bjUycWZ3ckJaaWhTalc5bzVwT2hlb3ZlTDdYWG9nbWppdDJNSjFzdFZzS1NmeUVEMVpoTEowb1RyV2lud2JyYndQUnVmMi1WaV91RjFSQV8tZ1NEeVR2bDFJYmx5U2ZPNzk0SV9tTkhiN2J3S0VIeklyS3UxY3poOU5fTEZVQUVfaXdXVVBiM3drV0FEbXNaWmJ5SWFKbmVkeTR1NkxNSHdwNHo2VExHeDB2Vnp1Y1B3RGlxRXFHbWNBb1hvbF85dzZhZ0ZQTmpFaDN2dzZtSEdqajBoR2xrX1ltaDZ2UldURDRZUW4",
-     "source": "Libération",
-     "date": "2026-12-25T14:15:29+00:00"
+     "title": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1MwY05zV2tuMGxVeVV3ZHVYakZyLU9jRDBlaHhRNTdEa28zUE5xSXFjSUhBdVBMRy04bFViR0RIZGQzVUJBbGFCeHFEVEpkalRVeFRqZlcwa19uUzN3Smw0WGdqd2gtTm4xUjZ1RzhoMWVvQnhMN3JYTy15UUszSHU5SDBQMTB0bVVNams0LVBRdnRiNWNyV0pZeEhTdEdZZ1NWRTJPWW1GMWZuQzNCRnluRkQtb2ZnVUZ2Vk5IRHA1dWoyNkNvZ1ZtMHpGYzRXYnZrU1pabkgyT0ltejlUcndTWTZtTVhVNjR0YUd5UnpGSHlod0xJT2dZWFNjTHhHRjNFeg",
+     "source": "RFI",
+     "date": "2026-12-25T21:06:13+00:00"
     },
     {
-     "title": "«Retour pour un futur meilleur» : François Hollande parodie le film Retour vers le futur et relance les spéculations sur sa candidature",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNUnliNmxWaFdzc2FSX1lHTkNZcjdJSDBoTUdCX29XaFBBRVRNVUZlSTZVTGlsaTJwWnc2cFJWRW9MemRkWUFUX3VhRjN0UGlXMzVyNTBDX01vMXhPVzlWVFFCZmVWZTdVcG9jM2tvNHdwNFJfaTRKcWk2WTJ2Q1duWnJ4dnNXRllaWklUY19hbVoxdWY3eXJmLWtYX0dNSlMxRmJPRlVBdTFzdTBlTFU2RFJ6NXBNd0tTYS1YMW5pVE5UTUNCYnYtVC1aa3NXRXY5M3dXS0NERnVIeXhHNHdLSU9VblVSTFM0NjRwVlZKQzhNTllFc2ZzZVZMY2dWZVNpUG9qVHdieTFZN3NWbmNlNEREMWdjdlA3aGc",
-     "source": "Le Figaro",
-     "date": "2026-12-25T13:23:03+00:00"
+     "title": "Présidentielle 2027 : François Hollande publie une vidéo de vœux pour Noël aux allures de clip de campagne",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxObERHRUpNNjRpMDFGNVJtVW05X09DRURDLTRyOFlUa1Jtb3lTVUNYQWNySmJwenAzVURkRkd3N21Hc0d6eldqT0xoOF9NeXVqOVZJS1JuRU1OY0o4SGJJaWZ4Mno0Rmx1Q29BMENScmpsRXVucnJ4UEZ2c3AxQm16OWJtLXZidjZBVTJHNFVQVnNHbmU2Nlk1RWlQTXpfbDJLM0tZQU1kal8xSE9RbkdXbWlTanZKaEl3d05wejlGb2VzT2NlM2dSNEtnOWNlOThZUlBVQm1zQ0VycjhHMnF0YVRqby0yT0JOSGllNFVzNXo1RDJIX3RrSEN4VUZ6VFB6OFZESklPRWJnaWRzemVzQjZUSmkzUDdaOVBaeGhR",
+     "source": "Ouest-France",
+     "date": "2026-12-25T16:50:12+00:00"
     }
    ]
   },
@@ -427,8 +427,8 @@
    "name": "Gabriel Attal",
    "family": "Renaissance",
    "bord": "centre",
-   "d7": 21,
-   "d30": 118,
+   "d7": 16,
+   "d30": 106,
    "daily30": [
     0,
     0,
@@ -436,8 +436,7 @@
     0,
     0,
     0,
-    9,
-    7,
+    4,
     1,
     5,
     8,
@@ -449,17 +448,18 @@
     2,
     2,
     4,
-    20,
-    3,
+    18,
+    5,
     1,
     6,
     5,
     3,
     4,
-    2,
-    0,
+    1,
+    1,
     5,
-    2
+    2,
+    0
    ],
    "latest": [
     {
@@ -487,8 +487,8 @@
    "name": "Édouard Philippe",
    "family": "Horizons",
    "bord": "centre",
-   "d7": 39,
-   "d30": 159,
+   "d7": 37,
+   "d30": 152,
    "daily30": [
     0,
     0,
@@ -496,29 +496,29 @@
     0,
     0,
     0,
-    4,
-    10,
     6,
+    7,
     1,
     6,
     5,
     8,
-    17,
-    13,
-    7,
+    16,
+    14,
     6,
+    7,
     5,
     0,
-    10,
+    9,
     14,
-    4,
-    4,
-    2,
-    14,
-    11,
     5,
+    3,
+    3,
+    14,
+    9,
+    7,
     4,
     3,
+    0,
     0
    ],
    "latest": [
@@ -547,8 +547,8 @@
    "name": "Bruno Retailleau",
    "family": "Les Républicains",
    "bord": "droite",
-   "d7": 24,
-   "d30": 124,
+   "d7": 17,
+   "d30": 121,
    "daily30": [
     0,
     0,
@@ -556,22 +556,21 @@
     0,
     0,
     0,
-    4,
-    6,
     5,
-    22,
-    8,
+    6,
+    21,
+    9,
     5,
     4,
     2,
     9,
-    8,
-    2,
-    4,
+    7,
     3,
     4,
     2,
-    2,
+    5,
+    1,
+    3,
     10,
     8,
     4,
@@ -579,9 +578,16 @@
     2,
     3,
     3,
+    1,
     1
    ],
    "latest": [
+    {
+     "title": "Primaire de la droite et du centre: \"C'est un peu trop tard pour pouvoir l'organiser\", estime Jennyfer Haas, soutien de Bruno Retailleau",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQR0xDWVVZNzVjckFCVl85UnZsU1VSMzJnaXlyYVJmN3ZCTTBwV1FWaHNJLUU0U1MtN2lpZHd0dlpHVVBLRTN3S2lqazBvaDdCUFJyYWM5T2NmNUluSlkyQXFLVTNOR1E0YXJXSC1jdWl6cThoLW10NzVnMkRZazZfQ1QzYkt3akR4NjhsNzNSRlVhVzNFM3ZQcjV1ZlVDTE9VdjRCMnV5b0NNYmhoVWozdUtCU0t0eFAydFQtZnVSSGx4Ty1xN3FndWdZaUFST2JXQVJaRzl6NlNKR0ZjOUdrSTAtd19uODRoeGRNcEpYOTlzajQwcDZXLUl6VHZPUzlhNlVjS1VURFp2RUt2QlNYREpNNnJMYnFKeHl6c2swZVZpeWduZGJxWldmeXRmeDQ4ZDdKSHU5VU4wMFk",
+     "source": "BFM",
+     "date": "2026-12-25T17:26:12+00:00"
+    },
     {
      "title": "DÉCRYPTAGE. Présidentielle 2027 : ralliement ou désistement de Gabriel Attal et Bruno Retailleau, candidature de François Hollande contrariée... Que peuvent changer les nouvelles dates",
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMDBDY1d5cl95a1o4N2xaZFdpMFRxamhWbTFsanZTZ1QxOUpKaVlCQkU5VWVmSnFTMTU3WlNLMk1IMUdEM1JERkk1blAybjdzQl9MOHcxZjg5QXN6WmJsTTg1bW9E",
@@ -593,12 +599,6 @@
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWNSaE05WFdTakJiZ3lMLU1Wc3NOcE9OWGl6UTV5aE5Rai0zTUhKdlVsTXdEeEpoelA3Z2VsSXV6YkRVYTZ2TzNjby1pY3VIdUpUTlZYQmpJOV9PeXdfUEFqaWZ2UWFodER2LV9VRmQzM090QXFmdnhHbTBlNzhGWlFRcHUwTHdaODVqalQ5UTFnWVBpQWN1OC1xcDdhS2VscjBhd0Q0ZVVBYVV1ZHVvaXVPc0dKM1FwZkMwT1lkcW4wVFZVVFlTUlVLeHpsbWFHR05POFZaOXlJRE9lbHY4LW1TQ0JHdHFLeWhPU25Za3c",
      "source": "RMC",
      "date": "2026-12-24T06:45:55+00:00"
-    },
-    {
-     "title": "\"Mieux vaut tard que jamais\": Bruno Retailleau, candidat LR, salue le changement des dates de la présidentielle 2027",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPaXBwSlo1SVc5SDZxQ0tXSnpZQUZleWNVLTZtTnlDRjVOT0x1NE1LaU5yNFFEemkzRFU1SFZha3RvaUIzZy1rcjJadF9hamEyZW1KSHVSSE5EU3FTb0ZhNFVoMi1iaGJ2WmZjM09aaVZyRllLcElFbVZ2ZEJ6a1c3ZlNnV3NUNEQ2LUFfZ19QZm9pRW9VeFE5dG5EZmZRYnJ1ZjVNU3dpMHhnOUsxbERuc2hacGF3MjVkc1JMamZvUDNMT1dMUC05N0Z0dU9qWTV2YWdWMTNralFtdXZSSm9wNDJuNG1hVGh6R1ZXZGR5aFg4VUlzdGRBWnhBRDVlNFh2bUg1d2gxZVBMS3lEUURMX3FRUjZDQWhONHVLV0ZTT0M",
-     "source": "BFM",
-     "date": "2026-12-23T15:47:51+00:00"
     }
    ]
   },
@@ -607,8 +607,8 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 108,
-   "d30": 597,
+   "d7": 100,
+   "d30": 591,
    "daily30": [
     0,
     0,
@@ -616,49 +616,49 @@
     0,
     0,
     0,
-    11,
-    14,
+    12,
     18,
     7,
-    20,
-    22,
+    19,
+    24,
     34,
-    26,
-    26,
-    49,
+    27,
+    25,
+    51,
     22,
     51,
     69,
     31,
-    31,
-    33,
+    30,
+    35,
     25,
-    12,
+    11,
     33,
-    25,
-    17,
+    26,
+    16,
+    11,
     9,
-    9,
+    2,
     3
    ],
    "latest": [
+    {
+     "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "franceinfo",
+     "date": "2026-12-26T06:00:36+00:00"
+    },
+    {
+     "title": "Présidentielle 2027 : « David Lisnard, entre libéralisme et extrême droite, les risques d’une stratégie sur le fil »",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVVBd0RJbDQyQ0ZxMlJPMUlRenpBTDVOMURNbXFCUGNJT2RaNnJTM3pEQ2p1NjJqTDU2NEZFUkYzdlpDR21hT2R5WGlBUmVjU0I0Z0pjYUpnZVJzX1EyN0xSZW12U0NEek5Bcml4OGthUzlacFNfOUdJNzlXaEdFQTVFWUh6YUVndzY0cnNCMEVSdWlPQ1F6cVhld1UwUEJNbDhjclVlOXVjSG9IdUhUUWJxOGRhalRKblZEaUdSS2lkaEFWSjZvelFRLVQ4NXVBWkEtTkpEV0JhbERpajVDdE5R",
+     "source": "La Croix",
+     "date": "2026-12-26T05:45:01+00:00"
+    },
     {
      "title": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRVdkZ0IwNUNQbndneWo0RVBmRlZ0NkxnUjNaZE9UZlBhRjJrenhOVnZHT25idXlvbFJON0FxZlhlVV9uenNHOWpXZ0t5M29abDBnNS1Ia2xua1ZXeVg4eWQ4Z29xOGJfcU9yUFk4ZVozU0NMSlNCZVYteUE2Sl9jQlpNVU9IWGF6b2t2dlBoSEJzWm1ITzNYVUU0TXEtOHFkXzlwMFRkY0tOck9zQTFOYXp5M3dTVHdCa2JEWHJNV29VVlRrbEkzOF9MaWJ1TEFoWGx6NkZvSzhhRFZUMzNWWDF6OS1yMmNrOUl3cDc4ZTc0Q0RIdm9WWlJxcy1HS1lsb0k1dzk4N3gwX3l0RVRhWjlOMS1vMDlBdkdVRXBCREcwZw",
      "source": "Le Parisien",
      "date": "2026-12-25T14:30:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNTWVER29od09idGlpSWRkWElwRHpFOVdUX2xxTlQyM19jQ1MwVTNOa1FiOVZFOXhHb0pXMnRIR0NOdmpmc2VBTk00b1ZnclRLYVQ2V0loLVkzUzE3Wng1NVJUbTVTZ3ZMLXlKYllxWWNodVVncHRzdldlY2NuSjFLUHRZdHdDazROY0NRWHVJTWRlTFBfb0paWHA3Z3NwWnBiQm1JbFROQ2xLYUhCRk5Rd0ppbEJQQzhOZHNlWm82NUNya3c4UVJWUHN5UVRXZzBwZ05TQ2VhT2gtNzRYU2FERXlZLWhXZjVjU0NtV1RSNm9kZElfX1hQZURUdHN6OHpTeS14ZFMwelQ0SmhDNGQzb2ZBQ2d6d2tNU1kyWFRyNUd3aDMySDZ3U2JUM2VXMW5tU2liUUlTQnpVM25EMWFmY0lNTVVnbEticXdJ",
-     "source": "BFM",
-     "date": "2026-12-25T07:30:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOFdyMmtFSGdhS0o2b0dUay01YXpuVDUyTTdSRHl2Rzd5UEotZ1p1cUpFb3Jzb0hhd2FvR0hNMjRsMFM3RlBYUjJtTFI3WFR3MFBTY1U4Ri1sRTNxUVVtUzVMS3ZnbjNLTGNfeFBWaHFLMGNtaWN5MXoxZGZHVjBkb29mMkU3dFZQQmhmX2Q5emVfYWEyMmFMMXZNenQtVVZyUU1HXzZCcnNtTEFETzA2Tjh0V2ZRVmpfQ3UyUHFCLWFqNEUtSWE5VmtaaG1ZY1d4ZnJ2RWgzbGRhV3JiNTV5eGZMajBLa2lOMFdaLW1IRUcxUUQ1aWtEcGZseW9UNkx6elU4RUdLSQ",
-     "source": "ladepeche.fr",
-     "date": "2026-12-24T17:04:00+00:00"
     }
    ]
   },
@@ -667,8 +667,8 @@
    "name": "Dominique de Villepin",
    "family": "Divers",
    "bord": "divers",
-   "d7": 20,
-   "d30": 59,
+   "d7": 16,
+   "d30": 58,
    "daily30": [
     0,
     0,
@@ -676,7 +676,6 @@
     0,
     0,
     0,
-    1,
     3,
     3,
     1,
@@ -697,6 +696,7 @@
     4,
     11,
     1,
+    0,
     0,
     0,
     0
@@ -727,8 +727,8 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 47,
-   "d30": 373,
+   "d7": 39,
+   "d30": 370,
    "daily30": [
     0,
     0,
@@ -736,32 +736,38 @@
     0,
     0,
     0,
-    6,
     5,
     12,
     8,
-    17,
-    18,
-    34,
     16,
+    19,
+    34,
+    17,
     14,
     45,
-    17,
-    21,
-    12,
-    17,
-    29,
-    37,
     18,
+    21,
+    11,
+    18,
+    28,
+    38,
+    17,
+    10,
+    12,
+    7,
+    7,
+    2,
     9,
-    13,
-    8,
-    5,
-    3,
-    8,
+    1,
     1
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
+     "source": "Le Monde",
+     "date": "2026-12-26T05:00:08+00:00"
+    },
     {
      "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNTWVER29od09idGlpSWRkWElwRHpFOVdUX2xxTlQyM19jQ1MwVTNOa1FiOVZFOXhHb0pXMnRIR0NOdmpmc2VBTk00b1ZnclRLYVQ2V0loLVkzUzE3Wng1NVJUbTVTZ3ZMLXlKYllxWWNodVVncHRzdldlY2NuSjFLUHRZdHdDazROY0NRWHVJTWRlTFBfb0paWHA3Z3NwWnBiQm1JbFROQ2xLYUhCRk5Rd0ppbEJQQzhOZHNlWm82NUNya3c4UVJWUHN5UVRXZzBwZ05TQ2VhT2gtNzRYU2FERXlZLWhXZjVjU0NtV1RSNm9kZElfX1hQZURUdHN6OHpTeS14ZFMwelQ0SmhDNGQzb2ZBQ2d6d2tNU1kyWFRyNUd3aDMySDZ3U2JUM2VXMW5tU2liUUlTQnpVM25EMWFmY0lNTVVnbEticXdJ",
@@ -773,12 +779,6 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcTVSNktaQmRZZFdNTXFsNnVRWm5yMzhGU1BHM21TRXRBa0dDLVBrM1dzdk53bzVxYS15SHhGTTROUjhYQm5XZEJaU2JnX0FGdjYwLUNaNVVlUjNRQnJpcklqU1d2a3NEWkhGOW5LTDdPRmxfMVI3YTZlYzFjSlNEb0xreGNyRmN0VXRtTF9BWlhqRHRhOU0tcWNkQWxQSUpyRVduN1QyRW1sZHk5TFVHb2JCT2llMndHU2U2VUZwY29vaUtmUUFTczBPRzRLQQ",
      "source": "20 Minutes",
      "date": "2026-12-24T09:54:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
-     "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html#xtor=RSS-3-%5Bpolitique%5D",
-     "source": "franceinfo",
-     "date": "2026-12-24T08:41:30+00:00"
     }
    ]
   },
@@ -788,7 +788,7 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 3,
-   "d30": 50,
+   "d30": 48,
    "daily30": [
     0,
     0,
@@ -796,12 +796,11 @@
     0,
     0,
     0,
-    2,
-    4,
-    11,
-    6,
+    3,
+    10,
+    7,
     1,
-    0,
+    1,
     2,
     0,
     1,
@@ -817,6 +816,7 @@
     2,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -847,7 +847,7 @@
    "name": "Éric Zemmour",
    "family": "Reconquête",
    "bord": "extreme-droite",
-   "d7": 28,
+   "d7": 27,
    "d30": 52,
    "daily30": [
     0,
@@ -856,9 +856,8 @@
     0,
     0,
     0,
-    0,
-    2,
     1,
+    2,
     0,
     4,
     0,
@@ -877,6 +876,7 @@
     13,
     12,
     2,
+    0,
     0,
     0,
     0
@@ -907,8 +907,8 @@
    "name": "Nicolas Dupont-Aignan",
    "family": "Debout la France",
    "bord": "souverainistes",
-   "d7": 28,
-   "d30": 40,
+   "d7": 23,
+   "d30": 39,
    "daily30": [
     0,
     0,
@@ -916,7 +916,6 @@
     0,
     0,
     0,
-    1,
     0,
     0,
     0,
@@ -939,7 +938,8 @@
     0,
     0,
     1,
-    1
+    1,
+    0
    ],
    "latest": [
     {
@@ -967,7 +967,7 @@
    "name": "Florian Philippot",
    "family": "Les Patriotes",
    "bord": "souverainistes",
-   "d7": 2,
+   "d7": 0,
    "d30": 2,
    "daily30": [
     0,
@@ -992,8 +992,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0,
     0,
     0,
@@ -1021,10 +1021,9 @@
    "name": "François Asselineau",
    "family": "UPR",
    "bord": "souverainistes",
-   "d7": 20,
+   "d7": 17,
    "d30": 25,
    "daily30": [
-    0,
     0,
     0,
     0,
@@ -1050,6 +1049,7 @@
     3,
     7,
     10,
+    0,
     0,
     0,
     0,
