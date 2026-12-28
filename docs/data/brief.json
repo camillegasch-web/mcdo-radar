@@ -1,54 +1,238 @@
 {
-  "updated_at": "2026-12-27T14:36:45.095381+00:00",
+  "updated_at": "2026-12-28T17:52:35.525771+00:00",
   "sections": {
-    "France": [
+    "France": [],
+    "Local": [],
+    "RH McDo": [],
+    "Concurrence": [],
+    "Inspiration RH": [
       {
-        "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français - Le Figaro",
-        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONDBfeVVCVUIxSGxBMjlwcGRsZzNiYy1oQlBwWXUzV19hUVp3a2M2R013Y2lhLVI1TDFxb3B2WGRsSkdFdzJ3dEUzUlhlS0ZESE9IcF8yZko1QXRObmNjZ1BubS1SMEFSSHE3SUFWbmRJR3doMzJpeXZEbmViR0JmaWloazk4R1JLZmctNV8wa2JqWk45Wk4xMlJvZlo4VHZsOVZFSFItUjZaVjkxclJUcWh1OUgyNHZQelZCQUc0Q3YzM18wZkVNYzZQdHZEdjVhZnRKeWV2TzFLaTlLaGszRDVNdGViWlBWNFVxLTdCM00tekNBNHpEWi10cndsbXRJWTlmTDliUGkxMDhmZWV6M25yZWIyaFdmWXdlTFZLMS15dHM",
-        "source": "Le Figaro",
-        "date": "2026-12-26T11:00:00+00:00",
-        "section": "France",
+        "title": "Développement collectif : le nouveau levier de rentabilité ? - Culture RH",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFYVZqNWI3MnBBeVhEVG1tdDZVTVlHcXM2Y0NKS1czRmVNeG1STk85b0phT3dYaFJ5T1FlVTg4QkxzUTlfOS1vM3VJcEFMMnlHU01MMlVkSkVENDNNMXRJYXFDa1YyX3BFNXJzV205TVprWXpMWWc",
+        "source": "Culture RH",
+        "date": "2026-12-28T13:31:46+00:00",
+        "section": "Inspiration RH",
         "sections": [
-          "France"
+          "Inspiration RH"
         ],
-        "query": "McDonald's France actualité",
+        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 50,
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "L’instant Talent, votre nouveau rendez-vous trimestriel sur la gestion des talents",
+        "url": "https://culture-rh.com/webinaire-instant-talent-t1-2027/",
+        "source": "Culture RH",
+        "date": "2026-12-28T13:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Le YACA ***** : Le Yaca recrute un(e) Chef(fe) de Rang – Saison - L'Hôtellerie Restauration",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ0M2VlpKZUp0eEg4NXVnamE4QnItZUY5cnZSWjUtb1ZSa3RaYWwwZ1R0SUw5MEhneWlNWThNdVlMVmpJRUZIT3R0X2Y2X2ZHTmYwMEU2cjdSRi1YNnR0QjBrYThPaUNUU21lcWJVZzFwcTdIeDFpQnFGU2ZRdmFTcnVRMk1mWXc2WUhYVVlhckt5cmFpejVKV2tzVl9iSFNyNFJYYUs4RS0",
+        "source": "L'Hôtellerie Restauration",
+        "date": "2026-12-28T12:11:40+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 55,
           "tags": [
             "impact"
           ],
-          "source_tier": 3,
-          "reason": "Actualité McDo directement exploitable pour la veille",
-          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "5 formations pour se lancer dans la création de jeux vidéo",
+        "url": "https://www.blogdumoderateur.com/selection-formation-jeux-video-332/",
+        "source": "Blog du Modérateur",
+        "date": "2026-12-28T08:22:47+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Inspiration RH",
+          "Campagnes créatives"
+        ],
+        "query": "Flux Blog du Modérateur",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 61,
+          "tags": [
+            "campaign",
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Tendances Formation 2027 : les 7 enjeux à venir",
+        "url": "https://culture-rh.com/tendances-formation-2027/",
+        "source": "Culture RH",
+        "date": "2026-12-28T07:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 63,
+          "tags": [
+            "studies",
+            "impact",
+            "newsletter"
+          ],
+          "source_tier": 1,
+          "reason": "Chiffres ou étude RH à vérifier avant publication",
+          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "8 pratiques de recrutement à enterrer en 2027",
+        "url": "https://www.helloworkplace.fr/pratiques-recrutement-abandonner-2027/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-28T06:00:29+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "LFSS 2027 : quelles sont les mesures en paie ? - Culture RH",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51YXhXbGc1Q2JNbG4zbkg1SnNBN0hxUEswTU1VQ0NrZWVlaXF3MlBIZzRidElzSmFHMGNNZlVuMUZleW1sTVQ5NkRNTlljYnlhSlBqSF9WV2czTU9CMV84R0stU2o",
+        "source": "Culture RH",
+        "date": "2026-12-28T05:00:36+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Formation 2027 : reconversions, CPF, quelles pistes ?",
+        "url": "https://culture-rh.com/reconversions-alternance-cpf-formation-2027/",
+        "source": "Culture RH",
+        "date": "2026-12-28T05:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       }
     ],
-    "Local": [],
-    "RH McDo": [],
-    "Concurrence": [],
-    "Inspiration RH": [],
     "Campagnes créatives": [
       {
-        "title": "Publicité TV : la marque alsacienne Stoeffler choisit l’humour pour sa première campagne nationale vantant le spaetzle - LSA conso",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQRWFYYlBHa2FXeUZSZHF6TlRGdUxqTy14MVhZaUxsajdzZFRTVWxDYkt6WnBIOEgyLUNXeDdBc21WaHBLY2V5TFd2X1czQk5MckJFQ1Y4Zk03bUpiT3c1YmJoNlZNdWM0NTk3eFpUQ3ZlNmd5Z2o2bkJvZGZrOENBc3ROMDdpNGdyLUJ4YlJmVnl5RUxicHFleU1rSFlLWWtuMUloQm9OX3lUZVZJU2J4VzYtN3BGazVGdnpWclpPbGpIU1BfVHZIY3lJQTdSbEU5RnFMS3hSa2RPUTZud3RNeHVHcnlVajhEWnZodG5IYW13NG9fQ3p0aEo5UFdKWklRaGdwSGxPZDhaSklNT2g5V0RUMzdqeTJ6eVBuZU5KNlRTWmFQaS0wMF9iNnFFZw",
-        "source": "LSA conso",
-        "date": "2026-12-26T15:53:00+00:00",
+        "title": "5 formations pour se lancer dans la création de jeux vidéo",
+        "url": "https://www.blogdumoderateur.com/selection-formation-jeux-video-332/",
+        "source": "Blog du Modérateur",
+        "date": "2026-12-28T08:22:47+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Inspiration RH",
+          "Campagnes créatives"
+        ],
+        "query": "Flux Blog du Modérateur",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 61,
+          "tags": [
+            "campaign",
+            "impact"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "OpenAI lance ChatGPT for Marketing pour les professionnels - CB News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWN5ZVhjcFV2aUxubVVuOGhZTWZ3cUFxTlBhcGVGamdFR0p3czhNWnRPeUVDMTZYZjl4SXVGdHJRWnhETVZ2OHR2Zk5QNFRXTUFIRmNYaXpwcFdCaTIwTDAwR0VVdUpRS3NSc2E3LXVWbU0zNllCZUpMelN2NkUtRE1HS0dzekpMQmg4",
+        "source": "CB News",
+        "date": "2026-12-27T14:55:10+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
         ],
-        "query": "site:lsa-conso.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "query": "site:cbnews.fr (campagne OR publicité OR marketing OR créativité)",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 46,
+          "score": 49,
           "tags": [
             "campaign"
           ],
-          "source_tier": 2,
+          "source_tier": 1,
           "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
