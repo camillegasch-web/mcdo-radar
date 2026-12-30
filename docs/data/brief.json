@@ -1,10 +1,56 @@
 {
-  "updated_at": "2026-12-29T15:48:34.639105+00:00",
+  "updated_at": "2026-12-30T15:14:20.650757+00:00",
   "sections": {
     "France": [],
     "Local": [],
     "RH McDo": [],
     "Concurrence": [
+      {
+        "title": "KFC Chine sort des chaussettes de Noël qui donnent des pattes de poulet à ses clients",
+        "url": "https://creapills.com/kfc-chine-chaussettes-pattes-poulet-20261230",
+        "source": "Creapills",
+        "date": "2026-12-30T12:39:48+00:00",
+        "section": "Concurrence",
+        "sections": [
+          "Concurrence"
+        ],
+        "query": "Flux Creapills",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 48,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Signal concurrentiel à comparer à McDo",
+          "angle": "À creuser : que fait différemment cette enseigne ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "C'est le grand rival de KFC : le fast-food américain Popeyes veut ouvrir à Perpignan, il ne manque qu'une chose - Actu.fr",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVhKZG1wUG1xU2RWSDN6UmdjeXBPWld6eHdqZ1hmSE5xTUdoQ0V1YWJVbXREV3NRN0NsVGpqT19YSW1rY25Nako2NURYWlh2Wi1NUWZQWXRwS2o2aUROdjhJRWJuMko4cUFHbDJaMXEyUElOR0tjR2k5eUZFanBmTXZpXzlKS3QtelZ3U2JsRFctUExHYzdCT29UYm92NE5mUHpfZ3BkeWNWYkRfT09PUDhlaTVWcDE3TDU4QWVnSkxGaGdULVp5Q2ktbkhTYTlod3B4aHpUSWV0eURrNDRZSkFUVGhWaWNzc1oycWdQTTUwQ3d6X01F",
+        "source": "Actu.fr",
+        "date": "2026-12-30T05:06:02+00:00",
+        "section": "Concurrence",
+        "sections": [
+          "Concurrence"
+        ],
+        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 48,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Signal concurrentiel à comparer à McDo",
+          "angle": "À creuser : que fait différemment cette enseigne ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "Après Burger King et Au Bureau, un nouveau restaurant va débarquer dans cette zone commerciale près de Perpignan - Actu.fr",
         "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMHdHY1FOUVhwN0RkX1JKZC10OS1VS0h1Z2x3ZG45ZnBUUHlkUzJPTHNaQmxVSFREXzc4WFBqbGprekFiRnZaYnM2Wl8xanJEbE9yOTRVTVE1dUgxRFI3YUdVb196b3ZQanh2b3Y0VEtQdFNmSmVKVndxV2tiZU9TWkZ5Q1REVE81Q3JzbXVIMkdSNFNKTlIxTE5FTV9YcmdwTEFnVmNFdGh3Mi0yUlhPblVjcHlpQlhzVEl0cmw3QXQxNUh2QnlGVDk1bFZQX3BMRUFtekx3UHAyTW90YVNIOVdyekl6eG40Vm5yY0drb2VDRFlERklYMlFPRQ",
@@ -31,6 +77,161 @@
     ],
     "Inspiration RH": [
       {
+        "title": "Les aides à l’apprentissage prolongées pour 2027",
+        "url": "https://www.helloworkplace.fr/aides-apprentissage-2027/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-30T09:59:52+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Tendances Management 2027 : les 7 enjeux à venir",
+        "url": "https://culture-rh.com/tendances-management-2027/",
+        "source": "Culture RH",
+        "date": "2026-12-30T07:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 63,
+          "tags": [
+            "studies",
+            "impact",
+            "newsletter"
+          ],
+          "source_tier": 1,
+          "reason": "Chiffres ou étude RH à vérifier avant publication",
+          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "5 bonnes résolutions RH à tenir (vraiment) en 2027",
+        "url": "https://www.helloworkplace.fr/bonnes-resolutions-rh-2027/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-30T06:37:57+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Test : quel personnage RH de fiction êtes-vous ?",
+        "url": "https://www.helloworkplace.fr/test-personnage-rh-fiction/",
+        "source": "HelloWorkplace / HelloWork",
+        "date": "2026-12-30T06:20:14+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux HelloWorkplace / HelloWork",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Facturation électronique : ce qui va (encore) changer en 2027 - Culture RH",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBra00yVzZrT21oeHpwMkNXS1JUUHdKdGtYT1hrM1llOW9sOWtPNEl1RkhNTGF1NUJ4YzJ3bC02MWVhNXlKQ2EybnRxbHBBcElhMW5HQ01QcndOWDJrZ3R4ZkQ0OA",
+        "source": "Culture RH",
+        "date": "2026-12-30T05:00:22+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 40,
+          "tags": [],
+          "source_tier": 1,
+          "reason": "Actualité sectorielle ou RH à qualifier",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "Workslop : RH ou managers, qui doit agir ?",
+        "url": "https://culture-rh.com/workslop-rh-managers/",
+        "source": "Culture RH",
+        "date": "2026-12-30T04:00:00+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "Flux Culture RH",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 47,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
+        "title": "À LABICHE AU BOIS : À LA BICHE AU BOIS – PARIS 12e RECRUTE SON CHEF - L'Hôtellerie Restauration",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnhvUlVXcm1OTm84NTlZSFprazlCR2pFRWQ0WTNUdDJsaFdhNGNRSFc0LWROXzcwdERkVXpVZkRqUHNfVmRJWnZ1cjBZQmdLcnVENk45bC1MUG9ZRkhmV1NId2IwYWhSNkR0aXgtM0ZtdFlpa1k1WDF5ZWE0SzNMWmw3NkVFX3gzOEtqNHFvOUwwZEhJQ0F0Uzd6aGFkYkdOYS1PVFJqSk8",
+        "source": "L'Hôtellerie Restauration",
+        "date": "2026-12-29T22:13:28+00:00",
+        "section": "Inspiration RH",
+        "sections": [
+          "Inspiration RH"
+        ],
+        "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 55,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 1,
+          "reason": "Pratique RH ou marque employeur potentiellement transposable",
+          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
+      {
         "title": "?? LA TERRASSE SEGUIN RECRUTE ! Nous recherchons un(e) chef de rang - L'Hôtellerie Restauration",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzlZcU1LdHhMYnBnODZRcG92YTJQTTA4anF5dmZOVk1NMDBYUkVTeVIxSV9BNFpjOVo4LS0yRHNMQXMtMzZMRmY0MVEyLXBJVXlEbTEybUs0V3ZXYjdXem5LbkJlcXItS3dZclRGc3Ezd3JtQlpJaXVGV0luYjhzQzdzTVB2STFFMURQd19fQXZfRlh6S3EySXNJRlFqUXk4R3dydmhPTk0",
         "source": "L'Hôtellerie Restauration",
@@ -52,162 +253,32 @@
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
-      {
-        "title": "Landing page Cahier de Tendances RH 2025 - Le Média 100% RH - Parlons RH",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96NEtLMzNxSE9hQWVLdmw0NC05Vlpuc0F2Q210ZkxoWFhVN2VMc3dsdnhZTDZXaGZHWHRZVTQzUVQtanlVdDM3M1FHRnVKbUZ0dG1PX0NHOUVpVHRQQV9ZSG4zcEl2U0g1U3hhSUdrS3pSdw",
-        "source": "Parlons RH",
-        "date": "2026-12-29T14:05:18+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:parlonsrh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 56,
-          "tags": [
-            "studies"
-          ],
-          "source_tier": 1,
-          "reason": "Chiffres ou étude RH à vérifier avant publication",
-          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "L’agenda RH – Janvier 2027 - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56RlUyektfeVZXc040eGtlYmlUTzNMR21jTHo0dktDTUpBZERmMEY4bE56WG1WN0p5SHp6XzN4SXVJejlUbHNhWWktU2xwb09jdDlpVDdXMXlKZw",
-        "source": "Culture RH",
-        "date": "2026-12-29T10:32:04+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Formation des salariés : pourquoi l’accès reste compliqué ? - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92X256S1h5c0V5LVpIc3ZsbXpfQ1loOWhVWThEa1BfX1VlT1h0NHRTZDhBRlBrSWVvOExUYW9WMXA1YUZSb2hTWklQUlJ0d1JhUTRKNzVGY3lmcWFqbGlOOXdpb29GcnF4dVE",
-        "source": "Culture RH",
-        "date": "2026-12-29T10:01:27+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Jours non travaillés (JNT) : définition, types et impact sur la paie - Culture RH",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2NldTMWN6RlNYdk5PbWJTc2dFVkZlVmFvbWEtRENzWmNyWkNwQmw2bXBBNHlYeVh0akdFZDhrRjAySjRMNGRYaFlRQWp4blJLem1MeDE5d2Q1X3VyMU9GVDU4WW1HWVF0QmJfbmgydjRaQmw3bmgtYzZpdW94QQ",
-        "source": "Culture RH",
-        "date": "2026-12-29T09:57:27+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:culture-rh.com (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Aici: L'Hôtellerie Restauration — Recrutement Pa?ii: Espace - L'Hôtellerie Restauration",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREJwdjREMkphWmRYRllkX3I0ZUxrZEZxVzZNTHpZWmxyMjJJbUw4R2dRYjZ3VUNHVWo4T1hhckN4bUxNVWsyTzFUR0xTMER0aW9Tb3I4bDZtRm0zUWFEZlVtVUY3cWgyTVdLNlY1Z2tJNzdOc2ZROHFoU0ppdVQ1c0o1YjA2Wlh0a2xENUE1N0F2cmlRcnRENVdETkxGTXJTLXVCNWVMSF8",
-        "source": "L'Hôtellerie Restauration",
-        "date": "2026-12-29T09:56:02+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:lhotellerie-restauration.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 55,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Ce qui change pour les RH au 1er janvier 2027",
-        "url": "https://www.helloworkplace.fr/changements-rh-janvier-2027/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-29T06:54:22+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "10 DRH qui nous ont inspirés en 2026",
-        "url": "https://www.helloworkplace.fr/10-drh-inspirants-2026/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-29T06:34:54+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
       }
     ],
     "Campagnes créatives": [
+      {
+        "title": "Ciblage, créateurs, KPI : comment faire évoluer sa stratégie de publicité vidéo, selon Dailymotion Business",
+        "url": "https://www.blogdumoderateur.com/ciblage-createurs-kpi-strategie-publicite-video-dailymotion-business/",
+        "source": "Blog du Modérateur",
+        "date": "2026-12-30T06:00:31+00:00",
+        "section": "Campagnes créatives",
+        "sections": [
+          "Campagnes créatives"
+        ],
+        "query": "Flux Blog du Modérateur",
+        "channel": "RSS direct",
+        "type": "article",
+        "editorial": {
+          "score": 46,
+          "tags": [
+            "campaign"
+          ],
+          "source_tier": 2,
+          "reason": "Idée de campagne ou dispositif créatif à explorer",
+          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      },
       {
         "title": "Lidl dévoile un faux sextoy pour prendre la satisfaction client au pied de la lettre",
         "url": "https://creapills.com/lidl-pleasure-faux-sextoy-20261229",
@@ -251,31 +322,6 @@
           "source_tier": 1,
           "reason": "Idée de campagne ou dispositif créatif à explorer",
           "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "5 formations pour se lancer dans la création de jeux vidéo",
-        "url": "https://www.blogdumoderateur.com/selection-formation-jeux-video-332/",
-        "source": "Blog du Modérateur",
-        "date": "2026-12-28T08:22:47+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Inspiration RH",
-          "Campagnes créatives"
-        ],
-        "query": "Flux Blog du Modérateur",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 61,
-          "tags": [
-            "campaign",
-            "impact"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quelle mécanique créative appliquer à un recrutement McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       }
