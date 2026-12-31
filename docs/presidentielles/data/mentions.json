@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T15:14:44.373241+00:00",
+ "updated_at": "2026-12-31T15:19:17.391001+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -8,7 +8,7 @@
    "family": "Lutte ouvrière",
    "bord": "revolutionnaire",
    "d7": 1,
-   "d30": 40,
+   "d30": 38,
    "daily30": [
     0,
     0,
@@ -16,7 +16,6 @@
     0,
     0,
     0,
-    2,
     1,
     1,
     0,
@@ -37,6 +36,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0
@@ -76,7 +76,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -96,6 +95,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -127,8 +127,8 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 25,
-   "d30": 282,
+   "d7": 14,
+   "d30": 277,
    "daily30": [
     0,
     0,
@@ -136,8 +136,7 @@
     0,
     0,
     0,
-    4,
-    12,
+    8,
     6,
     14,
     22,
@@ -145,7 +144,7 @@
     47,
     23,
     16,
-    9,
+    10,
     13,
     15,
     5,
@@ -153,15 +152,22 @@
     13,
     11,
     6,
-    12,
+    13,
     4,
     2,
     1,
     1,
     3,
-    2
+    2,
+    1
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVUxOU1FWWFRnOE1GeTJ3MTNwdDdxRjlQSUMzM2w4TTFhMG9FR1g5azAweGttdTgzU0ZNWm12X0dBTzhWTU9IQUsweVByZWRfOW5PRklPamxoQllmQi1rLWdOSEdHVzRJTWhLU1JuWnR4ZF83eWk5MkZBaWJqQ1g4djZXWjNoaEZXUEpLdDhvWlRYblNZVkJZcHRqLU43WjYwNDFvd2plQ0taUnZ1NTBnUnpqQS1hTTNhUWpkdXJQTmF0NGU3UFhXWno5RVJSZGlqWHV6NHlob3M",
+     "source": "RFI",
+     "date": "2026-12-30T23:14:00+00:00"
+    },
     {
      "title": "L'ÉDITO POLITIQUE - La bataille pour le second tour entre David Lisnard et Jean-Luc Mélenchon toujours d'actualité?",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOV2RzRElqSWZBcTAxVTB6NjdNOW9Dd00xdi1GaTBvT1ZaSVVIcFJzOWxrVWROdmtPY3d1N1BsNVVVeTBwbUd3R1dpeEd5V1IyekYzQzdFaDRBaUlKV05leDNXZ21uVU1zR1NZVFBJNHZtOWRwMjZTTWd3LTRlQnM3TTlmVnF0b191Q0lxSDdoN2RFNmNVdll4R2h5ZFdGeHNIYUE2UjQ1S09LOVhOUzNJYW9GY2tpTWRCT1ZKTjhWS2dDY0w0V0I1LVk4SFl0QV9JZUw4WmpmOVBwWWpCNkhjckg3VjhsTGpTd21iczNnekdUVEl5TDkyajVQczczeVV2",
@@ -173,12 +179,6 @@
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMlIwLUZvdVN6TDRwYloxSmtoZTMyd2FaM3Z0TnVEUXpyeGt2QUpyb1VTZmtDNGVaR0RBdWMzYkhMUUpDZmdSRXFfUEJZWkhuZDk3YlZ0MzhCUDZMd0ZkZ1c2bVFteFRIT3VzLUNueGlGT1FxaG5GMG9DZkdoTjA3TFZiZzdOSnBMRUlxLTN2MDBLNmowTXJDSmg3Y2EwUGJJMzVkUmc1Y0pieVhfMzU3Mjh3aGdaTnZSaGhFbG9pUGdHQU5MLXlBRU8tN0pGcFFFd2RQLWZmS01ZNHdaQlFhS25EWlQ4Y05XZWc",
      "source": "BFM",
      "date": "2026-12-30T06:01:42+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
-     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxObHdneUV4TFpIS0xxeXdTTkVFTDV0RjdOME4tMGdSRDJYNUxWbDdIR2FKaFpDNGZvV2lSX0RPNjdTWEZscHdzaVU1WW1KUE9mdFpBVDNwSHZTSHFCN2U2SnhGV0pHZ0J1cjRUY2k5UkF6TkxId3l0ZV9DWjV0amtVZ2hGTGU0bkZySzhxZ2pwRlZqV1ZTd0t2ak9keTZYZnNRTU1mNUlWWDF4RFlTNV82aGNiODZpWDh3ZkpUZ1FoQTNFMVFfTExJZy14ZE5pQnF6Mjcybzk1ZGNVeHRLNFBrRkdnbHBLMDk4djZZbE9XMFBzLVNZMU9HUUJiU0l3eHd5bEZYMUpCaGhkc0xmWmpYLUJiM1FmVTdTN3FJTzBVUTNNMVlCTWc",
-     "source": "Le Parisien",
-     "date": "2026-12-29T15:02:50+00:00"
     }
    ]
   },
@@ -187,8 +187,8 @@
    "name": "Fabien Roussel",
    "family": "Parti communiste",
    "bord": "communiste",
-   "d7": 1,
-   "d30": 44,
+   "d7": 2,
+   "d30": 43,
    "daily30": [
     0,
     0,
@@ -196,7 +196,6 @@
     0,
     0,
     0,
-    2,
     2,
     1,
     0,
@@ -219,9 +218,16 @@
     0,
     0,
     1,
-    0
+    0,
+    1
    ],
    "latest": [
+    {
+     "title": "\"Il y aura bien un bulletin de vote Fabien Roussel au premier tour\" de la présidentielle, assure Ian Brossat, directeur de campagne du communiste",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "franceinfo",
+     "date": "2026-12-31T08:37:27+00:00"
+    },
     {
      "title": "Frappes à Cuba: Fabien Roussel, candidat PCF à la présidentielle, dénonce \"une déclaration de guerre totalement illégale contre Cuba\"",
      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxON01RX21rM3VHRXVCVEtHMGVBZVZPTG9kdmcwQnZNUUgzcGRvWDV4cklDM2g1T2V6TlJpYWRpaHdfSVd4OU5vcXpfMks4ei00WEZSR3F0cDFBU2VHNlA5NWdKR0RodjJsenFlY2g3YmNMR2dJXzliUXNHSTdRS1c5TlU4NnhfVGJEOE1sVThLQV9YdUdrcTNodV9KRzN3X2J1MmdYNkEtT05QclpzYkQ0ZUhqS2dEelRzajlHbjlSWGhQZkdZZ3FIeWdfRkprQ2l0TDhpcUFwOTR5aHFuWXRLbzdmZGxJRVdQVFRPNTRnZDdUclEtd2NHWFRVcU53TmhnR1R6dGVkXzk5aExWY2lBU0RrWFBhUnk0MWZfRWVJMFJKNmNrRnFQbkVZRkZkQ2c",
@@ -233,12 +239,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNER5Smk0emItOUpwVFJYRUpVYzBvLXRXRldyMm84QS0wV1V1X2g2NmRHN1JkdEJ4amFWcmtmZ3FUVGVRblZyMjNGODVYSnc5R3RBM3ZJVWRzQTctdXRZZEdtUkEyaXA0UEVRWU9OUExQbWFaVnV0Y19McUVCMHpXYjdIOXkwNnpKbThndEljelRMdlpKZnhld1pqdHotU054WE5YX1hlWGc1RzQ",
      "source": "ici.fr",
      "date": "2026-12-23T14:57:56+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : qui est Fabien Roussel ? Parcours politique, prises de position, dates clés... tout ce qu’il faut savoir sur le candidat du PCF",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMVo1RnF5ZncySXlyem1lNlhTX3hUcnpiSzNUcHI5Q0kwMXJqczZWaVVLcW82ZjQ1aXplUmk4U2Y0RFpMNkEyNUhVRWl6RklmSkUxa3hxb0IzSV9XZG1FZEdlU1pEUTR3NzNlbHlQWW84My1telV4U2E2WEQtN0RueFpsa3R6RkhIQ0pmMC1mWVlIMnhLbXU5Wm1ZUzZEdjd4bzNYdmlUa1NGZ1QzMktNZ2J5WGxjQnBVbXFjSnE4S0J5RmJfeDBVcEpQb2t5LVNFN2Eyby04Zl92eHQ3TEwzR29zNHF2ZlROQnFaZHRrX2tJTG4xYVJIUFdpUDlSOEUySHJ2QXdyM0NXYjItRmZuUnRIWlpka3M",
-     "source": "Midi Libre",
-     "date": "2026-12-22T16:03:00+00:00"
     }
    ]
   },
@@ -247,8 +247,8 @@
    "name": "Marine Tondelier",
    "family": "Les Écologistes",
    "bord": "ecologistes",
-   "d7": 2,
-   "d30": 46,
+   "d7": 1,
+   "d30": 45,
    "daily30": [
     0,
     0,
@@ -256,7 +256,6 @@
     0,
     0,
     0,
-    1,
     0,
     0,
     5,
@@ -276,6 +275,7 @@
     1,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -307,8 +307,8 @@
    "name": "Raphaël Glucksmann",
    "family": "Place publique / PS",
    "bord": "sociale-democratie",
-   "d7": 16,
-   "d30": 145,
+   "d7": 15,
+   "d30": 140,
    "daily30": [
     0,
     0,
@@ -316,8 +316,7 @@
     0,
     0,
     0,
-    5,
-    4,
+    3,
     7,
     8,
     9,
@@ -339,9 +338,16 @@
     2,
     2,
     5,
+    1,
     1
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : Raphaël Glucksmann visite les urgences de l'hôpital de Melun",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNHB4YWljNVhQcU1nVVl4bzlBNTBVbHRLYUpCcjZ5ZXJCLVpSSmw3MGpvWjhSQnY0NG0wUXlWSElyY1JQU2g1OGNRMHdEalpDeUNsN21GckJNOHV0M0l5aU1nSXc4VDhnckN0RE1RbFZQSXdjMU1UWG0xWU5FOWNUQXViV2ZVeENPTG5YR1ZXdVJmd0dZRW9Ha1dlZ3lrWnMzVk1zMkJIYno",
+     "source": "mesinfos",
+     "date": "2026-12-31T07:22:00+00:00"
+    },
     {
      "title": "LIGNE ROUGE - Ambition Élysée: Raphaël Glucksmann, la fabrique d’un candidat",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV25NNzlOLWIyWVc2RkF0UjhuUlVtVDRydFcySzRINDR0ZU53TzRWRm1fVngxdk9vbDdVT1A3RHd2OFUzY3l2UHg3Y3ZkLUtVb2JlcFlGX2hYMWxPTW9kTkNjaVdXdE9vTV9FYmg1LTQxcVBxV0tRRVptMXJ4TlhvSG1kSVNGV20weURRQTNQQ2ppZkV5b25yUVVoU2pIdk9qQ3FobFFyTXBZSXQwUU5kbU1uN2tLYjdQSV9lUTRtaEdzWGFneVhhY2FkTWFJMFAzdGc4UHc4bHIwdjZnZFY1M0FZLXdjNThxU2JoTA",
@@ -353,12 +359,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNandJT2I5ai12S1pudFNGb1J0bUlaNTVicUR3OW15Z3RPYUxHUkl4ZFA1Zm9SalVYR0FhVzZOWjgydktvemVxdm1ZbmtjeDZpSVg0TXNkZm4xUTBQU2Noa3g0aEhEM3NIcDA0cFdpWko2ZlQtelF3QzNBYVdNTUd0bzQwOWVYdndDcEpoZ2lFMHluVFc4elRnUUJMV2lfbnNWLTRUa3ZQREpIVVIzSm5oOEdfWmpNTXBjN29WQkpya3BJMnZ0RF9aa2JvLVFHSjZCU0R3QkpSY1FmbFl5OVlxbTdlRzhDX0hmeHJISXNYTjF4SlM2YjhLcGo3a1FYVVdlLXhvOGxLdnNGNHl4MlcxU1RRUkJ5VjM2NEhMZFY3Mk0xcnBYUWFVRkp2NUh3U052UFFXQVBrWU4",
      "source": "Ouest-France",
      "date": "2026-12-29T14:43:25+00:00"
-    },
-    {
-     "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
-     "source": "franceinfo",
-     "date": "2026-12-29T09:47:32+00:00"
     }
    ]
   },
@@ -367,7 +367,7 @@
    "name": "François Hollande",
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
-   "d7": 30,
+   "d7": 29,
    "d30": 72,
    "daily30": [
     0,
@@ -376,7 +376,6 @@
     0,
     0,
     0,
-    1,
     0,
     4,
     4,
@@ -392,16 +391,23 @@
     3,
     0,
     3,
-    4,
-    2,
+    5,
+    1,
     8,
     5,
     2,
     6,
     4,
-    3
+    3,
+    1
    ],
    "latest": [
+    {
+     "title": "Derniers vœux présidentiels : en 2016, François Hollande face à une « période où tout peut basculer »",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVmFRNVZSZmtlV3ZCTTNCei1odVpFT2VQNjlCUjZZaS1YazJtaDNDTkkzeTFidF9NelRjSF9FNEx4LUc1NVd5YUo5bTljRmN0ZU9RT1R5TG9aWi0tUUY5aWxFak84SnN2MEwxa1ZheGFMMkRla1hLeXdLZ2puUVdBdWlpSVRsMDEzRVVhMU9iTkdjWVAwTVk1N3NZNFI2b2szRnhOc1c0TzBKSVFhMk5kem5UNDJuTHNlSnJpSjJJeGtMcXBzdm5lX0pqb2l6U3RiY1drWQ",
+     "source": "La Croix",
+     "date": "2026-12-31T10:39:27+00:00"
+    },
     {
      "title": "Présidentielle 2027 : François Hollande, la tentation de la revanche",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2phMHpzREtiRXh0cDlkM1lMYktXTEpoelp2X2JSbFUtNWhVX3NIak0zX0hzeFh1N1BzemNRMUI5cE5xbVYyc0hfUW9YZ2QyT1RJLV9iU2FhdURobFNZeVhlRFR4bFRtRmpoM0dHQzYzVjJpUHI1SzBoTHNheG5VaEpETC1fWmRxa0hF",
@@ -413,12 +419,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUxrN3NPRlNPanhUMVJhWExCTU5VOTRGcG0wTEpwVzVhWGttcTZhNDkwZ05pN21ncnVGNTd0eEltMy1ZMHZOT0wxM3J3MDlQbHpxc0J1VU1mRTBsWU5Oc1d3NWZrcnN4clFjeEZMbG5jMjJGSjNMRFVTZmloVEctSVVvZEY0WnA3V3NhUWVzWmN5UlBaZGRPZ2wtZHZNajVhYjZmcw",
      "source": "La Croix",
      "date": "2026-12-30T03:00:20+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : François Hollande, du scooter au turbo",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHJLU2E0cFAtNWphVnpzNlJfVGktUU9nQjlPNmsycXlVWS1BX2V0dFdWOVc4aUpqSVdXX3VKTl9oT2ZoM1pHZlpBT0QweW9paXRNYUJyckhseWJMbVlIS0JaODlEMTZHQnN2SThDQ1hPZmduV0FjeE42a2RMbl9WU2s3MnBfMElETk95cEdB",
-     "source": "Le Canard enchaîné",
-     "date": "2026-12-29T20:00:00+00:00"
     }
    ]
   },
@@ -427,8 +427,8 @@
    "name": "Gabriel Attal",
    "family": "Renaissance",
    "bord": "centre",
-   "d7": 11,
-   "d30": 91,
+   "d7": 4,
+   "d30": 86,
    "daily30": [
     0,
     0,
@@ -436,29 +436,29 @@
     0,
     0,
     0,
-    5,
-    2,
+    1,
     5,
     10,
-    4,
+    5,
     2,
     2,
     4,
-    20,
-    4,
+    21,
+    3,
     2,
     5,
     5,
     4,
     4,
     2,
-    0,
-    7,
+    1,
+    6,
     2,
     0,
     0,
     0,
     2,
+    0,
     0
    ],
    "latest": [
@@ -487,8 +487,8 @@
    "name": "Édouard Philippe",
    "family": "Horizons",
    "bord": "centre",
-   "d7": 6,
-   "d30": 140,
+   "d7": 3,
+   "d30": 138,
    "daily30": [
     0,
     0,
@@ -496,13 +496,12 @@
     0,
     0,
     0,
-    3,
     9,
     18,
-    15,
+    16,
     7,
-    6,
-    5,
+    7,
+    4,
     1,
     9,
     14,
@@ -519,7 +518,8 @@
     1,
     0,
     0,
-    1
+    1,
+    0
    ],
    "latest": [
     {
@@ -547,8 +547,8 @@
    "name": "Bruno Retailleau",
    "family": "Les Républicains",
    "bord": "droite",
-   "d7": 7,
-   "d30": 84,
+   "d7": 6,
+   "d30": 81,
    "daily30": [
     0,
     0,
@@ -557,7 +557,6 @@
     0,
     0,
     4,
-    5,
     3,
     8,
     9,
@@ -572,33 +571,34 @@
     5,
     3,
     2,
-    3,
-    3,
+    4,
+    2,
     1,
     1,
     1,
     0,
     0,
-    1
+    1,
+    2
    ],
    "latest": [
+    {
+     "title": "Du clan des \"Vendéens\" à François Fillon : qui sont les \"gars\" de Bruno Retailleau derrière sa campagne pour la présidentielle 2027 ?",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSi1SckNGRVltN1IwQllXMDBNMFlKLS1ESEJodW56bWJNMm1kUjJja09OV0RoVXloSnA0NV9kcTZnVkJMYm8yNGprX056NG1WTjRlT29kSEJqd3hVcTlLWXZtUkxCSW1INmFZMzV3VVRmTU1INTZYZGgzbzhXNWFYX3NDVElTN3lpMlRxNjJ0MkhOWUNvX3VwM0NFTzBIREd3ZFNmNXlVRXB6bTduUGFJclE5V0ZNSm04aFppVjFQekF5TGtXRDJOQWQ4LXozY05vcDM5S05ZTnJkYm50SWNMWF9QNHNEaGpzODZKTmNUTFNpaWFQcXlscTluOVc",
+     "source": "RTL",
+     "date": "2026-12-31T05:45:00+00:00"
+    },
+    {
+     "title": "Bruno Retailleau : candidat jusqu'à quand ? - 30/12",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcERZZ1JodXNNOXFTcmcxQlo5RUVLdDFpdUdVRGFWdml4dUxQUEdvRzNMajNGT1RnMEpDY0prOUNyTzcxWkhsVnNFdVd1a0xpNlRUd0N4T0szRFNDaWdMYjRnSWhtdWlVVjhYNjQxaU1FZ1B2MmdrVjNXand3YnIxWWlNMVBjdWxHeFM3cFhER3RENkRyY3BPMEFzQndLSlB3SWZoSzlDM0RBakpXWVhsNzUzRTNrdTRDSENnMGxzT3M",
+     "source": "BFM",
+     "date": "2026-12-30T19:57:11+00:00"
+    },
     {
      "title": "« Je me suis trompé » : les confidences de Bruno Retailleau, prêt à renoncer à la présidentielle de 2027",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjktNWFlRlcyZFI0X05sRUh0b0ZkZGpqdFNlY1ZQUHVWWG51MS11MDMxaVVZb28zU0tmeS1BSVdCdDBmeE12WkpXaXZzaVdFZmFrbTd1V0VGUUNMRUZIaWhaNHZWQjYyNF8yOVFoMGg0VTZKcFNaQUVzZGRrLXBpSHFCZkFsTXVIVnBVQklkamlGRTJ6MXdSc3preFB6WnhxUkJXZjMxOTJxNVk",
      "source": "Le Point",
      "date": "2026-12-30T12:15:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSlIteXdPTFYyTHZ5SGx3bUI0YlFJTTUycWZTN2xINW9qcmtoUGg4cU5CbVVneVRWaGZBeGd5RnJQejJWVURCaDI4RDAxVi1EbExxeHhkN1JfRVJidWRPQk5BVG1BTHY3RTVHbHk2a0lkc2xBMlUtcnJ6ZVBrbFhPYVBFRmtXUm1IemRuZXFsNHRBQmR6SThfdC1EeHZUWjh6NWVrbDEwSVFELU1nU3lHeFFmemVoVjRqSUJjbzZuV1g4OEljdFpTRWFXcDZ4bDFDN05vcTlEZno1V1Z4MDBObDRzQUtJSTZWVjdYRFhfNEJmeVdqbjZyMEdDNA",
-     "source": "Le Parisien",
-     "date": "2026-12-27T04:30:00+00:00"
-    },
-    {
-     "title": "Primaire de la droite et du centre: \"C'est un peu trop tard pour pouvoir l'organiser\", estime Jennyfer Haas, soutien de Bruno Retailleau",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQR0xDWVVZNzVjckFCVl85UnZsU1VSMzJnaXlyYVJmN3ZCTTBwV1FWaHNJLUU0U1MtN2lpZHd0dlpHVVBLRTN3S2lqazBvaDdCUFJyYWM5T2NmNUluSlkyQXFLVTNOR1E0YXJXSC1jdWl6cThoLW10NzVnMkRZazZfQ1QzYkt3akR4NjhsNzNSRlVhVzNFM3ZQcjV1ZlVDTE9VdjRCMnV5b0NNYmhoVWozdUtCU0t0eFAydFQtZnVSSGx4Ty1xN3FndWdZaUFST2JXQVJaRzl6NlNKR0ZjOUdrSTAtd19uODRoeGRNcEpYOTlzajQwcDZXLUl6VHZPUzlhNlVjS1VURFp2RUt2QlNYREpNNnJMYnFKeHl6c2swZVZpeWduZGJxWldmeXRmeDQ4ZDdKSHU5VU4wMFk",
-     "source": "BFM",
-     "date": "2026-12-25T17:26:12+00:00"
     }
    ]
   },
@@ -607,8 +607,8 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 52,
-   "d30": 569,
+   "d7": 49,
+   "d30": 572,
    "daily30": [
     0,
     0,
@@ -616,49 +616,49 @@
     0,
     0,
     0,
-    9,
-    39,
+    37,
     26,
     29,
-    49,
+    51,
     23,
-    60,
-    63,
-    31,
+    62,
+    64,
     30,
+    31,
     34,
     25,
     11,
     35,
     26,
-    18,
-    9,
+    19,
+    11,
     9,
     3,
     4,
     4,
-    16,
+    17,
     9,
-    7
+    7,
+    5
    ],
    "latest": [
     {
-     "title": "Lignes rouges et candidature de Lisnard : Knafo répond à Kasbarian",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLTg4WG1qWUlEeS1fNnVnOWRqS255U0xueVk2LUwtUDhzQjFvTmVOeVBkNVNJNlYxOEZKb1RkTzc5Y2tncWV2R3AwdjZQdzhyWkJRRmpxU2hieWJuTHEwYV9GeHpCSm45Tk4zRGc4dHZwR1NvWTVvTTZ6OFNLSHYxTEVDdmdBbmVIWkItMmJVdFFWcUVodjdROG5nbnNKM1d1Mjc3SDltQ0FrZldWWk9aRXJ5ZmpLTHFiMFEzSDNoSFRtMHFxWE5oZEo4R2NIMFJoQ1J4VmNJUDY3RDhWTG12NjMwUmZlNDd0X051cXR3",
+     "title": "Présidentielle 2027 : « Le moment Lisnard est déjà passé » selon le député RN Franck Allisio",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbHNnUGNFQ2ZicmNpT2FzVFk2S3J6NEp5bTctWnNmMzNNQ2ZwdWd3dEstWDJGVkpmdWNVR0hpMmx2cXUzZjFTVlluNVQ1OXRzVHd4cjJMRXpRYk83U3ZpM2ljOUd0cXZFSDBhU05LLUo3WXlENlZuVncybUc4SmhkSDE1N3V2ZEE4OFN4YkVBNnBjclFMNlJUQzA1aDJzRk0xSXRCemNwZmRkNXdhVVloS3NXZUI3Zmo3OEp1UWJmemlvbnpSYzlveHRSbGo1UVNGWWVOTVhxcFhyTnRXd2ZPRUZMTlg3NU83Wl9RSGtYc09pNC0zQ3hMdDhtRkdpcUw3SldNdG1OekFHTDA",
+     "source": "Le Parisien",
+     "date": "2026-12-31T10:22:49+00:00"
+    },
+    {
+     "title": "Présidentielle : Le Pen et Lisnard jugés les plus aptes à redresser la France, selon un sondage",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUNjSUZGT3V1N2Q1V1lQQXUtSk1OanRDdXpKMXB1cnJMdGUwaTZkOHJMdzl0dm9pcGVVMlZMeVEwM1BYQ04xNGFmeFpsRmZxc2VkNUZXR2pRTnRaNkM2THBBMnVaVUx6VnlKR1poT3p2V2x0Y01lS19oV2dKai1sTDIxb3B1TEN3bjB1cTdkXzRBTzVqR0h0WE9raU9rSnkyaExKRVlLaUNsZmN5OVpocXo4b295Zl9Ud1NIRFZsWTJKVnpMUkk0LXFn",
      "source": "lejdd.fr",
-     "date": "2026-12-30T10:10:10+00:00"
+     "date": "2026-12-31T08:56:26+00:00"
     },
     {
-     "title": "Présidentielle 2027 : «Le moment Lisnard est déjà passé», selon Franck Allisio (RN)",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzhudkp4VTRQaGRKdHRrTm5BTWhYOENvTTNGdnZVQ2o4UE1oY0xfd2VpTGxhc2xtV3NHVUl1N2ttS0dhZnhyX0ZOcXYyLVkybzVRTWN5VmJ2empkQloxeGdGX1dpa3o4bFJacnVYa0NJQlNQbklmLXZhSlFDTjNNcUpxb0JyX0xCTGlacjI1ejVtZ3JKR0ptSy16OFkyRE5xSDhPZjUwUWR0TUJuZUdaVWtOTnRMXy14VC01bjk1dEZVYzhCS2RlY2pmcGtLMmlD",
+     "title": "Après une «mauvaise» année 2026, les Français comptent sur Marine Le Pen ou David Lisnard pour inverser la tendance en 2027",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdkNhX3ZHZUxiWEhucDFiOGxWdDRjWFRqRzh1YnhXUEdvT05ONUNPVVdyWHBhS3FFX3ItOUNrX2xxa3I2ZzhBdER1cHdGc21rZVlYY0tnWENyVTBKZWJSdjVwTmpNU1g1WFJhWVByVl9hS3htampGTW9CZWVsUlUwd2lvdllEWG1UMUgzNEtDT21OelNaTXI5NFN4aENGaWZJdlkyQXM3LVpCaUtJU2FjTlpQNFlqY0w3cHUybk5nQi1nYmZOYlI2LUwtZlNoTUFnTFgtS3lhYWlvbXdPbjFYT2duVFBLSWkwRHhVd1QtZGhHODlxMDA0RDZDOVY4WTZ4eTlSaUNOU05jWXRURVY4bVpwaEZLVjg",
      "source": "Le Figaro",
-     "date": "2026-12-30T09:05:04+00:00"
-    },
-    {
-     "title": "David Lisnard, candidat à la présidentielle 2027, propose de rétablir le septennat \"renouvelable une fois\"",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeDQ3NnhDTm9QNFo4cTZILXhJZkZSNWI4TmwzMmE3dE16dWtLVmJEempXM3BRNUpZcnZocmtCZmZpQVJzQ0Y4aVBmSVRYNkhsamJtcVdVRkdmUEpHcGxaZkhQbnpTbS1yaEQzdGdkWE9GV09ocC1VMkxrbjJWTFhpNDFzUzNvMHNfcUFSOGh4UFJZU3FBWUVKUDFpZFBEVXd0SlBHQmpNeW4yaldXeFAwNGpTdjdWZ1VNUERJUlFMOHdzanNnSVZqRUwyckZndU5DSW0wQkIwV3FnT0liejc1RUFWa29NVjh1d1lJWHBhWFd0S19JOFozWXFUZ2NxVG9LMjBtdEVpZW1WbVFBT3MxYnBpV2s",
-     "source": "BFM",
-     "date": "2026-12-30T08:59:44+00:00"
+     "date": "2026-12-31T06:00:05+00:00"
     }
    ]
   },
@@ -668,7 +668,7 @@
    "family": "Divers",
    "bord": "divers",
    "d7": 8,
-   "d30": 64,
+   "d30": 62,
    "daily30": [
     0,
     0,
@@ -676,7 +676,6 @@
     0,
     0,
     0,
-    2,
     6,
     0,
     0,
@@ -699,7 +698,8 @@
     2,
     4,
     0,
-    2
+    2,
+    0
    ],
    "latest": [
     {
@@ -727,8 +727,8 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 30,
-   "d30": 346,
+   "d7": 27,
+   "d30": 339,
    "daily30": [
     0,
     0,
@@ -736,17 +736,16 @@
     0,
     0,
     0,
-    6,
-    39,
+    31,
     16,
     17,
-    44,
+    45,
     19,
     20,
     14,
     16,
     31,
-    36,
+    37,
     18,
     8,
     15,
@@ -759,26 +758,27 @@
     5,
     4,
     4,
-    7
+    8,
+    4
    ],
    "latest": [
     {
-     "title": "Marine Le Pen attend la Cour de cassation avant la présidentielle 2027",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaEx1RDViZ0VQWnV0SC1XSzR3S2dIQ3JSYTdMLV9VUGR5NlNLamphNTZJMU1zelp2WkhzNjNCeTc0eXRPU045RHNuS3dlVEk3QVp5MXpqR1Zob2dldnZwZ3VVNkxoQXF6em1Oa0s3cnctTkVMSXZIeC1YWkk1eXphSGxmMjFKODhSVkxJbTNzTmN5VDFrTmdnTXhpdlRCTk9zejFRbHhTZXBwY3JEYXFRak9nOUVwX0RWUk5ZYkJRbzZkN19TUG5mSUJZNE45RjFkS3pRVUFscG0zQkMtOGJzX1BZOVBIZlladHZHZ3ZuRnBwR2FpOXhEblo3RGF2N1FSeHV5SGh3aE1TcDl2MHR3bzc1bFNpUV9Hcy1uN1gxUFhzUQ",
-     "source": "Nice-Matin",
-     "date": "2026-12-30T08:28:00+00:00"
+     "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+     "source": "Le Monde",
+     "date": "2026-12-31T14:35:15+00:00"
     },
     {
-     "title": "Taxe «émeutes» : Marine Le Pen propose d’y mettre un terme en cas de victoire en 2027",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTFIQy1mdFI3ZTlLaEFBazNiVndFcW1ENEI0bTcxS1hnUzc5TDhqY0I2X1gyS2UzUjQzME0tZ21mOEwyOXBHcjhhbDljVGtmLXJXMW5kaF9YMUhfXzNvOWYzMzNFRXRIVU9KTGRURmlrWXp4eUYxWHV1elRYbFhrZXhlak5QVTQ4MEg0VjNMV1RsMkc5QzVTY0RyX09CazNfV0JqVU5jU19aR1ZabHg4NkllT3EzWk5LWjdr",
-     "source": "CNews",
-     "date": "2026-12-30T07:56:56+00:00"
+     "title": "Présidentielle 2027 : un tiers des Français pensent que Marine Le Pen pourrait « améliorer » la situation du pays, selon un sondage",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNc0NQbGRqMGdrbTlEYklNaVNTRnpzZGdMZzJsUTR0dEsxM3lfRENSN2NTaUdxa0gzU29CaVN1bjdjaTBlSEVOMTVCeHRLYmhqSjZ4N3FtVmM3eVBQRHBRcTVuRFNBal8yMGtnTXVQOGtwbm9lTnVjTVVURXBmT2ZXVnVuSlhFUWRSN1pHQnhXVXVDeTR2eDVra0lNSjA3ZnFXM2puVWhyN1kyMVVfZjE2cUZuMXVuNzZGNlZHdG80ckxWVmI5UVU4UTRRT2NBbmNiQW4xQnQ4aUJSdzdQSmVrS2d2TmpsY0c0eHlsaE15N2kwNzg2MzdtZENMa2FKTEZPdVB3dnRPemdWc1YzVTRONUxselBUb1A4b3dhVXRRTEozRHZtYjQ1b053LVdSY3NteEFMb0pmZWRJZXB6ZGc",
+     "source": "Le Parisien",
+     "date": "2026-12-31T13:51:36+00:00"
     },
     {
-     "title": "DÉCRYPTAGE. Présidentielle 2027 : Marine Le Pen séduit 56 % des artisans et des commerçants selon un sondage, mais David Lisnard pourrait-il les récupérer",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbVhCRWxUcVdvN0l6YXFPM2owbWlzejdCVUVpT1lqdE5SUVNNV0Mzblpnd3hzd2cwdGg0OThhTVRpNUJPNjU0cHB3cE5UaEUxNUVlY1FKWkRBZnlrZXVfWlZWLWF3NmFqNnlZeFRKUXZGZ1dNOWtZR1pHOUZHWnhLUmQxUG5OLUxvZE5BQzFuUXJhYzZFSVJQTEs4R1FEWmVVbWVKV3A5S21KZXdQRHV2Q0NQMWtTeHEwSzd6RTlaOWsxdUhVbzA0eUQtaUpMeWhOM19xTFE5ZnNRUzJqTVZhY0Q3MUxYVnN2Wm9JV005dmV2ejU2Wk9rc3RZdU1xcHRSak00VmZ0OXRSZUdLSGxHOUV0WWRMQTJyYk8xOVRpRDZ0d3c",
-     "source": "ladepeche.fr",
-     "date": "2026-12-30T07:01:00+00:00"
+     "title": "Présidentielle : Le Pen et Lisnard jugés les plus aptes à redresser la France, selon un sondage",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUNjSUZGT3V1N2Q1V1lQQXUtSk1OanRDdXpKMXB1cnJMdGUwaTZkOHJMdzl0dm9pcGVVMlZMeVEwM1BYQ04xNGFmeFpsRmZxc2VkNUZXR2pRTnRaNkM2THBBMnVaVUx6VnlKR1poT3p2V2x0Y01lS19oV2dKai1sTDIxb3B1TEN3bjB1cTdkXzRBTzVqR0h0WE9raU9rSnkyaExKRVlLaUNsZmN5OVpocXo4b295Zl9Ud1NIRFZsWTJKVnpMUkk0LXFn",
+     "source": "lejdd.fr",
+     "date": "2026-12-31T08:56:26+00:00"
     }
    ]
   },
@@ -788,7 +788,7 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 5,
-   "d30": 33,
+   "d30": 32,
    "daily30": [
     0,
     0,
@@ -796,7 +796,6 @@
     0,
     0,
     0,
-    1,
     3,
     0,
     2,
@@ -819,6 +818,7 @@
     3,
     0,
     2,
+    0,
     0
    ],
    "latest": [
@@ -857,7 +857,6 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     2,
@@ -872,6 +871,7 @@
     15,
     14,
     1,
+    0,
     0,
     0,
     0,
@@ -907,8 +907,8 @@
    "name": "Nicolas Dupont-Aignan",
    "family": "Debout la France",
    "bord": "souverainistes",
-   "d7": 2,
-   "d30": 39,
+   "d7": 1,
+   "d30": 38,
    "daily30": [
     0,
     0,
@@ -916,7 +916,6 @@
     0,
     0,
     0,
-    1,
     0,
     1,
     0,
@@ -935,6 +934,7 @@
     0,
     1,
     1,
+    0,
     0,
     0,
     0,
@@ -967,8 +967,8 @@
    "name": "Florian Philippot",
    "family": "Les Patriotes",
    "bord": "souverainistes",
-   "d7": 0,
-   "d30": 3,
+   "d7": 1,
+   "d30": 4,
    "daily30": [
     0,
     0,
@@ -979,7 +979,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -999,9 +998,16 @@
     0,
     0,
     0,
-    0
+    0,
+    1
    ],
    "latest": [
+    {
+     "title": "Qui est Florian Philippot, candidat des Patriotes à la présidentielle 2027 ?",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3dTbFpyTmZBMHFaZDlnZGRySVZzWmtXS0UyT19WMTRQOFdlelRhQWN4aGNocGh1T1NDSmdabnVVSjhEYjBoRFQ5UkFVS3pyUUZuYnFBMW13RHNDMjliU01fU2VZekZNZWR6THJlMDRlMnlkS01rMmhlc0JOYk14dzZVbG5kY2hMMDFZb0t6YUFGWFJBWGFVY25zRXY4QldOSVE",
+     "source": "Stéphane Larue News",
+     "date": "2026-12-31T13:57:57+00:00"
+    },
     {
      "title": "Présidentielle 2027 : peut-on rétablir la liberté de l’instruction en famille, comme le proposent Bruno Retailleau et Florian Philippot",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcS13X3BnaHlocjRuX2Y0Nmc3VHplQ1pTYUZQUFM5MFBGZGxWVUxwaTdsaF94UlZPTzJwaVJyX3IwaGxkaVViM2xTbFJPdk1XdVpaTTdMNjczOWlrX29Sb05FaUVhX0ZydWpZeFM4RldhMllMLVNKTFNldkFsLUR6RkFGYjRoUUZnNmdwckxleF9DOTNucnNKaFRRVmEtc2Z2bHg4Z01CTmV2Um5QbkdnaXJ1TlgyRlc2WTdz",
@@ -1013,12 +1019,6 @@
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNnYxcHN3SnU4UTdXenhRRXFCd3Q2VER5YjdVcS1ZTnpQdE4zdWhWQWQ0R3FCTVNCbW5vXzhpZVBZSVpJeFVGREVZMXpISGE1RlE4SDY4VGFidy1YanN4RnJCQ2NpN2ZiWW5jZWpSNEdFUWdhcEJUNmxUdkVVRU9aLWJpRjZrN0J2SWRvT2VMRnVPZXVENVZVcDJQY1hjT094MXpEdmhzbG41amJKa2E4Q0FMNF83MFNVb09XeU45RkpNLUFmT0F3eG1GV0JxelNmRXlzby1mS2Vfa2syN3c",
      "source": "Sud Ouest",
      "date": "2026-12-18T15:00:00+00:00"
-    },
-    {
-     "title": "Florian Philippot, candidat à la présidentielle",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMG1Dc1ltNlVGSUM1aEhQdXZZNlZlVlQ0SG1lR25SdkpWa1hjY3R5bzBObnp4WFozSlowZk51RktzdlVObzREVWpOa3JkTm5fakhoclBQS1pUYnRYTlFGYnJOZXQ4eW1uQWtwX3JBX3RfLUtta0dOQ2l4c0VjMDJTVmFLVTVkdS1yNUNFR3dscG1Hdm1GeVBkN1lHd0tKOVAyai1RaDd3",
-     "source": "Europe 1",
-     "date": "2026-12-11T08:00:00+00:00"
     }
    ]
   },
@@ -1028,7 +1028,7 @@
    "family": "UPR",
    "bord": "souverainistes",
    "d7": 0,
-   "d30": 28,
+   "d30": 24,
    "daily30": [
     0,
     0,
@@ -1036,8 +1036,7 @@
     0,
     0,
     0,
-    2,
-    2,
+    0,
     0,
     0,
     0,
@@ -1051,6 +1050,7 @@
     3,
     10,
     10,
+    0,
     0,
     0,
     0,
