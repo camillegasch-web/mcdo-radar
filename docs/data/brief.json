@@ -1,57 +1,60 @@
 {
-  "updated_at": "2026-12-31T15:19:06.430572+00:00",
+  "updated_at": "2027-01-01T15:51:08.607594+00:00",
   "sections": {
-    "France": [],
-    "Local": [],
-    "RH McDo": [],
-    "Concurrence": [
+    "France": [
       {
-        "title": "KFC Chine sort des chaussettes de Noël qui donnent des pattes de poulet à ses clients",
-        "url": "https://creapills.com/kfc-chine-chaussettes-pattes-poulet-20261230",
-        "source": "Creapills",
-        "date": "2026-12-30T12:39:48+00:00",
-        "section": "Concurrence",
+        "title": "Le dernier a fermé le 31 décembre, Saint-Étienne devient la plus grande ville de France sans McDonald's - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2d4TDZIbTViZmFnb1ZDMWJ5U1l3bGRrX2lxdUdBNVJvcDZ5amZWYkpEODhTSmhFZW1xRTZVbVhydG44MVhmZ24teWpsVnVmQ1FpY0xoUWw3Ukdaeng4Z3pLWlhza2hVb2FpZlJya0hwbUp1dzhUOV9GazJGQ1daZG1TZjJMeGhRZi10eW10MTdBeGVwSWk0N01Ray0",
+        "source": "L’Express Franchise",
+        "date": "2027-01-01T13:43:54+00:00",
+        "section": "France",
         "sections": [
-          "Concurrence"
+          "France",
+          "Local"
         ],
-        "query": "Flux Creapills",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 48,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Signal concurrentiel à comparer à McDo",
-          "angle": "À creuser : que fait différemment cette enseigne ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "C'est le grand rival de KFC : le fast-food américain Popeyes veut ouvrir à Perpignan, il ne manque qu'une chose - Actu.fr",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVhKZG1wUG1xU2RWSDN6UmdjeXBPWld6eHdqZ1hmSE5xTUdoQ0V1YWJVbXREV3NRN0NsVGpqT19YSW1rY25Nako2NURYWlh2Wi1NUWZQWXRwS2o2aUROdjhJRWJuMko4cUFHbDJaMXEyUElOR0tjR2k5eUZFanBmTXZpXzlKS3QtelZ3U2JsRFctUExHYzdCT29UYm92NE5mUHpfZ3BkeWNWYkRfT09PUDhlaTVWcDE3TDU4QWVnSkxGaGdULVp5Q2ktbkhTYTlod3B4aHpUSWV0eURrNDRZSkFUVGhWaWNzc1oycWdQTTUwQ3d6X01F",
-        "source": "Actu.fr",
-        "date": "2026-12-30T05:06:02+00:00",
-        "section": "Concurrence",
-        "sections": [
-          "Concurrence"
-        ],
-        "query": "site:actu.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
+        "query": "McDonald's France actualité",
         "channel": "Google Actualités",
         "type": "article",
         "editorial": {
-          "score": 48,
+          "score": 58,
           "tags": [
             "impact"
           ],
-          "source_tier": 1,
-          "reason": "Signal concurrentiel à comparer à McDo",
-          "angle": "À creuser : que fait différemment cette enseigne ?",
+          "source_tier": 3,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
       }
     ],
+    "Local": [
+      {
+        "title": "Le dernier a fermé le 31 décembre, Saint-Étienne devient la plus grande ville de France sans McDonald's - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2d4TDZIbTViZmFnb1ZDMWJ5U1l3bGRrX2lxdUdBNVJvcDZ5amZWYkpEODhTSmhFZW1xRTZVbVhydG44MVhmZ24teWpsVnVmQ1FpY0xoUWw3Ukdaeng4Z3pLWlhza2hVb2FpZlJya0hwbUp1dzhUOV9GazJGQ1daZG1TZjJMeGhRZi10eW10MTdBeGVwSWk0N01Ray0",
+        "source": "L’Express Franchise",
+        "date": "2027-01-01T13:43:54+00:00",
+        "section": "France",
+        "sections": [
+          "France",
+          "Local"
+        ],
+        "query": "McDonald's France actualité",
+        "channel": "Google Actualités",
+        "type": "article",
+        "editorial": {
+          "score": 58,
+          "tags": [
+            "impact"
+          ],
+          "source_tier": 3,
+          "reason": "Actualité McDo directement exploitable pour la veille",
+          "angle": "À creuser : quel impact sur l'image de McDo ?",
+          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
+        }
+      }
+    ],
+    "RH McDo": [],
+    "Concurrence": [],
     "Inspiration RH": [
       {
         "title": "Tendances RPS 2027 : 5 enjeux à anticiper dès maintenant",
@@ -117,177 +120,20 @@
           "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
           "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
         }
-      },
-      {
-        "title": "Recrutement et pratiques RH - Apec",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2ZqeW9ldDN1cEoxMDFtcmU4ZVBhOWxTNGw2WS14N0hUemdvcUhiNkZUN2ZWMkxUd3pFYkd3Z1NZelVkdXlkNUhnRzFUdGRSTWJYZHd0bkJYWFl2Nk9nSzQwdlhVVU90SGdZdGhleDlYNmtvbU9tZ1l1QzdvekRVZw",
-        "source": "Apec",
-        "date": "2026-12-30T18:03:59+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "site:apec.fr (recrutement OR marque employeur OR RH OR carrière)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 47,
-          "tags": [
-            "impact"
-          ],
-          "source_tier": 1,
-          "reason": "Pratique RH ou marque employeur potentiellement transposable",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Les aides à l’apprentissage prolongées pour 2027",
-        "url": "https://www.helloworkplace.fr/aides-apprentissage-2027/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-30T09:59:52+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Tendances Management 2027 : les 7 enjeux à venir",
-        "url": "https://culture-rh.com/tendances-management-2027/",
-        "source": "Culture RH",
-        "date": "2026-12-30T07:00:00+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux Culture RH",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 63,
-          "tags": [
-            "studies",
-            "impact",
-            "newsletter"
-          ],
-          "source_tier": 1,
-          "reason": "Chiffres ou étude RH à vérifier avant publication",
-          "angle": "À creuser : que révèle cette étude pour l'attractivité des métiers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "5 bonnes résolutions RH à tenir (vraiment) en 2027",
-        "url": "https://www.helloworkplace.fr/bonnes-resolutions-rh-2027/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-30T06:37:57+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Test : quel personnage RH de fiction êtes-vous ?",
-        "url": "https://www.helloworkplace.fr/test-personnage-rh-fiction/",
-        "source": "HelloWorkplace / HelloWork",
-        "date": "2026-12-30T06:20:14+00:00",
-        "section": "Inspiration RH",
-        "sections": [
-          "Inspiration RH"
-        ],
-        "query": "Flux HelloWorkplace / HelloWork",
-        "channel": "RSS direct",
-        "type": "article",
-        "editorial": {
-          "score": 40,
-          "tags": [],
-          "source_tier": 1,
-          "reason": "Actualité sectorielle ou RH à qualifier",
-          "angle": "À creuser : en quoi cette pratique est-elle utile aux managers ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
       }
     ],
     "Campagnes créatives": [
       {
-        "title": "DesCodeuses - agence - Monks - agence Publicité / communication / 360 - La Réclame",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95VjdPeG1qenhXS2tZMldFN2djUTV3VzY3akpfMmV6SU02SVg3c1RkWGV4YjlFanAyY21DYXVpRGZHcVJSYVNZTW5FcnE1Ukh1Q2hKRVhFNncxU29LaVc3WmljZVFwdm5ka3c",
-        "source": "La Réclame",
-        "date": "2026-12-30T16:08:31+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "site:lareclame.fr (campagne OR publicité OR marketing OR créativité)",
-        "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Campagne affichage : Avec son panneau généreux, Blue Whale fait déguster sa publicité - LSA conso",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMXhnV055M0hreE9nNWwteXUwcjk1LU0yRVZJenZZeFlOMHI1WGNXd1ZheThJWmJNWnJ0RTJFLU1pQmdJMWtKNndQLVhka2R3X1JsRGdJQW51YjlmeWVfaFFvUFctWXJFVGpxVjYwSFUxanB1QVBMOVZ6S2FUSExIWjA3eGtmN0paMk5fT3RJZUFhNExKTmIxSHV6UVh3c0tNU1JvTk1UV0FqcmdHRTVLNndvc2llazk2SmpnQmRtX1B0SmRvX3EyVTltZlN4cmpPdWIwZ2pHeV8tZUhiUjhnY1ZXbGEzRGVCWWFDZVBn",
+        "title": "Campagne réseaux sociaux : Brico Dépôt joue la carte suédoise pour promouvoir son offre - LSA conso",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRmxkVHBvYXNIWlNNQTd0WTU3dUw3cTdsREgwSGdCZmZqU2RMNkdOWHphQ3JFdnB6NTFnaUVqRXQtNHZzYTlnbVFvYVotSmVXaC1EUGF3RWNIS1Y2UzNqdFBFOVllQmdmeEYtWlpkcVlrZmVsU1BzUWZqY3FUTmhDbFVQc09RNWtUS25kZ1l6b3dLOWpMQmE1dEt1WEd0aG1TZ2l1cXZPZVhqRG5pU3BvTU5lWFRSTm5JUkpKeS1ENWZzSkdVbGVTS2VyMm43VHBiY3I4Z0UtVWhPNmhnQ181Z183RmlvOE93VjZ6a1NIYmNsa2VIX1ZlTUNVbTJkcm9CVG5CZUlCRXRwRTQ",
         "source": "LSA conso",
-        "date": "2026-12-30T15:00:00+00:00",
+        "date": "2026-12-31T15:21:00+00:00",
         "section": "Campagnes créatives",
         "sections": [
           "Campagnes créatives"
         ],
         "query": "site:lsa-conso.fr (McDonald's OR recrutement OR franchise OR restauration OR emploi OR restaurant)",
         "channel": "Google Actualités",
-        "type": "article",
-        "editorial": {
-          "score": 46,
-          "tags": [
-            "campaign"
-          ],
-          "source_tier": 2,
-          "reason": "Idée de campagne ou dispositif créatif à explorer",
-          "angle": "À creuser : quel format ou dispositif inspirant pour McDo ?",
-          "method": "Score automatique : titre, rubrique, date et source, sans lecture de l'article."
-        }
-      },
-      {
-        "title": "Ciblage, créateurs, KPI : comment faire évoluer sa stratégie de publicité vidéo, selon Dailymotion Business",
-        "url": "https://www.blogdumoderateur.com/ciblage-createurs-kpi-strategie-publicite-video-dailymotion-business/",
-        "source": "Blog du Modérateur",
-        "date": "2026-12-30T06:00:31+00:00",
-        "section": "Campagnes créatives",
-        "sections": [
-          "Campagnes créatives"
-        ],
-        "query": "Flux Blog du Modérateur",
-        "channel": "RSS direct",
         "type": "article",
         "editorial": {
           "score": 46,
